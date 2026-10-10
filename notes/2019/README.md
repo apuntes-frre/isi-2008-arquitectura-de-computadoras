@@ -6,6 +6,7 @@
 
 - [Programa Analitico (2019)](#programa-analitico-2019)
   - [Contenido](#contenido)
+  - [Material de estudio complementario](#material-de-estudio-complementario)
   - [OBJETIVOS GENERALES DE LA ASIGNATURA](#objetivos-generales-de-la-asignatura)
   - [PROGRAMA ANALITICO](#programa-analitico)
   - [UNIDAD TEMATICA I: CIRCUITOS COMBINACIONALES](#unidad-tematica-i-circuitos-combinacionales)
@@ -14,6 +15,14 @@
   - [UNIDAD TEMATICA IV: ARQUITECTURA DE LOS PROCESADORES](#unidad-tematica-iv-arquitectura-de-los-procesadores)
   - [UNIDAD TEMATICA V: LENGUAJE DE MAQUINA](#unidad-tematica-v-lenguaje-de-maquina)
   - [UNIDAD TEMATICA VI: UNIDADES DE ENTRADA – SALIDA](#unidad-tematica-vi-unidades-de-entrada--salida)
+
+## Material de estudio complementario
+
+- [Guía de autoestudio](guia-autoestudio/) — texto, ejercicios, tablas y derivaciones en LaTeX.
+- [Temas del final integrador](../../study-guides/guia-final-integrador-2019.md) — lista de repaso del documento de OneDrive.
+- [Práctica de circuitos secuenciales](practica/UT-3/).
+- [Práctica y proyecto ABACUS](practica/UT-4/).
+- [Práctica y soluciones de lenguaje de máquina](practica/UT-5/).
 
 ## OBJETIVOS GENERALES DE LA ASIGNATURA
 

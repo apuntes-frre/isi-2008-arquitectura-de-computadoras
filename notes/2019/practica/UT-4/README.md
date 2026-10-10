@@ -14,3 +14,8 @@ Guías de trabajos prácticos de la UT-4. Ver los apuntes teóricos en
 - [Unidad de Control](05-guia-unidad-de-control.md) — formato del registro de instrucción, modos de
   direccionamiento, dimensionamiento de registros y buses, micro-operaciones. Incluye trabajos
   prácticos de clase (ej. 1–7) y ejercicios complementarios (ej. 1–4).
+
+## Material complementario
+
+- [Proyecto del secuenciador ABACUS](proyecto-abacus.md) — trabajo de Aguilar y Ochoteco (2014), con ecuaciones lógicas y circuito Logisim.
+- [Condiciones iniciales de ABACUS](abacus-condiciones-iniciales.md) — valores para iniciar la simulación.
