@@ -1317,7 +1317,7 @@ El panel frontal de un lector de DVD-ROM es similar al de los lectores de CD-ROM
 
 <img src="Pictures/100000000000012C000000E1A06E8DE7.jpg" style="width:6.782cm;height:5.087cm" />El **SuperDisk**, también conocido como el **LS-120** y su posterior variante el **LS-240**, es un dispositivo de almacenamiento desarrollado por la división de almacenamiento de [3M](http://es.wikipedia.org/wiki/3M), posteriormente conocida como [Imation](http://es.wikipedia.org/wiki/Imation), y lanzado en [1997](http://es.wikipedia.org/wiki/1997) como una alternativa de alta capacidad y velocidad a los [disquetes](http://es.wikipedia.org/wiki/Disquete) de 3,5 y 1.44 [MB](http://es.wikipedia.org/wiki/Megabyte). Las unidades SuperDisk son capaces de leer y escribir disquetes de 1,44 y 720 en formato [MFM](http://es.wikipedia.org/w/index.php?title=MFM&action=edit&redlink=1) (Modified Frequency Modulation, lo que excluye, por ejemplo, los discos del [Apple Macintosh](http://es.wikipedia.org/wiki/Apple_Macintosh) de doble densidad ) además de sus formatos nativos. Las unidades LS-240 son capaces además de formatear los discos de alta densidad (HD) a mayores capacidades.
 
-La verdadera capacidad de las unidades de "120 MB" es de 120,375 [MB](http://es.wikipedia.org/wiki/Mebibyte) (6848 cilindros x 36 bloques/cilindro x 512 bytes[<sup>\[</sup>](/C:/Documents%20and%20Settings/Frankus/Escritorio/Arquitectura2/#cite_note-0)[<sup>1</sup>](/C:/Documents%20and%20Settings/Frankus/Escritorio/Arquitectura2/#cite_note-0)[<sup>\]</sup>](/C:/Documents%20and%20Settings/Frankus/Escritorio/Arquitectura2/#cite_note-0) ). Las unidades de "240 MB" tiene una capacidad de 240,75 MB.
+La verdadera capacidad de las unidades de "120 MB" es de 120,375 [MB](http://es.wikipedia.org/wiki/Mebibyte) (6848 cilindros x 36 bloques/cilindro x 512 bytes[1](#referencia-local-del-original) ). Las unidades de "240 MB" tiene una capacidad de 240,75 MB.
 
 El diseño del sistema SuperDisk proviene de un proyecto de [Iomega](http://es.wikipedia.org/wiki/Iomega) de principios de los 90. Es uno de los últimos ejemplo de la tecnología [Floptical](http://es.wikipedia.org/wiki/Floptical) en la que, mediante [lasers](http://es.wikipedia.org/wiki/Laser) se guiaba a una cabeza lectograbadora magnética mucho más pequeña que la de los [disquetes](http://es.wikipedia.org/wiki/Disquete) tradicionales. Iomega abandonó el proyecto en las fecha en que lanzó el [Iomega Zip](http://es.wikipedia.org/wiki/Iomega_Zip) en [1994](http://es.wikipedia.org/wiki/1994). La idea acabó eventualmente en 3M, donde se refina el concepto y se licencia el concepto a varios de los mayores fabricantes de unidades de disquete como [Matsushita](http://es.wikipedia.org/wiki/Matsushita) (Panasonic) y [Mitsubishi](http://es.wikipedia.org/wiki/Mitsubishi). Otras compañías involucradas en el desarrollo del SuperDisk fueron [Compaq](http://es.wikipedia.org/wiki/Compaq) y [OR Technology](http://es.wikipedia.org/w/index.php?title=OR_Technology&action=edit&redlink=1).
 
@@ -1377,7 +1377,7 @@ El monitor
 
 Generalidades
 
-<img src="./ObjectReplacements/Object 1" style="width:6.999cm;height:4.81cm" />El monitor es una de las partes más importantes de la computadora, ya que es el primer medio por el que el usuario conoce los resultados de su trabajo. El monitor se conecta a la tarjeta gráfica, estando dicha tarjeta integrada en la placa base, o conectada a un bus de expansión, actualmente PCI, AGP o PCI Express.
+<img src="../../../../resources/2019/teoria/ut-6/perifericos-figura-01.png" alt="PERIFERICOS — figura 1 del original" style="width:6.999cm;height:4.81cm" />El monitor es una de las partes más importantes de la computadora, ya que es el primer medio por el que el usuario conoce los resultados de su trabajo. El monitor se conecta a la tarjeta gráfica, estando dicha tarjeta integrada en la placa base, o conectada a un bus de expansión, actualmente PCI, AGP o PCI Express.
 
 Los monitores de las computadoras funcionan de manera muy parecida a como lo hacen los televisores, aunque hay una diferencia sustancial, y es que en los receptores de TV, las señales de color y sincronización van juntas en la misma señal, mientras que en un monitor van por separado.
 
@@ -1448,7 +1448,7 @@ Tipos de Pantallas
 
 Pantallas CRT
 
-<img src="./ObjectReplacements/Object 2" style="width:9.269cm;height:6.948cm" />La imagen que se muestra en la pantalla se obtiene por un recorrido definido de arriba a abajo, y se crea la imagen haciendo variar la intensidad del flujo de electrones a lo largo del recorrido. El flujo en todos los monitores modernos es desviado por un campo magnético aplicado sobre el cuello del tubo, que está formado por bobinas (a menudo dos) envueltas sobre ferrita y controladas por un circuito electrónico.
+<img src="../../../../resources/2019/teoria/ut-6/perifericos-figura-02.svg" alt="PERIFERICOS — figura 2 del original" style="width:9.269cm;height:6.948cm" />La imagen que se muestra en la pantalla se obtiene por un recorrido definido de arriba a abajo, y se crea la imagen haciendo variar la intensidad del flujo de electrones a lo largo del recorrido. El flujo en todos los monitores modernos es desviado por un campo magnético aplicado sobre el cuello del tubo, que está formado por bobinas (a menudo dos) envueltas sobre ferrita y controladas por un circuito electrónico.
 
 Los monitores en color se muestran así de una forma sencilla. Cada píxel tiene tres puntitos, uno de cada color primario (rojo, verde, azul). Hay tres cañones de electrones, uno para cada color. Cada cañón puede encender solo su píxel. Así, combinando cada cañón de forma sincrona con el barrido anteriormente descrito, se muestran las imágenes en el cristal en el que resultan proyectadas.
 
@@ -1681,7 +1681,7 @@ Existe otro factor a la hora de determinar la calidad de una impresora, al que n
 
 Un factor que a veces se utiliza como reclamo comercial es la velocidad de impresión, el significado de este indicador suele sobrevalorarse e incluso se le puede dar importancia artificialmente por parte de los fabricantes para ganar un mercado más amplio. La velocidad de impresión suele definirse en caracteres por segundo (cps) o páginas por minuto (ppm). De todas formas, los fabricantes suelen indicar el valor de dicho parámetro para el modo de calidad de borrador, que no es probable que se utilice frecuentemente. La misma impresora es posible que tarde mucho más en imprimir con una calidad superior.
 
-<img src="./ObjectReplacements/Object 3" style="width:15.575cm;height:6.108cm" />
+<img src="../../../../resources/2019/teoria/ut-6/perifericos-figura-03.png" alt="PERIFERICOS — figura 3 del original" style="width:15.575cm;height:6.108cm" />
 
 - **Entrada:** Consiste en adaptar las señales de entrada por el conector Centronics al microcontrolador. Dicha adaptación incluye un buffer en memoria RAM.
 - **Sensores y actuadores:** su misión es la de mover, detectar y corregir la posición y movimiento de los distintos elementos importantes en el mecanismo de impresión de cada tipo de impresora.
@@ -1814,7 +1814,7 @@ El sistema electro-óptico del escáner hace que la luz reflejada en la imagen d
 
 Tomando en cuenta el diagrama en bloques de un escáner se puede afirmar que e l bloque fundamental es el óptico, ya que determinara la definición del elemento. Otro bloque importante, es el controlador, encargado de controlar las distintas partes del mecanismo electro-óptico, así como sensores y motores para que todo funcione bien. También permite que el circuito envíe la información al ordenador por la conexión correspondiente.
 
-<img src="./ObjectReplacements/Object 4" style="width:15.586cm;height:7.059cm" />
+<img src="../../../../resources/2019/teoria/ut-6/perifericos-figura-04.png" alt="PERIFERICOS — figura 4 del original" style="width:15.586cm;height:7.059cm" />
 
 Una forma sencilla de mejorar la calidad de digitalización pasa por el software. La mayoría de las aplicaciones de escáner dispone de un método de interpolación. Con la interpolación el software crea artificialmente un punto suplementario entre cada dos puntos, atribuyéndole como valor de dicho punto suplementario la media de los valores de los puntos vecinos. Este procedimiento no añade ninguna información a la imagen digitalizada, sino que tan solo efectúa un suavizado de la misma. La resolución aparente aumenta por un efecto óptico.
 
@@ -1841,3 +1841,8 @@ Durante su funcionamiento, un haz de luz ilumina diferentes zonas de la página,
 Un conjunto de espejos mantendrá constantemente alineada la luz reflejada con una lente, que enfocará estos rayos hacia el dispositivo de acoplo de carga CCD, encargado de traducir esta luminosidad en corriente eléctrica. El convertidor analógico-digital traducirá las diferentes tensiones en escalas de grises o de colores.
 
 Toda esta información, una vez convertida en digital la manipulará el software de aplicación suministrado junto con el dispositivo, y posteriormente se almacenará en un formato determinado para su utilización por programas de tratamientos de imágenes o por editores de texto si se trata de texto.
+
+
+### Referencia local del original
+
+[1] El documento `perifericos2.odt` contiene un enlace a una carpeta de Windows del autor (`Arquitectura2/#cite_note-0`). Esa referencia no incluye el texto de la cita ni un recurso recuperable en el archivo de OneDrive. Se conserva el marcador y se explicita su procedencia.
