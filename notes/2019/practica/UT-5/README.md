@@ -13,3 +13,7 @@ Guías de trabajos prácticos de la UT-5. Ver los apuntes teóricos en
   manejo de registros, bits, literales, saltos condicionales y direccionamiento indirecto (INDF/FSR).
   Incluye ejercicios propuestos (1–10), ejercicios complementarios (1–12), preguntas de repaso y
   ejemplos de las principales instrucciones.
+
+## Material complementario
+
+- [Guía resuelta de Lenguaje de Máquina](guia-resuelta-lenguaje-maquina.md) — siete soluciones del documento complementario, con programas, diagramas de flujo y observaciones sobre el original.
