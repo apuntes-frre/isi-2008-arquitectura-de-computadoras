@@ -20,6 +20,10 @@ cada documento.
 | `2019/ABACUS/condiciones iniciales funcionamiento.docx` | Inicialización; autor y año no consignados | `5e73b1f519f88c3dd097487e55830839ff1e617ec70d51ecb27d58588417f176` |
 | `2019/ABACUS/Secuenciador Abacus.circ` | Circuito original, copia sin cambios | `d742122042d73619450fed5973ad5af45cf46bd3db73c0522c45176d91dc37af` |
 | `2019/final promocional.docx` | 7 temas del final integrador, archivo 2019 | `65f806482bdea3d9a450e7a29c81292f36019436a8cb057643b0ffad91826ac0` |
+| `2019/Practica/01-GuiaCombinacionales.pdf` | Guía de circuitos combinacionales, 8 páginas, ciclo lectivo 2018 (PDF creado el 2018-04-26 con Word 2013); revisada contra las páginas el 2026-12-20 | `54cfb4d3b1fd72935b98d4dfdca043c81095eb49e5a4fdfa0af2d4257a2c677b` |
+| `2019/Practica/00-GuiaCodificacion.pdf` | Guía de codificación, 8 páginas, ciclo lectivo 2018 (PDF creado el 2018-03-16; el título de los metadatos dice «-2005-»); revisada contra las páginas el 2026-12-20 | `4423a79f0291ec04857305231cfebace16f0b27d35748cbb5698c941b857e5cd` |
+| `2019/Practica/SistemasNumericos.pdf` | Guía de sistemas numéricos, 14 páginas, año 2009, cátedra de Ing. Marcelo Karanik, Damián Agostón (Becario Alumno) y AUS Emiliano Ivaniszyn (PDF generado el 2014-10-21 con Foxit); revisada contra las páginas el 2026-12-20 | `84bbe4dd209d19abcb57f861f0e44fba2f9fb389f7f70f9fa35aaecc0d5940ef` |
+| `2019/Practica/Tabla ASCII-EBCDIC.pdf` | Tablas de los códigos ASCII y EBCDIC, 1 página (imagen JPEG de 1010 × 1229 px; PDF creado el 2017-03-17); se publica recortada, sin el encabezado institucional | `4a159a4b1f615b31a4a2c9468775771dd7f82213a8acbe75ab8bfe17dccee243` |
 
 ## Criterios de transcripción
 
@@ -44,8 +48,10 @@ cada documento.
 - Las carpetas `UT-3`, `UT-4`, `UT-5` de práctica y `UT-4`, `UT-6` de teoría
   pasaron a nombres por tema, igual que sus `README.md` (ahora
   `indice-de-practica.md`, `programa-analitico.md`, `guia-autoestudio.md` y los
-  apuntes de teoría). Las carpetas `UT-1`/`UT-2` de práctica y `UT-1`, `UT-2`,
-  `UT-3`, `UT-5` de teoría conservan su nombre anterior hasta una revisión
+  apuntes de teoría). Las carpetas `UT-1` y `UT-2` de práctica pasaron el
+  2026-12-20 a `circuitos-combinacionales` y `sistemas-numericos-y-codificacion`
+  (sus `README.md`, a `indice-de-practica.md`). Las carpetas `UT-1`, `UT-2`,
+  `UT-3` y `UT-5` de teoría conservan su nombre anterior hasta una revisión
   propia.
 - Las 132 figuras de UT-4 y UT-6 pasaron de `Pictures/<hash>` a
   `img/<tema>-imagen-NN`; la correspondencia está en
@@ -66,9 +72,48 @@ cada documento.
   originales se conservan como texto (`3\.`). Las celdas vacías de tablas llevan
   el comentario `<!-- vacío -->`.
 
+## Verificación de la práctica de UT-1 y UT-2 (2026-12-20)
+
+Se compararon las 31 páginas de las cuatro guías de práctica (8 + 8 + 14 + 1)
+con `pdftotext -layout` y `-raw` y con sus páginas renderizadas (`pdftoppm`, de
+110 a 300 dpi). Las tres notas recuperadas se reescribieron con el texto del
+original, porque la versión previa tenía desvíos que no estaban señalados:
+
+- **Circuitos combinacionales.** El ejercicio 3 decía «Se solicita lo mismo que
+  en el ejercicio 2» en lugar de los incisos a–d; el ejercicio complementario 1
+  tenía solo la imagen de la tercera expresión y le faltaban los incisos a y b;
+  el 2 b cambiaba la letra «O» del original por «C»; el 12 corregía
+  «alcanza»/«si igual»; el 23 numeraba el último punto, que en el original no
+  tiene número; el 19 estaba reformulado; la portada llevaba un texto agregado
+  («Unidad Temática I»). Las ecuaciones de los ejercicios 5, 6 y 7 y la tercera
+  expresión del complementario 1 eran imágenes y pasaron a LaTeX; esas cuatro
+  imágenes y la de la tabla del ejercicio 22 (ya transcrita) se retiraron de
+  `img/`. El ejercicio 24 no trae las funciones en el PDF.
+- **Codificación.** Se retiraron frases ajenas al original («Completar las
+  tablas codificando…», «según el formato:», «indique error en posición y
+  mensaje corregido»); se restituyeron los subíndices de base sin paréntesis de
+  cierre y el separador decimal de cada ejercicio; las tablas de Hamming y el
+  cuadro alfanumérico se rehicieron (los ocho valores dados del cuadro están en
+  ocho filas distintas, no en dos); las redacciones («Descifra», «cual es», «Que
+  representa») se restituyeron.
+- **Sistemas numéricos.** La nota previa era un resumen con redacción propia:
+  faltaban o estaban condensados párrafos del original (la elección de otra
+  base, el agrupamiento con ceros, las introducciones de cada apartado, la nota
+  del bit de signo) y se había corregido en silencio «486 + 966 = 1451» a «485».
+  Se reescribió completa.
+- Pendiente: la tabla de los códigos ASCII y EBCDIC es un escaneo (imagen JPEG)
+  y sigue publicada como imagen recortada, sin transcripción de texto. Los
+  textos alternativos de las figuras de la práctica de combinacionales se
+  ampliaron a descripciones. La lectura de las figuras y de las ecuaciones la
+  hizo un modelo con visión, sin revisión humana.
+
 ## Recorrido para revisar
 
 - [Autoestudio](../../notes/2019/guia-autoestudio/guia-autoestudio.md).
+- [Práctica de circuitos combinacionales](../../notes/2019/practica/circuitos-combinacionales/01-guia-combinacionales.md).
+- [Práctica de codificación](../../notes/2019/practica/sistemas-numericos-y-codificacion/00-guia-codificacion.md)
+  y
+  [de sistemas numéricos](../../notes/2019/practica/sistemas-numericos-y-codificacion/guia-sistemas-numericos.md).
 - [UT-4: teoría con figuras recuperadas](../../notes/2019/teoria/arquitectura-de-los-procesadores/arquitectura-de-los-procesadores.md).
 - [UT-6: teoría con figuras recuperadas](../../notes/2019/teoria/unidades-de-entrada-salida/unidades-de-entrada-salida.md).
 - [Proyecto ABACUS](../../notes/2019/practica/arquitectura-de-los-procesadores/proyecto-abacus.md).

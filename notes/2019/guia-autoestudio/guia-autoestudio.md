@@ -9,11 +9,12 @@ Se restituyen el texto, las tablas, los ejercicios y las derivaciones del
 original. Las ecuaciones se expresan en LaTeX y los diagramas conservan su
 contenido gráfico. Las erratas identificadas se señalan explícitamente.
 
-La codificación acompaña la [UT-2](../practica/UT-2/) y los circuitos
-combinacionales la [UT-1](../practica/UT-1/). Los ejercicios también están
-disponibles en la
-[Guía de Codificación](../practica/UT-2/00-guia-codificacion.md), junto con la
-tabla ASCII–EBCDIC.
+La codificación acompaña la
+[UT-2](../practica/sistemas-numericos-y-codificacion/) y los circuitos
+combinacionales la [UT-1](../practica/circuitos-combinacionales/). Los
+ejercicios también están disponibles en la
+[Guía de Codificación](../practica/sistemas-numericos-y-codificacion/00-guia-codificacion.md),
+junto con la tabla ASCII–EBCDIC.
 
 ## Contenido
 
