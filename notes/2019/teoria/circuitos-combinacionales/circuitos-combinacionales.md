@@ -68,7 +68,7 @@ A<sub>3</sub>,…, A<sub>n</sub>) ε {0, 1}
 1. **Función intersección o producto lógico:** Operación que se materializa
    mediante la compuerta AND y cumple la siguiente tabla de verdad.
 
-F (A, B) = A\*\*.\*\* B o A ^ B
+F (A, B) = A. B o A ^ B
 
 <img src="img/circuitos-combinacionales-imagen-02.jpg" alt="Compuerta AND: símbolo y tabla de verdad de A, B y F (F = 1 solo con A = 1 y B = 1)." style="width:7.618cm;height:3.036cm" />
 
@@ -88,7 +88,7 @@ A = 1010101 y B = 0000011
 
 A + B = 1010111
 
-A\*\*.\*\* B = 0000001
+A. B = 0000001
 
 ## TABLA DE VERDAD
 
@@ -192,16 +192,16 @@ memorias ROM.
 Minitérminos y Maxitérminos
 
 Una variable binaria puede aparecer ya sea en su forma ( X ) o en su forma
-complementada ( X\*\*’\*\* ). Si consideramos dos variables binarias X e Y con
-su operador AND, ya que cada variable puede aparecer en cualquier forma, hay
-cuatro combinaciones posibles: X’Y’, X’Y, XY’ y XY. Cada uno de esos cuatro
-términos AND se denomina un **Minitérmino** de un Producto normalizado. En forma
+complementada ( X’ ). Si consideramos dos variables binarias X e Y con su
+operador AND, ya que cada variable puede aparecer en cualquier forma, hay cuatro
+combinaciones posibles: X’Y’, X’Y, XY’ y XY. Cada uno de esos cuatro términos
+AND se denomina un **Minitérmino** de un Producto normalizado. En forma
 semejante pueden combinarse **n** variables para formar **2** <sup>**n**</sup>
-\*\*\*\*minitérminos o términos mínimos.
+minitérminos o términos mínimos.
 
 De manera similar, las **n** variables formando un término OR, con cada variable
-tildada o no tildada, darán **2** <sup>**n**</sup> \***\*combinaciones posibles,
-denominadas**Maxitérminos\*\* de las sumas normalizadas. Cada maxitérmino es el
+tildada o no tildada, darán **2** <sup>**n**</sup> combinaciones posibles,
+denominadas **Maxitérminos** de las sumas normalizadas. Cada maxitérmino es el
 complemento de su correspondiente minitérmino y viceversa.
 
 A las funciones de Boole expresadas como Suma de Minitérminos o Producto de
@@ -535,7 +535,7 @@ en cambio el arrastre (acarreo) es el bit más significativo de la suma.
 
 Suma: S = A ⊕ B
 
-Arrastre: R = A **.** B
+Arrastre: R = A . B
 
 <table>
 <tbody>
