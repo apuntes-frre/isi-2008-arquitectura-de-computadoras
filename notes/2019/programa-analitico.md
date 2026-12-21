@@ -46,7 +46,8 @@
 
 ## UNIDAD TEMATICA I: CIRCUITOS COMBINACIONALES
 
-📒 **Apuntes:** [teoria/UT-1/](teoria/UT-1/)
+📒 **Apuntes:**
+[teoria/circuitos-combinacionales/circuitos-combinacionales.md](teoria/circuitos-combinacionales/circuitos-combinacionales.md)
 
 📝 **Autoestudio:**
 [guia-autoestudio/guia-autoestudio.md](guia-autoestudio/guia-autoestudio.md) —
@@ -65,7 +66,8 @@ convertidores de codigo. Empleo de los circuitos combinacionales.
 
 ## UNIDAD TEMATICA II: INTRODUCCION A LA ARQUITECTURA DE COMPUTADORAS
 
-📒 **Apuntes:** [teoria/UT-2/](teoria/UT-2/)
+📒 **Apuntes:**
+[teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md](teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md)
 
 📝 **Autoestudio:**
 [guia-autoestudio/guia-autoestudio.md](guia-autoestudio/guia-autoestudio.md) —

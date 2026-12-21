@@ -1,7 +1,7 @@
 # Práctica — Unidad Temática I: Circuitos Combinacionales
 
 Guías de trabajos prácticos de la UT-1. Ver los apuntes teóricos en
-[../../teoria/UT-1/](../../teoria/UT-1/).
+[../../teoria/circuitos-combinacionales/circuitos-combinacionales.md](../../teoria/circuitos-combinacionales/circuitos-combinacionales.md).
 
 ## Guías
 
