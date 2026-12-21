@@ -1,7 +1,7 @@
 # Práctica — Unidad Temática II: Sistemas Numéricos y Codificación
 
 Guías de trabajos prácticos de la UT-2. Ver los apuntes teóricos en
-[../../teoria/UT-2/](../../teoria/UT-2/).
+[../../teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md](../../teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md).
 
 ## Guías
 

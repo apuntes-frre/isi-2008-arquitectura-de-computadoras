@@ -153,3 +153,105 @@ Nota:
 | `1000000000000190000001A9851CE326.jpg` | `perifericos-imagen-32.jpg` |
 | `10000000000000D5000000872AC8EEED.jpg` | `perifericos-imagen-33.jpg` |
 | `10000000000000DC000000929C1CBEB7.jpg` | `perifericos-imagen-34.jpg` |
+
+## UT-1 teoría
+
+Nota:
+[circuitos-combinacionales.md](../../notes/2019/teoria/circuitos-combinacionales/circuitos-combinacionales.md).
+Origen: `03 - Circuitos Digitales (Combinacionales).odt`.
+
+| Nombre anterior (`Pictures/`) | Nombre actual (`img/`) |
+| -- | -- |
+| `1000000000000368000000B4D92FC4CA.jpg` | `circuitos-combinacionales-imagen-01.jpg` |
+| `1000000000000368000000FDD796381D.jpg` | `circuitos-combinacionales-imagen-02.jpg` |
+| `1000000000000368000000DFA5681A96.jpg` | `circuitos-combinacionales-imagen-03.jpg` |
+| `1000000000000368000000FD78786E7F.jpg` | `circuitos-combinacionales-imagen-04.jpg` |
+| `1000000000000368000000DFDA79A06C.jpg` | `circuitos-combinacionales-imagen-05.jpg` |
+| `1000000000000368000000B4106B01A8.jpg` | `circuitos-combinacionales-imagen-06.jpg` |
+| `1000000000000368000000C2DACF252F.jpg` | `circuitos-combinacionales-imagen-07.jpg` |
+| `1000000000000368000000DB27E298B8.jpg` | `circuitos-combinacionales-imagen-08.jpg` |
+| `1000000000000368000000C77CB9A7C0.jpg` | `circuitos-combinacionales-imagen-09.jpg` |
+| `1000000000000368000000BD298AB251.jpg` | `circuitos-combinacionales-imagen-10.jpg` |
+| `1000000000000368000000D16D459C73.jpg` | `circuitos-combinacionales-imagen-11.jpg` |
+| `100000000000054C000002F4252CC505.jpg` | `circuitos-combinacionales-imagen-12.jpg` |
+| `10000000000001DB0000055B2EE2E00B.jpg` | `circuitos-combinacionales-imagen-13.jpg` |
+| `100000000000038500000167A45B0D9A.jpg` | `circuitos-combinacionales-imagen-14.jpg` |
+| `100000000000038F000005E3CF60C58C.jpg` | `circuitos-combinacionales-imagen-15.jpg` |
+| `10000000000003800000030CD41038D7.jpg` | `circuitos-combinacionales-imagen-16.jpg` |
+| `10000000000003D3000005B8508B3044.jpg` | `circuitos-combinacionales-imagen-17.jpg` |
+| `10000000000002C3000001599300D86F.jpg` | `circuitos-combinacionales-imagen-18.jpg` |
+| `10000000000001AB0000014087D76578.jpg` | `circuitos-combinacionales-imagen-19.jpg` |
+| `100000000000025400000110A79D0558.jpg` | `circuitos-combinacionales-imagen-20.jpg` |
+| `100000000000038F000005E34C19BF6F.jpg` | `circuitos-combinacionales-imagen-21.jpg` |
+| `10000000000001E4000001BEAB4820BA.jpg` | `circuitos-combinacionales-imagen-22.jpg` |
+| `1000000000000324000001B516D020C3.jpg` | `circuitos-combinacionales-imagen-23.jpg` |
+| `10000000000002970000056F7C1BAC90.jpg` | `circuitos-combinacionales-imagen-24.jpg` |
+| `1000000000000297000006F728BD504A.jpg` | `circuitos-combinacionales-imagen-25.jpg` |
+| `1000000000000403000002E50F9502C4.jpg` | `circuitos-combinacionales-imagen-26.jpg` |
+| `1000000000000416000003038C575813.jpg` | `circuitos-combinacionales-imagen-27.jpg` |
+| `10000000000003DC0000044CE5AA6686.jpg` | `circuitos-combinacionales-imagen-28.jpg` |
+| `10000000000004D3000004C13ED1449D.jpg` | `circuitos-combinacionales-imagen-29.jpg` |
+
+Recortes de dibujos vectoriales (`img/circuitos-combinacionales-dibujo-NN.png`).
+No eran imágenes del `.odt` sino formas y cuadros de texto; se recortaron de la
+página renderizada con LibreOffice a 150 dpi. La página es la del PDF de
+LibreOffice.
+
+| Archivo | Origen | Contenido |
+| -- | -- | -- |
+| `circuitos-combinacionales-dibujo-01.png` | p. 8 | Diagrama de Veitch para 2 variables |
+| `circuitos-combinacionales-dibujo-02.png` | p. 8 | Diagrama de Karnaugh para 2 variables |
+| `circuitos-combinacionales-dibujo-03.png` | p. 9 | Diagrama de Veitch para 3 variables |
+| `circuitos-combinacionales-dibujo-04.png` | p. 9 | Dos diagramas de Karnaugh para 3 variables |
+| `circuitos-combinacionales-dibujo-05.png` | p. 9 | Diagrama de Veitch para 4 variables |
+| `circuitos-combinacionales-dibujo-06.png` | p. 9 | Diagrama de Karnaugh para 4 variables |
+| `circuitos-combinacionales-dibujo-07.png` | pp. 9 y 10 | Diagrama de Karnaugh para 5 variables (dos recortes unidos) |
+| `circuitos-combinacionales-dibujo-08.png` | p. 10 | Diagrama de Karnaugh para 6 variables |
+| `circuitos-combinacionales-dibujo-09.png` | p. 12 | Diagramas de bloques del circuito combinacional |
+| `circuitos-combinacionales-dibujo-10.png` | p. 12 | Símbolo del semisumador |
+| `circuitos-combinacionales-dibujo-11.png` | p. 13 | Símbolo del sumador completo |
+| `circuitos-combinacionales-dibujo-12.png` | p. 16 | Figura 5-1, sumador paralelo de cuatro bits |
+| `circuitos-combinacionales-dibujo-13.png` | p. 19 | Símbolo del semisustractor |
+| `circuitos-combinacionales-dibujo-14.png` | p. 20 | Símbolo del sustractor completo |
+
+## UT-2 teoría
+
+Nota:
+[introduccion-a-la-arquitectura-de-computadoras.md](../../notes/2019/teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md).
+Origen: `01 - Introduccion.odt` y `02 - Sistemas numericos.odt`.
+
+| Nombre anterior (`Pictures/`) | Nombre actual (`img/`) |
+| -- | -- |
+| `100000000000030A00000229FFCA4978.jpg` | `introduccion-imagen-01.jpg` |
+| `10000000000002BF0000025DC81D1CBB.jpg` | `introduccion-imagen-02.jpg` |
+| `10000000000003C900000162963FA940.jpg` | `introduccion-imagen-03.jpg` |
+| `100000000000021200000199CC0AB092.jpg` | `introduccion-imagen-04.jpg` |
+| `10000000000003B700000347A2217829.jpg` | `introduccion-imagen-05.jpg` |
+| `10000000000003C9000001C71AC32EFB.jpg` | `introduccion-imagen-06.jpg` |
+| `10000000000003C9000001C71A2D548F.jpg` | `introduccion-imagen-07.jpg` |
+| `1000000000000395000001B545E621CC.jpg` | `introduccion-imagen-08.jpg` |
+| `10000000000003950000014F8EA358CF.jpg` | `introduccion-imagen-09.jpg` |
+| `100000000000036D000002BF18E17F6D.jpg` | `introduccion-imagen-10.jpg` |
+| `1000000000000408000000B9BD9D7A52.jpg` | `introduccion-imagen-11.jpg` |
+| `10000000000002E0000001DB872C72EC.jpg` | `introduccion-imagen-12.jpg` |
+| `100000000000032900000171703B9D58.jpg` | `introduccion-imagen-13.jpg` |
+
+Recortes de dibujos vectoriales (`img/introduccion-dibujo-NN.png`). No eran
+imágenes del `.odt` sino formas y cuadros de texto; se recortaron de la página
+renderizada con LibreOffice a 150 dpi. La página es la del PDF de LibreOffice.
+
+| Archivo | Origen | Contenido |
+| -- | -- | -- |
+| `introduccion-dibujo-01.png` | `01` p. 1 | Datos e información (esquema con flechas y corchete) |
+| `introduccion-dibujo-02.png` | `01` p. 2 | Proceso secuencial |
+| `introduccion-dibujo-03.png` | `01` p. 2 | Proceso concurrente |
+| `introduccion-dibujo-04.png` | `01` p. 2 | Procesamiento automático de datos |
+| `introduccion-dibujo-05.png` | `01` p. 3 | Organización general de una computadora |
+| `introduccion-dibujo-06.png` | `01` p. 11 | El canal |
+| `introduccion-dibujo-07.png` | `02` p. 1 | Figuras 1 y 2 (niveles lógicos) |
+| `introduccion-dibujo-08.png` | `02` p. 2 | Figuras 3 y 4 (lógica de impulsos) |
+| `introduccion-dibujo-09.png` | `02` p. 6 | Suma con desbordamiento (flechas «signo» y «desbordamiento») |
+| `introduccion-dibujo-10.png` | `02` p. 8 | Formato S, exponente y mantisa |
+| `introduccion-dibujo-11.png` | `02` p. 8 | Mantisa entera y mantisa fraccionaria |
+| `introduccion-dibujo-12.png` | `02` p. 8 | Cadena decimal de longitud variable |
+| `introduccion-dibujo-13.png` | `02` p. 13 | Último paso de la tabla del código de Gray |

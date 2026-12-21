@@ -24,6 +24,9 @@ cada documento.
 | `2019/Practica/00-GuiaCodificacion.pdf` | Guía de codificación, 8 páginas, ciclo lectivo 2018 (PDF creado el 2018-03-16; el título de los metadatos dice «-2005-»); revisada contra las páginas el 2026-12-20 | `4423a79f0291ec04857305231cfebace16f0b27d35748cbb5698c941b857e5cd` |
 | `2019/Practica/SistemasNumericos.pdf` | Guía de sistemas numéricos, 14 páginas, año 2009, cátedra de Ing. Marcelo Karanik, Damián Agostón (Becario Alumno) y AUS Emiliano Ivaniszyn (PDF generado el 2014-10-21 con Foxit); revisada contra las páginas el 2026-12-20 | `84bbe4dd209d19abcb57f861f0e44fba2f9fb389f7f70f9fa35aaecc0d5940ef` |
 | `2019/Practica/Tabla ASCII-EBCDIC.pdf` | Tablas de los códigos ASCII y EBCDIC, 1 página (imagen JPEG de 1010 × 1229 px; PDF creado el 2017-03-17); se publica recortada, sin el encabezado institucional | `4a159a4b1f615b31a4a2c9468775771dd7f82213a8acbe75ab8bfe17dccee243` |
+| `2019/Apunte_de_Arquitectura/01 - Introduccion.odt` | Teoría de UT-2 (introducción), 21 páginas (LibreOffice y metadatos); título de los metadatos «Principio de funcionamiento del computador»; creado el 2005-09-27 y modificado el 2009-12-31; 13 figuras; verificado el 2026-12-21 | `ba51bf1a47ada26f5b559cc05f92930cd9cf4a6ec41749bd8ae23c3417487301` |
+| `2019/Apunte_de_Arquitectura/02 - Sistemas numericos.odt` | Teoría de UT-2 (representación de los números y codificación), 21 páginas, sin figuras raster; creado el 2005-06-13 y modificado el 2009-12-31; verificado el 2026-12-21 | `d97cd7e36f3f2a28b627285808ed815cc487fe23c8a45b16b73a943b93f3f49f` |
+| `2019/Apunte_de_Arquitectura/03 - Circuitos Digitales (Combinacionales).odt` | Teoría de UT-1, 27 páginas en LibreOffice (28 en los metadatos); título «CIRCUITOS DIGITALES»; creado el 2005-09-28 y modificado el 2009-12-31; 29 figuras; verificado el 2026-12-21 | `3dd21864fe73e564a9bacfe095324d7992020dc560eec02c5330e1e3663c4b1d` |
 
 ## Criterios de transcripción
 
@@ -50,9 +53,10 @@ cada documento.
   `indice-de-practica.md`, `programa-analitico.md`, `guia-autoestudio.md` y los
   apuntes de teoría). Las carpetas `UT-1` y `UT-2` de práctica pasaron el
   2026-12-20 a `circuitos-combinacionales` y `sistemas-numericos-y-codificacion`
-  (sus `README.md`, a `indice-de-practica.md`). Las carpetas `UT-1`, `UT-2`,
-  `UT-3` y `UT-5` de teoría conservan su nombre anterior hasta una revisión
-  propia.
+  (sus `README.md`, a `indice-de-practica.md`). Las carpetas `UT-1` y `UT-2` de
+  teoría pasaron el 2026-12-21 a `circuitos-combinacionales` y
+  `introduccion-a-la-arquitectura-de-computadoras`; `UT-3` y `UT-5` conservan su
+  nombre anterior hasta una revisión propia.
 - Las 132 figuras de UT-4 y UT-6 pasaron de `Pictures/<hash>` a
   `img/<tema>-imagen-NN`; la correspondencia está en
   [mapa-de-imagenes.md](mapa-de-imagenes.md). Los textos alternativos son
@@ -107,6 +111,63 @@ original, porque la versión previa tenía desvíos que no estaban señalados:
   ampliaron a descripciones. La lectura de las figuras y de las ecuaciones la
   hizo un modelo con visión, sin revisión humana.
 
+## Verificación de la teoría de UT-1 y UT-2 (2026-12-21)
+
+Las dos notas de teoría (`UT-1/README.md` y `UT-2/README.md`, de tres `.odt`)
+venían de una conversión automática. Se compararon con el texto de cada `.odt`
+(párrafos, tablas, cuadros de texto y formas, extraídos del `content.xml`) y con
+las páginas renderizadas con LibreOffice a 100 dpi (21 + 21 + 27 páginas). Las
+notas pasaron a nombres por tema (`circuitos-combinacionales` e
+`introduccion-a-la-arquitectura-de-computadoras`, esta última reúne los `.odt`
+`01` y `02`) y sus figuras de `Pictures/<hash>` a `img/<tema>-imagen-NN`; la
+correspondencia está en [mapa-de-imagenes.md](mapa-de-imagenes.md). Los bytes de
+las 29 + 13 figuras raster coinciden con los del `.odt` (SHA-256). La imagen de
+8 × 8 px que trae el `.odt` `03` no se usa en el documento.
+
+El texto estaba casi completo (coincidencia de palabras de 0,97 y 0,98), pero la
+conversión había perdido todo lo dibujado con formas del procesador de textos:
+
+- **UT-1.** Los diagramas de Veitch y de Karnaugh de 2 a 6 variables (solo
+  sobrevivían tablas deformadas), los diagramas de bloques del circuito
+  combinacional con `S1 = f(A, B, C)` y `S2 = f(A, B, C)`, los símbolos ½ SUM,
+  SUM, ½ SUS y SUS, la figura 5-1 del sumador paralelo, los símbolos ⊕ de las
+  fórmulas de suma, arrastre, diferencia y prestado (con la barra sobre (X ⊕
+  Y)), y **toda la tabla del sumador BCD** (20 filas, de 0 a 19). El título
+  original «CIRCUITOS DIGITALES» se conserva en una nota bajo el título
+  editorial de la nota.
+- **UT-2.** El esquema de datos e información, los procesos secuencial y
+  concurrente, el procesamiento automático de datos, la organización general de
+  una computadora, el canal, las figuras 1 a 4 de niveles e impulsos, la suma
+  con desbordamiento, los formatos de coma flotante y de cadena decimal, los
+  pasos del código de Gray, la lista de puntos de codificación (se conservan
+  `1.`, `A.`, `a.`), los rótulos «Mantisa», «Exponente» y «Operación de
+  Normalización», la lista de periféricos, los ⊕ y las flechas de Hamming, el
+  dato «1 1 0 1» del ejemplo y los rótulos «Microordenes» y «Unidad de Control»
+  de la figura 5. Se corrigieron negritas dañadas («BI NARY DIGI T») y
+  encabezados que no eran del original (`INPUTS`, el título duplicado de la
+  organización). El título original «REPRESENTACION DE LOS NUMEROS EN LA
+  MAQUINA» reemplaza al «Sistemas Numéricos» agregado.
+- Se conservan las erratas del original («COMPUT ADORA», «Airen», «l0 Bytes»,
+  «al maceran») y las notas con redacción propia del original.
+- Los dibujos vectoriales (14 en UT-1, 13 en UT-2) se reprodujeron como PNG
+  recortados de la página renderizada con LibreOffice a 150 dpi; los rótulos de
+  cada uno están en su texto alternativo. Las tablas del sumador BCD y de
+  normalización se transcribieron del `content.xml`.
+- Los textos alternativos de las 42 figuras raster y de los 27 recortes son
+  descripciones escritas por un modelo con visión, sin revisión humana.
+- **Pendiente.** En el `.odt` cada figura raster se muestra recortada
+  (`fo:clip`); las notas muestran la imagen completa y algunas conservan mucho
+  margen blanco (UT-1 imágenes 13, 15, 17, 21, 24 y 25). Tampoco se verificó el
+  aspecto en Word: las páginas son las de LibreOffice. El `.doc`
+  `03 - Circuitos Digitales (Combinacionales).doc`
+  (`f991118d3c17ec5a9ab6caefc1e54cb82ea335aaaaed48e3b1a19ed9f4c9e071`) es una
+  versión anterior del mismo apunte y no se transcribió. El nombre de la persona
+  que consta como creadora en los metadatos de los `.odt` no se publica (solo
+  las fechas).
+- Cada página del original lleva encabezado («UNIVERSIDAD TECNOLOGICA NACIONAL -
+  F.R.R. / ARQUITECTURA DE COMPUTADORAS» y el tema) y pie («Página N»); no se
+  repiten en las notas.
+
 ## Recorrido para revisar
 
 - [Autoestudio](../../notes/2019/guia-autoestudio/guia-autoestudio.md).
@@ -114,6 +175,8 @@ original, porque la versión previa tenía desvíos que no estaban señalados:
 - [Práctica de codificación](../../notes/2019/practica/sistemas-numericos-y-codificacion/00-guia-codificacion.md)
   y
   [de sistemas numéricos](../../notes/2019/practica/sistemas-numericos-y-codificacion/guia-sistemas-numericos.md).
+- [UT-1: teoría de circuitos combinacionales](../../notes/2019/teoria/circuitos-combinacionales/circuitos-combinacionales.md).
+- [UT-2: introducción, sistemas numéricos y codificación](../../notes/2019/teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md).
 - [UT-4: teoría con figuras recuperadas](../../notes/2019/teoria/arquitectura-de-los-procesadores/arquitectura-de-los-procesadores.md).
 - [UT-6: teoría con figuras recuperadas](../../notes/2019/teoria/unidades-de-entrada-salida/unidades-de-entrada-salida.md).
 - [Proyecto ABACUS](../../notes/2019/practica/arquitectura-de-los-procesadores/proyecto-abacus.md).
