@@ -174,7 +174,7 @@ indica que no hay cambio de estado. El diagrama de estado suministra la misma
 información que la tabla de estado, es decir, que no hay diferencias excepto en
 la forma de presentación.
 
-<img src="img/circuitos-secuenciales-imagen-01.jpg" alt="Figura 6-16, diagrama de estado con cuatro estados (círculos 00, 01, 10 y 11). Transiciones rotuladas entrada/salida: de 00 a 01 con 1/0 y lazo en 00 con 0/0; de 01 a 11 con 0/0 y lazo en 01 con 1/0; de 11 a 10 con 0/0 y lazo en 11 con 1/0; de 10 a 00 con 1/1 y lazo en 10 con 0/0." style="width:10.756cm;height:8.908cm" />
+<img src="img/circuitos-secuenciales-imagen-01.jpg" alt="Figura 6-16, diagrama de estado con cuatro estados (círculos 00, 01, 10 y 11). Transiciones rotuladas entrada/salida: de 00 a 01 con 1/0 y lazo en 00 con 0/0; de 01 a 11 con 0/0 y lazo en 01 con 1/0; de 11 a 10 con 0/0 y lazo en 11 con 1/0; de 10 a 00 con 1/1 y lazo en 10 con 0/0." />
 
 ## Tablas de Excitación
 
@@ -240,7 +240,7 @@ por algún tipo de oscilador, de donde viene el nombre “reloj”.
 <ins>Elementos biestables elementales:</ins> poseen dos estados posibles en los
 cuales permanecen.
 
-<img src="img/circuitos-secuenciales-imagen-02.jpg" alt="Fig. 40, principio del biestable: dos esquemas, cada uno con dos inversores unidos por conexiones cruzadas; en el primero los niveles son 1 y 0 a la izquierda y 0 y 1 a la derecha, y en el segundo están invertidos." style="width:12.702cm;height:4.86cm" />
+<img src="img/circuitos-secuenciales-imagen-02.jpg" alt="Fig. 40, principio del biestable: dos esquemas, cada uno con dos inversores unidos por conexiones cruzadas; en el primero los niveles son 1 y 0 a la izquierda y 0 y 1 a la derecha, y en el segundo están invertidos." />
 
 ## FLIP-FLOP RS
 
@@ -278,11 +278,11 @@ cuando se aplica un 0 en la entrada de puesta a uno, pone a uno al flip – flop
 y un 0 en R pone a cero el flip – flop. Cuando las dos entradas sean 0, el
 estado del flip – flop es indefinido.
 
-<img src="img/circuitos-secuenciales-imagen-03.jpg" alt="Flip-flop RS, (a) diagrama lógico: dos compuertas NOR (1 y 2) con las salidas cruzadas hacia las entradas; la entrada R (puesta a cero) llega a la compuerta 1, cuya salida es Q, y la entrada S (puesta a uno) a la compuerta 2, cuya salida es Q’; cada entrada muestra un pulso de 0 a 1 y vuelta a 0." style="width:11.43cm;height:5.964cm" />
+<img src="img/circuitos-secuenciales-imagen-03.jpg" alt="Flip-flop RS, (a) diagrama lógico: dos compuertas NOR (1 y 2) con las salidas cruzadas hacia las entradas; la entrada R (puesta a cero) llega a la compuerta 1, cuya salida es Q, y la entrada S (puesta a uno) a la compuerta 2, cuya salida es Q’; cada entrada muestra un pulso de 0 a 1 y vuelta a 0." />
 
-<img src="img/circuitos-secuenciales-imagen-04.jpg" alt="Mapa de Karnaugh del flip-flop RS: columnas SR = 00, 01, 11 y 10, filas Q = 0 y 1; hay un 1 en (Q = 0, SR = 10), (Q = 1, SR = 00) y (Q = 1, SR = 10), y una X (indiferente) en SR = 11 de ambas filas. Ecuación: Q(t + 1) = S + R’Q." style="width:7.303cm;height:5.713cm" /><img src="img/circuitos-secuenciales-imagen-05.jpg" alt="Flip-flop RS, (b) símbolo gráfico: bloque con entradas R y S y salidas Q’ y Q." style="width:6.348cm;height:5.722cm" />
+<img src="img/circuitos-secuenciales-imagen-04.jpg" alt="Mapa de Karnaugh del flip-flop RS: columnas SR = 00, 01, 11 y 10, filas Q = 0 y 1; hay un 1 en (Q = 0, SR = 10), (Q = 1, SR = 00) y (Q = 1, SR = 10), y una X (indiferente) en SR = 11 de ambas filas. Ecuación: Q(t + 1) = S + R’Q." /><img src="img/circuitos-secuenciales-imagen-05.jpg" alt="Flip-flop RS, (b) símbolo gráfico: bloque con entradas R y S y salidas Q’ y Q." />
 
-<img src="img/circuitos-secuenciales-imagen-06.jpg" alt="Tabla de funcionamiento del flip-flop RS, con columnas R, S, Qt y Qt+1: 0 0 0 da 0; 0 0 1 da 1; 0 1 0 da 1; 0 1 1 da 1; 1 0 0 da 0; 1 0 1 da 0; 1 1 0 da ?; 1 1 1 da ?." style="width:8.154cm;height:10.153cm" />
+<img src="img/circuitos-secuenciales-imagen-06.jpg" alt="Tabla de funcionamiento del flip-flop RS, con columnas R, S, Qt y Qt+1: 0 0 0 da 0; 0 0 1 da 1; 0 1 0 da 1; 0 1 1 da 1; 1 0 0 da 0; 1 0 1 da 0; 1 1 0 da ?; 1 1 1 da ?." />
 
 Esta tabla denominada tabla de excitación que consiste en definir qué valor debe
 ingresar por las entradas del biestable para que un cierto cambio de estados sea
@@ -304,7 +304,7 @@ el retardo suele considerarse acumulado a la salida de la compuerta, como se
 indica en la figura. El retardo no se indica en los circuitos, pero su presencia
 está implícita.
 
-<img src="img/circuitos-secuenciales-imagen-07.jpg" alt="Figura 3: compuerta NOR con un retardo Δ en su salida; la salida retardada se rotula A + B (con barra de negación)." style="width:13.33cm;height:2.962cm" />
+<img src="img/circuitos-secuenciales-imagen-07.jpg" alt="Figura 3: compuerta NOR con un retardo Δ en su salida; la salida retardada se rotula A + B (con barra de negación)." />
 
 El tiempo de propagación a través de la compuerta NOR afecta el funcionamiento
 de un flip – flop. Supongamos un circuito biestable RS cuando se aplica un 1 en
@@ -318,7 +318,7 @@ la configuración conocida como maestro – esclavo.
 
 <img src="img/circuitos-secuenciales-dibujo-05.png" alt="Comportamiento temporal: formas de onda de S (un pulso), R (un pulso que empieza cuando termina el de S), Q y Q’. Tras el flanco de subida de S, Q’ baja con un retardo Δt y Q sube a 2 Δt; tras el flanco de subida de R, Q baja con un retardo Δt y Q’ sube a 2 Δt." />
 
-<img src="img/circuitos-secuenciales-imagen-08.jpg" alt="Flip-flop RS con compuertas NAND, (a) diagrama lógico: dos compuertas NAND (1 y 2) con las salidas cruzadas hacia las entradas; la entrada S (puesta a uno) llega a la compuerta 1, cuya salida es Q, y la entrada R (puesta a cero) a la compuerta 2, cuya salida es Q’; cada entrada muestra un pulso de 1 a 0 y vuelta a 1." style="width:10.788cm;height:5.858cm" />
+<img src="img/circuitos-secuenciales-imagen-08.jpg" alt="Flip-flop RS con compuertas NAND, (a) diagrama lógico: dos compuertas NAND (1 y 2) con las salidas cruzadas hacia las entradas; la entrada S (puesta a uno) llega a la compuerta 1, cuya salida es Q, y la entrada R (puesta a cero) a la compuerta 2, cuya salida es Q’; cada entrada muestra un pulso de 1 a 0 y vuelta a 1." />
 
 ## FLIP-FLOP RS SINCRONICO
 
@@ -356,9 +356,9 @@ valor de su salida normal Q, para obtener el complemento de la salida normal, no
 es necesario usar un inversor ya que el valor complementado se obtiene
 directamente de la salida Q’.
 
-<img src="img/circuitos-secuenciales-imagen-09.jpg" alt="Flip-flop RS con reloj, (a) diagrama lógico: dos compuertas AND, que reciben R y S junto con CP (pulsos de reloj), alimentan dos compuertas NOR con realimentación cruzada; salidas Q y Q’." style="width:10.158cm;height:4.551cm" /><img src="img/circuitos-secuenciales-imagen-10.jpg" alt="Flip-flop RS con reloj, (b) símbolo gráfico: bloque con entradas R, S y CP (indicada con un triángulo) y salidas Q’ y Q." style="width:4.332cm;height:4.546cm" />
+<img src="img/circuitos-secuenciales-imagen-09.jpg" alt="Flip-flop RS con reloj, (a) diagrama lógico: dos compuertas AND, que reciben R y S junto con CP (pulsos de reloj), alimentan dos compuertas NOR con realimentación cruzada; salidas Q y Q’." /><img src="img/circuitos-secuenciales-imagen-10.jpg" alt="Flip-flop RS con reloj, (b) símbolo gráfico: bloque con entradas R, S y CP (indicada con un triángulo) y salidas Q’ y Q." />
 
-<img src="img/circuitos-secuenciales-imagen-11.jpg" alt="Figura 8, R-S sincrónico, comportamiento temporal: formas de onda de S (un pulso), R (nivel bajo), CLK (un pulso), Q y Q̄; Q y Q̄ cambian tras un retardo Δτ y el cambio completo ocurre en 2 Δτ." style="width:9.377cm;height:12.696cm" />
+<img src="img/circuitos-secuenciales-imagen-11.jpg" alt="Figura 8, R-S sincrónico, comportamiento temporal: formas de onda de S (un pulso), R (nivel bajo), CLK (un pulso), Q y Q̄; Q y Q̄ cambian tras un retardo Δτ y el cambio completo ocurre en 2 Δτ." />
 
 ## FLIP-FLOP D
 
@@ -380,11 +380,11 @@ entrada CP con frecuencia recibe la designación de variable G (Gate o compuerta
 para indicar que esta entrada habilita el flip – flop de bloqueo para hacer
 posible la entrada de información dentro del flip-flop.
 
-<img src="img/circuitos-secuenciales-imagen-12.jpg" alt="Flip-flop D, diagrama lógico: la entrada D llega a la compuerta AND 3 y, a través de un inversor, a la AND 4, que reciben además CP; las salidas de las AND (S y R) alimentan las compuertas NOR 1 y 2 con realimentación cruzada; salidas Q̄ (compuerta 1) y Q (compuerta 2)." style="width:14.921cm;height:5.362cm" />
+<img src="img/circuitos-secuenciales-imagen-12.jpg" alt="Flip-flop D, diagrama lógico: la entrada D llega a la compuerta AND 3 y, a través de un inversor, a la AND 4, que reciben además CP; las salidas de las AND (S y R) alimentan las compuertas NOR 1 y 2 con realimentación cruzada; salidas Q̄ (compuerta 1) y Q (compuerta 2)." />
 
-<img src="img/circuitos-secuenciales-imagen-13.jpg" alt="Tabla de funcionamiento del flip flop D, con columnas D, Qt y Qt+1: 0 0 0; 0 1 0; 1 0 1; 1 1 1." style="width:7.938cm;height:6.355cm" /><img src="img/circuitos-secuenciales-imagen-14.jpg" alt="Tabla de exitación del flip flop D, con columnas Qt, Qt+1 y D: 0 0 0; 0 1 1; 1 0 0; 1 1 1." style="width:6.597cm;height:6.348cm" />
+<img src="img/circuitos-secuenciales-imagen-13.jpg" alt="Tabla de funcionamiento del flip flop D, con columnas D, Qt y Qt+1: 0 0 0; 0 1 0; 1 0 1; 1 1 1." /><img src="img/circuitos-secuenciales-imagen-14.jpg" alt="Tabla de exitación del flip flop D, con columnas Qt, Qt+1 y D: 0 0 0; 0 1 1; 1 0 0; 1 1 1." />
 
-<img src="img/circuitos-secuenciales-imagen-15.jpg" alt="Flip-flop D, (b) símbolo gráfico: bloque con entradas D y CP (indicada con un triángulo) y salidas Q’ y Q." style="width:5.255cm;height:5.644cm" /><img src="img/circuitos-secuenciales-imagen-16.jpg" alt="Flip-flop D, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y D en las columnas 0 y 1; los dos unos están en la columna D = 1. Ecuación: Q(t + 1) = D." style="width:6.53cm;height:5.634cm" />
+<img src="img/circuitos-secuenciales-imagen-15.jpg" alt="Flip-flop D, (b) símbolo gráfico: bloque con entradas D y CP (indicada con un triángulo) y salidas Q’ y Q." /><img src="img/circuitos-secuenciales-imagen-16.jpg" alt="Flip-flop D, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y D en las columnas 0 y 1; los dos unos están en la columna D = 1. Ecuación: Q(t + 1) = D." />
 
 ## FLIP-FLOP JK
 
@@ -409,11 +409,11 @@ pondrá a cero. Si Q’ = 1 la salida de la compuerta AND inferior se convierte 
 1 y el flip – flop se pone a uno. En cualquier caso el estado de salida del flip
 – flop se complementa, cuando J y K sean 1.
 
-<img src="img/circuitos-secuenciales-imagen-17.jpg" alt="Flip-flop JK, (a) diagrama lógico: dos compuertas AND, una con K, CP y la realimentación de Q y otra con J, CP y la realimentación de Q’, alimentan las entradas R y S de un flip-flop RS de compuertas NOR con realimentación cruzada; salidas Q y Q’." style="width:14.284cm;height:7.865cm" />
+<img src="img/circuitos-secuenciales-imagen-17.jpg" alt="Flip-flop JK, (a) diagrama lógico: dos compuertas AND, una con K, CP y la realimentación de Q y otra con J, CP y la realimentación de Q’, alimentan las entradas R y S de un flip-flop RS de compuertas NOR con realimentación cruzada; salidas Q y Q’." />
 
-<img src="img/circuitos-secuenciales-imagen-18.jpg" alt="Flip-flop JK, (c) tabla característica, con columnas Q, J, K y Q(t + 1): 0 0 0 da 0; 0 0 1 da 0; 0 1 0 da 1; 0 1 1 da 1; 1 0 0 da 1; 1 0 1 da 0; 1 1 0 da 1; 1 1 1 da 0." style="width:7.336cm;height:7.728cm" /><img src="img/circuitos-secuenciales-imagen-19.jpg" alt="Flip-flop JK, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y JK = 00, 01, 11 y 10 en las columnas; hay unos en (Q = 0, JK = 11), (Q = 0, JK = 10), (Q = 1, JK = 00) y (Q = 1, JK = 10). Ecuación: Q(t + 1) = JQ’ + K’Q." style="width:7.338cm;height:7.728cm" />
+<img src="img/circuitos-secuenciales-imagen-18.jpg" alt="Flip-flop JK, (c) tabla característica, con columnas Q, J, K y Q(t + 1): 0 0 0 da 0; 0 0 1 da 0; 0 1 0 da 1; 0 1 1 da 1; 1 0 0 da 1; 1 0 1 da 0; 1 1 0 da 1; 1 1 1 da 0." /><img src="img/circuitos-secuenciales-imagen-19.jpg" alt="Flip-flop JK, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y JK = 00, 01, 11 y 10 en las columnas; hay unos en (Q = 0, JK = 11), (Q = 0, JK = 10), (Q = 1, JK = 00) y (Q = 1, JK = 10). Ecuación: Q(t + 1) = JQ’ + K’Q." />
 
-<img src="img/circuitos-secuenciales-imagen-20.jpg" alt="Tabla de exitación del flip-flop JK, con columnas Qt, Qt+1, J y K: 0 0 0 x; 0 1 1 x; 1 0 x 1; 1 1 x 0." style="width:8.569cm;height:6.459cm" /><img src="img/circuitos-secuenciales-imagen-21.jpg" alt="Flip-flop JK, (b) símbolo gráfico: bloque con entradas K, J y CP (indicada con un triángulo) y salidas Q’ y Q." style="width:6.209cm;height:6.468cm" />
+<img src="img/circuitos-secuenciales-imagen-20.jpg" alt="Tabla de exitación del flip-flop JK, con columnas Qt, Qt+1, J y K: 0 0 0 x; 0 1 1 x; 1 0 x 1; 1 1 x 0." /><img src="img/circuitos-secuenciales-imagen-21.jpg" alt="Flip-flop JK, (b) símbolo gráfico: bloque con entradas K, J y CP (indicada con un triángulo) y salidas Q’ y Q." />
 
 ## FLIP-FLOP T
 
@@ -427,11 +427,11 @@ pulso de reloj mientras que la entrada T esté en lógica 1.
 Es decir, que este biestable mantiene su estado si por la entrada ingresa un 0 y
 complementa el estado si por la entrada ingresa un 1.
 
-<img src="img/circuitos-secuenciales-imagen-22.jpg" alt="Flip-flop T, (a) diagrama lógico: las entradas T y CP llegan a dos compuertas AND que reciben además la realimentación de Q’ y de Q; sus salidas alimentan dos compuertas NOR con realimentación cruzada; salidas Q y Q’." style="width:13.968cm;height:7.407cm" />
+<img src="img/circuitos-secuenciales-imagen-22.jpg" alt="Flip-flop T, (a) diagrama lógico: las entradas T y CP llegan a dos compuertas AND que reciben además la realimentación de Q’ y de Q; sus salidas alimentan dos compuertas NOR con realimentación cruzada; salidas Q y Q’." />
 
-<img src="img/circuitos-secuenciales-imagen-23.jpg" alt="Tabla de funcionamiento del flip-flop T, con columnas T, Qt y Qt+1: 0 0 0; 0 1 1; 1 0 1; 1 1 0." style="width:7.123cm;height:7.618cm" /><img src="img/circuitos-secuenciales-imagen-24.jpg" alt="Tabla de exitación del flip-flop T, con columnas Qt, Qt+1 y T: 0 0 0; 0 1 1; 1 0 1; 1 1 0." style="width:7.338cm;height:7.618cm" />
+<img src="img/circuitos-secuenciales-imagen-23.jpg" alt="Tabla de funcionamiento del flip-flop T, con columnas T, Qt y Qt+1: 0 0 0; 0 1 1; 1 0 1; 1 1 0." /><img src="img/circuitos-secuenciales-imagen-24.jpg" alt="Tabla de exitación del flip-flop T, con columnas Qt, Qt+1 y T: 0 0 0; 0 1 1; 1 0 1; 1 1 0." />
 
-<img src="img/circuitos-secuenciales-imagen-25.jpg" alt="Flip-flop T, (b) símbolo gráfico: bloque con entrada T y CP (indicada con un triángulo) y salidas Q’ y Q." style="width:6.084cm;height:6.276cm" /><img src="img/circuitos-secuenciales-imagen-26.jpg" alt="Flip-flop T, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y T en las columnas 0 y 1; hay un 1 en (Q = 0, T = 1) y otro en (Q = 1, T = 0). Ecuación: Q(t + 1) = TQ’ + T’Q." style="width:6.518cm;height:6.295cm" />
+<img src="img/circuitos-secuenciales-imagen-25.jpg" alt="Flip-flop T, (b) símbolo gráfico: bloque con entrada T y CP (indicada con un triángulo) y salidas Q’ y Q." /><img src="img/circuitos-secuenciales-imagen-26.jpg" alt="Flip-flop T, (d) ecuación característica: mapa de Karnaugh con Q en las filas 0 y 1 y T en las columnas 0 y 1; hay un 1 en (Q = 0, T = 1) y otro en (Q = 1, T = 0). Ecuación: Q(t + 1) = TQ’ + T’Q." />
 
 ## FLIP-FLOP Maestro – Esclavo
 
@@ -473,9 +473,9 @@ Algunos flip – flops maestro esclavo cambian los estados de salida en la
 transición del flanco positivo de los pulsos de reloj, esto se debe a que el
 inversor del CP esta puesto en el flip – flop maestro.
 
-<img src="img/circuitos-secuenciales-imagen-27.jpg" alt="Figura 6-9, diagrama lógico de un flip-flop maestro esclavo: dentro de un recuadro rotulado «FLIP-FLOP MAESTRO ESCLAVO», el maestro (entradas S y R, salidas Y e Y’) y el esclavo (entradas S y R tomadas de Y e Y’, salidas Q y Q’); CP llega al maestro y, a través de un inversor, al esclavo." style="width:13.974cm;height:7.874cm" />
+<img src="img/circuitos-secuenciales-imagen-27.jpg" alt="Figura 6-9, diagrama lógico de un flip-flop maestro esclavo: dentro de un recuadro rotulado «FLIP-FLOP MAESTRO ESCLAVO», el maestro (entradas S y R, salidas Y e Y’) y el esclavo (entradas S y R tomadas de Y e Y’, salidas Q y Q’); CP llega al maestro y, a través de un inversor, al esclavo." />
 
-<img src="img/circuitos-secuenciales-imagen-28.jpg" alt="Figura 6-10, relaciones de tiempo de un flip-flop maestro esclavo: formas de onda de CP (un pulso), S (baja al terminar el pulso), Y (sube con el flanco de subida de CP) y Q (sube con el flanco de bajada de CP)." style="width:7.939cm;height:7.407cm" />
+<img src="img/circuitos-secuenciales-imagen-28.jpg" alt="Figura 6-10, relaciones de tiempo de un flip-flop maestro esclavo: formas de onda de CP (un pulso), S (baja al terminar el pulso), Y (sube con el flanco de subida de CP) y Q (sube con el flanco de bajada de CP)." />
 
 La combinación maestro esclavo puede construirse para cualquier tipo de
 flip-flop agregando un flip-flop RS temporizado con un reloj invertido para
@@ -485,7 +485,7 @@ maestro y las compuertas 5 hasta 8 el flip – flop esclavo. La diferencia con e
 anterior es que esta construido con compuertas NAND. El CP de este flip – flop
 maestro esclavo funciona de la misma manera que el anterior.
 
-<img src="img/circuitos-secuenciales-imagen-29.jpg" alt="Figura 6-11, flip-flop JK temporizado maestro esclavo con compuertas NAND: las compuertas 1 a 4 forman el maestro (entradas J y K, salidas Y e Y’), las compuertas 5 a 8 forman el esclavo (salidas Q y Q’) y la compuerta 9 invierte el CP del esclavo." style="width:14.919cm;height:7.28cm" />
+<img src="img/circuitos-secuenciales-imagen-29.jpg" alt="Figura 6-11, flip-flop JK temporizado maestro esclavo con compuertas NAND: las compuertas 1 a 4 forman el maestro (entradas J y K, salidas Y e Y’), las compuertas 5 a 8 forman el esclavo (salidas Q y Q’) y la compuerta 9 invierte el CP del esclavo." />
 
 Se dice que un flip – flop es **activado por nivel** cuando puede cambiar sus
 estados en forma continua cuando la señal de reloj esta en su estado activo
@@ -494,16 +494,16 @@ estados en forma continua cuando la señal de reloj esta en su estado activo
 Un flip – flop es **activado por flanco** cuando solo cambia en una transición
 creciente o decreciente de la señal de reloj.
 
-<img src="img/circuitos-secuenciales-imagen-30.jpg" alt="Maestro y esclavo con flip-flops D: el maestro tiene entrada D y salida QM; el esclavo toma su entrada D de QM y tiene salidas QS y Q̄S; CLK llega al maestro y, a través de un inversor, al esclavo." style="width:13.617cm;height:7.301cm" />
+<img src="img/circuitos-secuenciales-imagen-30.jpg" alt="Maestro y esclavo con flip-flops D: el maestro tiene entrada D y salida QM; el esclavo toma su entrada D de QM y tiene salidas QS y Q̄S; CLK llega al maestro y, a través de un inversor, al esclavo." />
 
 ## El Monoestable
 
 Es un sistema de 2 estados con solo una posición estable. Bascula bajo el efecto
 de un impulso de entrada y retorna seguidamente a su posición de equilibrio.
 
-<img src="img/circuitos-secuenciales-imagen-31.jpg" alt="Fig. 47, monoestable: un flip-flop con entradas R y S y salida Q; la salida vuelve a la entrada R a través de un bloque de temporización θ; a la entrada S llega un pulso." style="width:6.352cm;height:5.045cm" />
+<img src="img/circuitos-secuenciales-imagen-31.jpg" alt="Fig. 47, monoestable: un flip-flop con entradas R y S y salida Q; la salida vuelve a la entrada R a través de un bloque de temporización θ; a la entrada S llega un pulso." />
 
-<img src="img/circuitos-secuenciales-imagen-32.jpg" alt="Fig. 48, cronograma del monoestable: señal de entrada S con tres pulsos breves y señal de salida Q con tres pulsos de duración θ, cada uno iniciado por un pulso de S." style="width:11.113cm;height:4.904cm" />
+<img src="img/circuitos-secuenciales-imagen-32.jpg" alt="Fig. 48, cronograma del monoestable: señal de entrada S con tres pulsos breves y señal de salida Q con tres pulsos de duración θ, cada uno iniciado por un pulso de S." />
 
 El estado estable es el estado 0, que bajo la influencia de un impulso S el
 biestable pasa a 1, lo que a su vez posiciona la entrada R a 1: el sistema
@@ -515,9 +515,9 @@ de la señal de salida
 La báscula es un sistema de 2 estados, ninguno de ellos estable. Puede
 realizarse uniendo las 2 entradas de un biestable JK.
 
-<img src="img/circuitos-secuenciales-imagen-33.jpg" alt="Fig. 49, báscula: un flip-flop con entradas R y S y salidas Q̄ y Q, con la entrada T unida a dos compuertas AND y las temporizaciones θ2 (arriba) y θ1 (abajo) en las realimentaciones." style="width:8.253cm;height:6.066cm" />
+<img src="img/circuitos-secuenciales-imagen-33.jpg" alt="Fig. 49, báscula: un flip-flop con entradas R y S y salidas Q̄ y Q, con la entrada T unida a dos compuertas AND y las temporizaciones θ2 (arriba) y θ1 (abajo) en las realimentaciones." />
 
-<img src="img/circuitos-secuenciales-imagen-34.jpg" alt="Fig. 50, cronograma de la báscula: señal de entrada T (nivel alto durante el intervalo) y dos señales de salida Q, una con θ2 = θ1 y otra con θ2 = 2θ1, con pulsos de duraciones θ1 y θ2." style="width:13.653cm;height:5.043cm" />
+<img src="img/circuitos-secuenciales-imagen-34.jpg" alt="Fig. 50, cronograma de la báscula: señal de entrada T (nivel alto durante el intervalo) y dos señales de salida Q, una con θ2 = θ1 y otra con θ2 = 2θ1, con pulsos de duraciones θ1 y θ2." />
 
 Mientras se tenga a 1 la entrada T, la báscula cambia constantemente de estado y
 el ritmo de cambio depende del tiempo de respuesta de los circuitos. Este ritmo
@@ -547,7 +547,7 @@ n celdas puede estar en uno de los 2<sup>n</sup> estados posibles. El contenido
 de un registro, es una función de la interpretación dada a la información
 almacenada en él.
 
-<img src="img/circuitos-secuenciales-imagen-35.jpg" alt="Fig. 68, registro con biestables: cinco flip-flops An, An-1, A2, A1 y A0, con puntos suspensivos entre An-1 y A2; cada uno tiene entradas R y S y salidas Q̄ y Q." style="width:13.019cm;height:4.302cm" />
+<img src="img/circuitos-secuenciales-imagen-35.jpg" alt="Fig. 68, registro con biestables: cinco flip-flops An, An-1, A2, A1 y A0, con puntos suspensivos entre An-1 y A2; cada uno tiene entradas R y S y salidas Q̄ y Q." />
 
 Además de los flip – flops, un registro puede tener compuertas combinacionales
 que ejecutan ciertas tareas de procesamiento de datos, es decir, que las
@@ -566,11 +566,11 @@ un rectángulo con el nombre del registro dentro de él (Figura a). Las celdas
 individuales pueden ser distinguidas como en la Figura b, cada celda con su
 respectiva letra y número suscrito.
 
-<img src="img/circuitos-secuenciales-imagen-36.jpg" alt="Figura 8-1 (a): el registro A representado por un rectángulo rotulado A." style="width:7.304cm;height:2.185cm" /><img src="img/circuitos-secuenciales-imagen-37.jpg" alt="Figura 8-1 (b): se muestran las celdas individuales del registro A: A8, A7, A6, A5, A4, A3, A2 y A1." style="width:7.618cm;height:2.173cm" />
+<img src="img/circuitos-secuenciales-imagen-36.jpg" alt="Figura 8-1 (a): el registro A representado por un rectángulo rotulado A." /><img src="img/circuitos-secuenciales-imagen-37.jpg" alt="Figura 8-1 (b): se muestran las celdas individuales del registro A: A8, A7, A6, A5, A4, A3, A2 y A1." />
 
-<img src="img/circuitos-secuenciales-imagen-38.jpg" alt="Figura 8-1 (c): numeración de celdas; el registro RPM de 12 bits, con las posiciones 12 a la izquierda y 1 a la derecha." style="width:7.301cm;height:2.822cm" /><img src="img/circuitos-secuenciales-imagen-39.jpg" alt="Figura 8-1 (d): porciones de registro; un registro de 16 bits dividido en PC(H) y PC(L), con las posiciones 16, 9, 8 y 1 marcadas arriba." style="width:7.618cm;height:2.835cm" />
+<img src="img/circuitos-secuenciales-imagen-38.jpg" alt="Figura 8-1 (c): numeración de celdas; el registro RPM de 12 bits, con las posiciones 12 a la izquierda y 1 a la derecha." /><img src="img/circuitos-secuenciales-imagen-39.jpg" alt="Figura 8-1 (d): porciones de registro; un registro de 16 bits dividido en PC(H) y PC(L), con las posiciones 16, 9, 8 y 1 marcadas arriba." />
 
-<img src="img/circuitos-secuenciales-imagen-40.jpg" alt="Pie de figura: «Figura 8-1 Diagrama de bloque de los registros»." style="width:14.924cm;height:0.951cm" />
+<img src="img/circuitos-secuenciales-imagen-40.jpg" alt="Pie de figura: «Figura 8-1 Diagrama de bloque de los registros»." />
 
 La numeración de las celdas de derecha a izquierda puede ser marcada en la parte
 superior del rectángulo como en el registro RPM de 12 bits en la Figura c. Un
@@ -581,7 +581,7 @@ a las 8 celdas de mayor orden y PC (L) se refiere a las 8 de menor orden. En
 algunos casos los paréntesis se utilizan para definir una porción del registro y
 en otras para hacer referencia al contenido del registro.
 
-<img src="img/circuitos-secuenciales-imagen-41.jpg" alt="Registro de 4 bits con flip-flops D (A3, A2, A1 y A0, con salidas Q y Q̄), reloj común CLK y cuatro compuertas AND que combinan las entradas (Entrada 3 a Entrada 0) con la línea de Habilitación." style="width:14.923cm;height:8.082cm" />
+<img src="img/circuitos-secuenciales-imagen-41.jpg" alt="Registro de 4 bits con flip-flops D (A3, A2, A1 y A0, con salidas Q y Q̄), reloj común CLK y cuatro compuertas AND que combinan las entradas (Entrada 3 a Entrada 0) con la línea de Habilitación." />
 
 ## Operaciones elementales sobre los registros
 
@@ -596,9 +596,9 @@ en otras para hacer referencia al contenido del registro.
 
 1. El contenido de un registro puede incrementarse o decrementarse.
 
-<img src="img/circuitos-secuenciales-imagen-42.jpg" alt="Fig. 69, operaciones elementales: cinco biestables An, An-1, A2, A1 y A0, cada uno con entradas R, C y S; dos líneas comunes, «puesta a cero» y «complementación», cada una con su pulso." style="width:14.607cm;height:3.739cm" />
+<img src="img/circuitos-secuenciales-imagen-42.jpg" alt="Fig. 69, operaciones elementales: cinco biestables An, An-1, A2, A1 y A0, cada uno con entradas R, C y S; dos líneas comunes, «puesta a cero» y «complementación», cada una con su pulso." />
 
-<img src="img/circuitos-secuenciales-imagen-43.jpg" alt="Biestable con complementación: las entradas R y C pasan por una compuerta OR hacia K, y las entradas C y S por otra hacia J, de un flip-flop JK con salidas Q̄ y Q." style="width:8.255cm;height:2.789cm" /><img src="img/circuitos-secuenciales-imagen-44.jpg" alt="Símbolo del biestable con complementación: bloque con entradas R, C y S y salidas Q̄ y Q, rotulado «símbolo», con el pie «Fig. 46. Biestable con complementación» (en el original la imagen se repite recortada solo con ese pie)." style="width:4.124cm;height:2.789cm" />
+<img src="img/circuitos-secuenciales-imagen-43.jpg" alt="Biestable con complementación: las entradas R y C pasan por una compuerta OR hacia K, y las entradas C y S por otra hacia J, de un flip-flop JK con salidas Q̄ y Q." /><img src="img/circuitos-secuenciales-imagen-44.jpg" alt="Símbolo del biestable con complementación: bloque con entradas R, C y S y salidas Q̄ y Q, rotulado «símbolo», con el pie «Fig. 46. Biestable con complementación» (en el original la imagen se repite recortada solo con ese pie)." />
 
 ## Operaciones entre registros
 
@@ -618,9 +618,9 @@ mientras que la salida Q’ a la entrada R, del flip – flop a la derecha (en c
 de desplazamiento a derecha). Cuando se trabaja con flip – flop D, la salida Q
 va conectado a la entrada D, del flip – flop de la derecha.
 
-<img src="img/circuitos-secuenciales-imagen-45.jpg" alt="Fig. 74, registro de desplazamientos a derecha: cinco flip-flops con entradas R y S y salidas Q̄ y Q, compuertas AND que conectan las salidas de cada uno con las entradas del siguiente y un pulso de desplazamiento." style="width:14.924cm;height:5.33cm" />
+<img src="img/circuitos-secuenciales-imagen-45.jpg" alt="Fig. 74, registro de desplazamientos a derecha: cinco flip-flops con entradas R y S y salidas Q̄ y Q, compuertas AND que conectan las salidas de cada uno con las entradas del siguiente y un pulso de desplazamiento." />
 
-<img src="img/circuitos-secuenciales-imagen-46.jpg" alt="Fig. 74, registro de desplazamientos a derecha cíclico: como el anterior, con las salidas del último flip-flop conectadas de nuevo a las entradas del primero." style="width:14.924cm;height:5.535cm" />
+<img src="img/circuitos-secuenciales-imagen-46.jpg" alt="Fig. 74, registro de desplazamientos a derecha cíclico: como el anterior, con las salidas del último flip-flop conectadas de nuevo a las entradas del primero." />
 
 ## Transferencia entre Registros
 
@@ -635,7 +635,7 @@ B.
 
 A ← B
 
-<img src="img/circuitos-secuenciales-imagen-47.jpg" alt="Figura 8-2, transferencia de un registro fuente a un registro destino: el Registro B se conecta al Registro A, que tiene una entrada Control de Carga." style="width:9.839cm;height:5.539cm" />
+<img src="img/circuitos-secuenciales-imagen-47.jpg" alt="Figura 8-2, transferencia de un registro fuente a un registro destino: el Registro B se conecta al Registro A, que tiene una entrada Control de Carga." />
 
 Por definición, lo contenido en el registro fuente B no cambia después de la
 transferencia.
@@ -660,7 +660,7 @@ caminos posibles. Para registros con 4 bits cada uno, se necesita un multiplexor
 de 2 a 1 líneas cuádruple, como se verá en una figura en el tema multiplexores.
 También se podrá ver otro ejemplo en el tema buses en la parte de memoria.
 
-<img src="img/circuitos-secuenciales-imagen-48.jpg" alt="Figura 8-3, uso de un multiplexor para transferir información de dos fuentes a un solo destino: los registros B y A (bits 4 a 1) llegan a las entradas 1 y 0 de un multiplexor cuádruple 2 × 1 (MUX, Figura 5-17) con línea de Selección; su salida va al Registro C, con entrada Carga; un inversor produce la señal Habilitar." style="width:13.018cm;height:9.832cm" />
+<img src="img/circuitos-secuenciales-imagen-48.jpg" alt="Figura 8-3, uso de un multiplexor para transferir información de dos fuentes a un solo destino: los registros B y A (bits 4 a 1) llegan a las entradas 1 y 0 de un multiplexor cuádruple 2 × 1 (MUX, Figura 5-17) con línea de Selección; su salida va al Registro C, con entrada Carga; un inversor produce la señal Habilitar." />
 
 ## Transferencia en Serie entre Registros
 
@@ -701,11 +701,11 @@ y el tiempo necesario para desplazar todo el contenido del registro de
 desplazamiento se llama **tiempo de palabra**. La mayoría de los computadores
 operan en un modo en paralelo ya que este es un modo más rápido de operación.
 
-<img src="img/circuitos-secuenciales-imagen-49.jpg" alt="Figura 7-7, registro de desplazamiento: cuatro flip-flops D en cascada, con Entrada serial (SI) a la izquierda, Salida serial (SO) a la derecha y CP común." style="width:14.924cm;height:5.08cm" />
+<img src="img/circuitos-secuenciales-imagen-49.jpg" alt="Figura 7-7, registro de desplazamiento: cuatro flip-flops D en cascada, con Entrada serial (SI) a la izquierda, Salida serial (SO) a la derecha y CP común." />
 
-<img src="img/circuitos-secuenciales-imagen-50.jpg" alt="Figura 7-8 (a), diagrama de bloque de la transferencia en serie del registro A al registro B: dos registros de desplazamiento con SI y SO; la SO de A se conecta a su propia SI y a la SI de B; una compuerta AND de Reloj y Control de desplazamiento genera CP." style="width:14.926cm;height:6.309cm" />
+<img src="img/circuitos-secuenciales-imagen-50.jpg" alt="Figura 7-8 (a), diagrama de bloque de la transferencia en serie del registro A al registro B: dos registros de desplazamiento con SI y SO; la SO de A se conecta a su propia SI y a la SI de B; una compuerta AND de Reloj y Control de desplazamiento genera CP." />
 
-<img src="img/circuitos-secuenciales-imagen-51.jpg" alt="Figura 7-8 (b), diagrama de tiempo para la transferencia en serie, suponiendo registros de 4 bits: formas de onda de Reloj, de Control de desplazamiento (con el intervalo Tiempo de palabra) y de CP, con cuatro pulsos T1, T2, T3 y T4." style="width:14.917cm;height:6.346cm" />
+<img src="img/circuitos-secuenciales-imagen-51.jpg" alt="Figura 7-8 (b), diagrama de tiempo para la transferencia en serie, suponiendo registros de 4 bits: formas de onda de Reloj, de Control de desplazamiento (con el intervalo Tiempo de palabra) y de CP, con cuatro pulsos T1, T2, T3 y T4." />
 
 ## Transferencia en Paralelo entre Registros
 
@@ -713,15 +713,15 @@ Puede transferirse la información de un registro B a otro A, bien por dos
 impulsos sucesivos, uno de puesta a cero, el otro de transferencia de los 1
 (figura a), bien por introducción forzada de los 0 y de los 1 (figura b y c).
 
-<img src="img/circuitos-secuenciales-imagen-52.jpg" alt="Fig. 70 (b), entrada forzada: los registros Ai y Ai-1 (entradas R y S) reciben las salidas de cuatro compuertas AND que combinan un pulso con las salidas Q̄ y Q de Bi y Bi-1." style="width:6.645cm;height:8.989cm" /><img src="img/circuitos-secuenciales-imagen-53.jpg" alt="Fig. 70 (c), entrada forzada: variante de la figura anterior, con inversores en las compuertas AND y solo la salida Q de Bi y Bi-1." style="width:6.844cm;height:8.994cm" />
+<img src="img/circuitos-secuenciales-imagen-52.jpg" alt="Fig. 70 (b), entrada forzada: los registros Ai y Ai-1 (entradas R y S) reciben las salidas de cuatro compuertas AND que combinan un pulso con las salidas Q̄ y Q de Bi y Bi-1." /><img src="img/circuitos-secuenciales-imagen-53.jpg" alt="Fig. 70 (c), entrada forzada: variante de la figura anterior, con inversores en las compuertas AND y solo la salida Q de Bi y Bi-1." />
 
-<img src="img/circuitos-secuenciales-imagen-54.jpg" alt="Pie de figura: «Fig. 70 Transferencias de registro a registro»." style="width:13.474cm;height:1.446cm" />
+<img src="img/circuitos-secuenciales-imagen-54.jpg" alt="Pie de figura: «Fig. 70 Transferencias de registro a registro»." />
 
-<img src="img/circuitos-secuenciales-imagen-55.jpg" alt="Fig. 70 (a), puesta a cero previa: los registros Ai y Ai-1 (entradas R y S) reciben un pulso de «puesta a cero» en R y, en S, la salida de dos compuertas AND que combinan el pulso de «transferencia de los 1» con Q de Bi y Bi-1." style="width:7.904cm;height:6.863cm" />
+<img src="img/circuitos-secuenciales-imagen-55.jpg" alt="Fig. 70 (a), puesta a cero previa: los registros Ai y Ai-1 (entradas R y S) reciben un pulso de «puesta a cero» en R y, en S, la salida de dos compuertas AND que combinan el pulso de «transferencia de los 1» con Q de Bi y Bi-1." />
 
 ## Registro con Carga en Paralelo
 
-<img src="img/circuitos-secuenciales-imagen-56.jpg" alt="Figura 7-2, registro de 4 bits con carga en paralelo: cuatro flip-flops SR (A1 a A4), entradas I1 a I4, líneas Carga, CP y Borrado, compuertas AND e inversores." style="width:13.508cm;height:16.189cm" />
+<img src="img/circuitos-secuenciales-imagen-56.jpg" alt="Figura 7-2, registro de 4 bits con carga en paralelo: cuatro flip-flops SR (A1 a A4), entradas I1 a I4, líneas Carga, CP y Borrado, compuertas AND e inversores." />
 
 La transferencia de nueva información a un registro se denomina como la carga
 del registro. Si todos los bits del registro se cargan simultáneamente con un
@@ -736,7 +736,7 @@ todos los flip – flops se borran asincrónicamente. Así, el valor de la entra
 se transfiere al registro, si el terminal de carga (Carga) y el terminal de
 borrado (Borrado) están en 1, y el pulso de reloj pasa de 1 a 0.
 
-<img src="img/circuitos-secuenciales-imagen-57.jpg" alt="Figura 7-3, registro con carga en paralelo con flip-flops D: cuatro flip-flops D (A1 a A4), entradas I1 a I4, líneas Carga, CP y Borrado, compuertas AND y OR." style="width:14.499cm;height:16.828cm" />
+<img src="img/circuitos-secuenciales-imagen-57.jpg" alt="Figura 7-3, registro con carga en paralelo con flip-flops D: cuatro flip-flops D (A1 a A4), entradas I1 a I4, líneas Carga, CP y Borrado, compuertas AND y OR." />
 
 La conexión de realimentación en cada flip – flop es necesaria cuando se usa el
 tipo de flip – flop D ya que no tiene una condición de entrada de **“no
@@ -809,7 +809,7 @@ operación del registro como se especifica en la tabla.
 En lugar de flip – flops D, se pueden utilizar RS siempre y cuando se coloque un
 inversor entre los terminales S y R.
 
-<img src="img/circuitos-secuenciales-imagen-58.jpg" alt="Figura 7-9, registro de desplazamiento bidireccional de 4 bits con carga en paralelo (la figura está girada 90° en el original): cuatro flip-flops D (A1 a A4) con multiplexores 4 × 1 de entradas 0 a 3, entradas en paralelo I1 a I4, salidas en paralelo, entradas en serie para desplazamiento a la derecha y a la izquierda, selección s1 s0, Borrado y CP." style="width:14.917cm;height:22.179cm" />
+<img src="img/circuitos-secuenciales-imagen-58.jpg" alt="Figura 7-9, registro de desplazamiento bidireccional de 4 bits con carga en paralelo (la figura está girada 90° en el original): cuatro flip-flops D (A1 a A4) con multiplexores 4 × 1 de entradas 0 a 3, entradas en paralelo I1 a I4, salidas en paralelo, entradas en serie para desplazamiento a la derecha y a la izquierda, selección s1 s0, Borrado y CP." />
 
 ## Contador
 
@@ -931,7 +931,7 @@ sistema digital.
 </tbody>
 </table>
 
-<img src="img/circuitos-secuenciales-imagen-59.jpg" alt="Figura 6-30, diagrama lógico de un contador binario de 3 bits: tres flip-flops T con salidas A2, A1 y A0, los Pulsos de cuenta como reloj común y una compuerta AND que forma la entrada T del flip-flop de mayor orden." style="width:13.653cm;height:6.061cm" />
+<img src="img/circuitos-secuenciales-imagen-59.jpg" alt="Figura 6-30, diagrama lógico de un contador binario de 3 bits: tres flip-flops T con salidas A2, A1 y A0, los Pulsos de cuenta como reloj común y una compuerta AND que forma la entrada T del flip-flop de mayor orden." />
 
 ## Contadores de Impulsos
 
@@ -946,7 +946,7 @@ consiguiente, el biestable debe ser complementado en todos los casos y debe
 propagarse el impulso solamente en aquellos casos en que el biestable estaba a 1
 antes de la complementación (condición para que haya arrastre).
 
-<img src="img/circuitos-secuenciales-imagen-60.jpg" alt="Fig. 76, contador binario: flip-flops T (Cn, …, C2, C1 y C0) con compuertas AND que propagan el arrastre entre etapas; el «impulso de cuenta» entra por la etapa de menor orden." style="width:14.921cm;height:4.374cm" />
+<img src="img/circuitos-secuenciales-imagen-60.jpg" alt="Fig. 76, contador binario: flip-flops T (Cn, …, C2, C1 y C0) con compuertas AND que propagan el arrastre entre etapas; el «impulso de cuenta» entra por la etapa de menor orden." />
 
 ## Contador Binario Creciente – Decreciente
 
@@ -985,7 +985,7 @@ abajo, ya que las salidas complementadas Q’ determinan los estados de las
 entradas T. Cuando ambas señales creciente y decreciente son 0, el registro no
 cambia de estado pero permanece en la misma cuenta.
 
-<img src="img/circuitos-secuenciales-imagen-61.jpg" alt="Figura 7-18, contador binario creciente-decreciente de 4 bits: flip-flops T (A1 a A4, con salidas Q y Q’) con compuertas AND y OR; entradas de control Creciente y Decreciente; salidas Arrastre Creciente y Arrastre Decreciente hacia la siguiente etapa; CP." style="width:14.924cm;height:10.019cm" />
+<img src="img/circuitos-secuenciales-imagen-61.jpg" alt="Figura 7-18, contador binario creciente-decreciente de 4 bits: flip-flops T (A1 a A4, con salidas Q y Q’) con compuertas AND y OR; entradas de control Creciente y Decreciente; salidas Arrastre Creciente y Arrastre Decreciente hacia la siguiente etapa; CP." />
 
 ## El Contador Decimal
 
@@ -1007,7 +1007,7 @@ circuito más simplificado. Para contar en decimal desde 0 hasta 99 se necesitan
 década. Los contadores multidécada pueden construirse conectando los contadores
 BDC en cascada, uno para cada década.
 
-<img src="img/circuitos-secuenciales-imagen-62.jpg" alt="Fig. 18, esquema lógico de un contador de décadas en código 8.4.2.1: cuatro flip-flops D3, D2, D1 y D0 con entradas R y C, compuertas lógicas, la entrada «impulso de cuenta» y la salida «arrastre»." style="width:14.61cm;height:4.759cm" />
+<img src="img/circuitos-secuenciales-imagen-62.jpg" alt="Fig. 18, esquema lógico de un contador de décadas en código 8.4.2.1: cuatro flip-flops D3, D2, D1 y D0 con entradas R y C, compuertas lógicas, la entrada «impulso de cuenta» y la salida «arrastre»." />
 
 ## Contador Binario con Carga en Paralelo
 
@@ -1026,7 +1026,7 @@ de los flip – flops de acuerdo a la secuencia de cuenta binaria. Si ambas
 entradas de control son 0, los pulsos de reloj no cambian el estado del
 registro.
 
-<img src="img/circuitos-secuenciales-imagen-63.jpg" alt="Tabla 7-6, tabla de función para el contador de la Figura, con columnas Borrado, CP, Carga, Conteo y Función: 0 X X X Borrar a 0; 1 X 0 0 No cambiar; 1 ↑ 1 X Cargar entradas; 1 ↑ 0 1 Contar siguiente estado binario." style="width:14.111cm;height:4.456cm" />
+<img src="img/circuitos-secuenciales-imagen-63.jpg" alt="Tabla 7-6, tabla de función para el contador de la Figura, con columnas Borrado, CP, Carga, Conteo y Función: 0 X X X Borrar a 0; 1 X 0 0 No cambiar; 1 ↑ 1 X Cargar entradas; 1 ↑ 0 1 Contar siguiente estado binario." />
 
 El terminal de salida del arrastre se convierte en 1 si todos los flip – flops
 son iguales a 1 mientras se habilita la entrada de cuenta. Esta es una condición
@@ -1043,7 +1043,7 @@ de carga y cuanta iguales a 0, las salidas no cambian bien sea aplique un pulso
 en el terminal CP o no. Un contador con carga en paralelo puede ser usado para
 generar cualquier número deseable de secuencias de cuenta.
 
-<img src="img/circuitos-secuenciales-imagen-64.jpg" alt="Figura 7-19, contador binario de 4 bits con carga en paralelo: flip-flops JK (A1 a A4), entradas I1 a I4, líneas Conteo, Carga, Borrado y CP, compuertas AND, OR e inversores y la salida Arrastre de salida." style="width:15.034cm;height:17.173cm" />
+<img src="img/circuitos-secuenciales-imagen-64.jpg" alt="Figura 7-19, contador binario de 4 bits con carga en paralelo: flip-flops JK (A1 a A4), entradas I1 a I4, líneas Conteo, Carga, Borrado y CP, compuertas AND, OR e inversores y la salida Arrastre de salida." />
 
 Un contador de N módulos (abreviado en inglés mod N) es un contador que pasa por
 una secuencia repetida de N cuentas. Por ejemplo, un contador binario de 4 bits
@@ -1228,7 +1228,7 @@ variables de control p<sub>1</sub> hasta p<sub>9</sub> son generadas por los
 circuitos lógicos de control y deben ser consideradas como funciones de control
 que inician las operaciones correspondientes de transferencia entre registros.
 
-<img src="img/circuitos-secuenciales-imagen-65.jpg" alt="Figura 9-17, diagrama de bloque del acumulador: el Registro A y el Circuito combinacional, que recibe las Variables de control y las Entradas de datos B; la salida del circuito combinacional va al Registro A y la salida del Registro A vuelve al circuito combinacional." style="width:10.16cm;height:8.2cm" />
+<img src="img/circuitos-secuenciales-imagen-65.jpg" alt="Figura 9-17, diagrama de bloque del acumulador: el Registro A y el Circuito combinacional, que recibe las Variables de control y las Entradas de datos B; la salida del circuito combinacional va al Registro A y la salida del Registro A vuelve al circuito combinacional." />
 
 El registro A es un registro fuente de todas las microoperaciones listadas.
 
@@ -1236,7 +1236,7 @@ El registro B se usa como un segundo registro fuente para microoperaciones que
 necesitan dos operandos. El registro B se asume que está conectado al acumulador
 y suministra las entradas al circuito secuencial.
 
-<img src="img/circuitos-secuenciales-imagen-66.jpg" alt="Tabla 9-10, lista de microoperaciones de un acumulador (variable de control, microoperación, nombre): p1, A ← A + B, Sumar; p2, A ← 0, Borrar; p3, A ← Ā, Complementar; p4, A ← A ∧ B, AND; p5, A ← A ∨ B, OR; p6, A ← A ⊕ B, OR-exclusiva; p7, A ← shr A, Desplazar a la derecha; p8, A ← shl A, Desplazar a la izquierda; p9, A ← A + 1, Incremento; Si (A = 0) entonces (Z = 1), Comprobar el cero." style="width:11.749cm;height:7.535cm" />
+<img src="img/circuitos-secuenciales-imagen-66.jpg" alt="Tabla 9-10, lista de microoperaciones de un acumulador (variable de control, microoperación, nombre): p1, A ← A + B, Sumar; p2, A ← 0, Borrar; p3, A ← Ā, Complementar; p4, A ← A ∧ B, AND; p5, A ← A ∨ B, OR; p6, A ← A ⊕ B, OR-exclusiva; p7, A ← shr A, Desplazar a la derecha; p8, A ← shl A, Desplazar a la izquierda; p9, A ← A + 1, Incremento; Si (A = 0) entonces (Z = 1), Comprobar el cero." />
 
 El registro destino para todas las microoperaciones es siempre el registro A. La
 nueva información transferida a A constituye el siguiente estado del circuito
@@ -1308,7 +1308,7 @@ fueron deducidos para las microoperaciones individuales. Las variables de
 control son excluyentes mutuamente de manera que los circuitos lógicos
 correspondientes pueden ser con una operación OR.
 
-<img src="img/circuitos-secuenciales-imagen-67.jpg" alt="Figura 9-22, una etapa típica del acumulador: un flip-flop JK (Ai) cuyas entradas J y K se forman con compuertas AND y OR a partir de las variables de control p1 a p8 (Sumar, Borrar, Complementar, AND, OR, OR-exclusiva, Desplazamiento a la derecha y a la izquierda), con las entradas Bi, Ci, Ai-1, Ai+1, Ei y zi y las salidas Ci+1, Ei+1 y zi+1." style="width:15.132cm;height:17.454cm" />
+<img src="img/circuitos-secuenciales-imagen-67.jpg" alt="Figura 9-22, una etapa típica del acumulador: un flip-flop JK (Ai) cuyas entradas J y K se forman con compuertas AND y OR a partir de las variables de control p1 a p8 (Sumar, Borrar, Complementar, AND, OR, OR-exclusiva, Desplazamiento a la derecha y a la izquierda), con las entradas Bi, Ci, Ai-1, Ai+1, Ei y zi y las salidas Ci+1, Ei+1 y zi+1." />
 
 Cada etapa del acumulador tiene ocho entradas de control p<sub>1</sub> hasta
 p<sub>8</sub> que indican una de las 8 microoperaciones posibles. La variable de
@@ -1337,7 +1337,7 @@ de la figura anterior. La operación de incremento se habilita con la variable d
 control p<sub>9</sub> en la primera etapa. Los otros bloques reciben el
 incremento de arrastre de la etapa previa.
 
-<img src="img/circuitos-secuenciales-imagen-68.jpg" alt="Figura 9-23, acumulador de 4 bits construido con cuatro etapas (la figura está girada 90° en el original): cuatro bloques numerados de 1 a 4, con entradas B1 a B4, variables de control p1 a p8, CP, entradas en serie, arrastres de entrada y de salida, incremento y Z." style="width:11.222cm;height:20.616cm" />
+<img src="img/circuitos-secuenciales-imagen-68.jpg" alt="Figura 9-23, acumulador de 4 bits construido con cuatro etapas (la figura está girada 90° en el original): cuatro bloques numerados de 1 a 4, con entradas B1 a B4, variables de control p1 a p8, CP, entradas en serie, arrastres de entrada y de salida, incremento y Z." />
 
 ## Operaciones de Desplazamiento
 
@@ -1346,7 +1346,7 @@ lógicas, en cuyo caso posee un carácter puramente combinacional. La figura 5
 representa un operador de esta clase, colocado entre dos buses, para realizar
 desplazamientos circulares.
 
-<img src="img/circuitos-secuenciales-imagen-69.jpg" alt="Fig. 5, operador combinacional de desplazamiento: bus fuente, bus resultado y líneas de órdenes de desplazamiento unidos por compuertas AND." style="width:15cm;height:5.572cm" />
+<img src="img/circuitos-secuenciales-imagen-69.jpg" alt="Fig. 5, operador combinacional de desplazamiento: bus fuente, bus resultado y líneas de órdenes de desplazamiento unidos por compuertas AND." />
 
 También puede montarse el acumulador como un registro de desplazamiento. En los
 operadores de las máquinas pequeñas no puede ejecutarse generalmente más que un
@@ -1362,7 +1362,7 @@ importantes, el acumulador está cableado de tal manera que puedan ejecutarse
 desplazamientos de 1, 2, 3,…, k posiciones, a derecha o izquierda, a la
 recepción de cada impulso de reloj.
 
-<img src="img/circuitos-secuenciales-imagen-70.jpg" alt="Fig. 6, gobierno secuencial de desplazamientos por medio de un descontador: el acumulador de desplazamientos A y el descontador C, con las señales DESD, DESI, «fin de desplazamiento» y reloj." style="width:14.923cm;height:6.922cm" />
+<img src="img/circuitos-secuenciales-imagen-70.jpg" alt="Fig. 6, gobierno secuencial de desplazamientos por medio de un descontador: el acumulador de desplazamientos A y el descontador C, con las señales DESD, DESI, «fin de desplazamiento» y reloj." />
 
 ## CIRCUITOS INTEGRADOS
 
@@ -1374,7 +1374,7 @@ integrados vienen en dos clases de pastillas, la pastilla plana y la pastilla de
 hilara doble de patillas. La última es la más usada debido a su bajo costo y
 fácil instalación en los circuitos impresos.
 
-<img src="img/circuitos-secuenciales-imagen-71.jpg" alt="Figura 1-8, circuitos integrados: dibujo de una «Pastilla plana» y de una «Pastilla de hilera doble de patillas»." style="width:11.434cm;height:5.168cm" />
+<img src="img/circuitos-secuenciales-imagen-71.jpg" alt="Figura 1-8, circuitos integrados: dibujo de una «Pastilla plana» y de una «Pastilla de hilera doble de patillas»." />
 
 ## Características
 

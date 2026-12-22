@@ -226,11 +226,14 @@ había alterado la estructura:
   valores de las tablas de verdad y de excitación que son imágenes se leyeron de
   las imágenes.
 - **Pendiente.** Como en UT-1, en el `.odt` cada figura raster se muestra
-  recortada (`fo:clip`) y la nota muestra la imagen completa; no se verificó el
-  aspecto en Word. El nombre de la persona que consta como creadora en los
-  metadatos del `.odt` no se publica (solo las fechas). Cada página lleva
-  encabezado («UNIVERSIDAD TECNOLOGICA NACIONAL - F.R.R. / ARQUITECTURA DE
-  COMPUTADORAS / SECUENCIALES») y pie («Página N»); no se repiten en la nota.
+  recortada (`fo:clip`) y con un tamaño propio; la nota muestra la imagen
+  completa y sin ese tamaño, que deformaría 52 de las 71 figuras (la relación de
+  aspecto del marco difiere más de 5 % de la de la imagen); algunas conservan
+  margen blanco. No se verificó el aspecto en Word. El nombre de la persona que
+  consta como creadora en los metadatos del `.odt` no se publica (solo las
+  fechas). Cada página lleva encabezado («UNIVERSIDAD TECNOLOGICA NACIONAL -
+  F.R.R. / ARQUITECTURA DE COMPUTADORAS / SECUENCIALES») y pie («Página N»); no
+  se repiten en la nota.
 
 ## Recorrido para revisar
 
