@@ -255,3 +255,103 @@ renderizada con LibreOffice a 150 dpi. La página es la del PDF de LibreOffice.
 | `introduccion-dibujo-11.png` | `02` p. 8 | Mantisa entera y mantisa fraccionaria |
 | `introduccion-dibujo-12.png` | `02` p. 8 | Cadena decimal de longitud variable |
 | `introduccion-dibujo-13.png` | `02` p. 13 | Último paso de la tabla del código de Gray |
+
+## UT-3 teoría
+
+Nota:
+[circuitos-secuenciales.md](../../notes/2019/teoria/circuitos-secuenciales/circuitos-secuenciales.md).
+Origen: `03 - Circuitos Digitales (Secuenciales).odt`. El original usa 72 veces
+71 imágenes: el archivo `circuitos-secuenciales-imagen-44.jpg` aparece dos veces
+en el `.odt` (la segunda, recortada para mostrar solo su pie «Fig. 46. Biestable
+con complementación»); la nota lo muestra una vez, completo.
+
+| Nombre anterior (`Pictures/`) | Nombre actual (`img/`) |
+| -- | -- |
+| `1000000000000311000001FD2A1ABC7D.jpg` | `circuitos-secuenciales-imagen-01.jpg` |
+| `100000000000022D00000132174C3328.jpg` | `circuitos-secuenciales-imagen-02.jpg` |
+| `10000000000003CE00000175C221D119.jpg` | `circuitos-secuenciales-imagen-03.jpg` |
+| `100000000000017A0000015DBC712F2A.jpg` | `circuitos-secuenciales-imagen-04.jpg` |
+| `100000000000010B0000011EF4B7F201.jpg` | `circuitos-secuenciales-imagen-05.jpg` |
+| `100000000000024C0000029D9582060D.jpg` | `circuitos-secuenciales-imagen-06.jpg` |
+| `100000000000038C0000010F5655C35A.jpg` | `circuitos-secuenciales-imagen-07.jpg` |
+| `10000000000003B10000017B69D52823.jpg` | `circuitos-secuenciales-imagen-08.jpg` |
+| `100000000000025E000001409EC667F0.jpg` | `circuitos-secuenciales-imagen-09.jpg` |
+| `100000000000010B0000011E4E6820AC.jpg` | `circuitos-secuenciales-imagen-10.jpg` |
+| `100000000000039B000003A2E10B60F7.jpg` | `circuitos-secuenciales-imagen-11.jpg` |
+| `100000000000044A000001CDF2FA2640.jpg` | `circuitos-secuenciales-imagen-12.jpg` |
+| `10000000000002470000021146A5D2F6.jpg` | `circuitos-secuenciales-imagen-13.jpg` |
+| `100000000000024700000211F7CECF4E.jpg` | `circuitos-secuenciales-imagen-14.jpg` |
+| `10000000000000F70000016C8034B8A2.jpg` | `circuitos-secuenciales-imagen-15.jpg` |
+| `10000000000001840000016C07A2D1B9.jpg` | `circuitos-secuenciales-imagen-16.jpg` |
+| `100000000000030C000001A68E389726.jpg` | `circuitos-secuenciales-imagen-17.jpg` |
+| `10000000000001620000018D9406149F.jpg` | `circuitos-secuenciales-imagen-18.jpg` |
+| `10000000000001A10000018DF95EC034.jpg` | `circuitos-secuenciales-imagen-19.jpg` |
+| `100000000000025A00000223F82F6DEB.jpg` | `circuitos-secuenciales-imagen-20.jpg` |
+| `10000000000000F7000001375AE8DB2E.jpg` | `circuitos-secuenciales-imagen-21.jpg` |
+| `1000000000000324000001D6E070B037.jpg` | `circuitos-secuenciales-imagen-22.jpg` |
+| `10000000000001D7000001EF33C78F4D.jpg` | `circuitos-secuenciales-imagen-23.jpg` |
+| `10000000000001D7000001EFADC3DF37.jpg` | `circuitos-secuenciales-imagen-24.jpg` |
+| `100000000000010F00000128D0974989.jpg` | `circuitos-secuenciales-imagen-25.jpg` |
+| `10000000000001750000014F7F6875FF.jpg` | `circuitos-secuenciales-imagen-26.jpg` |
+| `1000000000000371000001EE9683FBF3.jpg` | `circuitos-secuenciales-imagen-27.jpg` |
+| `100000000000033C000001B50995E498.jpg` | `circuitos-secuenciales-imagen-28.jpg` |
+| `10000000000003E1000001E59280D203.jpg` | `circuitos-secuenciales-imagen-29.jpg` |
+| `10000000000003C7000002249ACF4B94.jpg` | `circuitos-secuenciales-imagen-30.jpg` |
+| `100000000000014000000101960A7D28.jpg` | `circuitos-secuenciales-imagen-31.jpg` |
+| `10000000000001E4000001010EC5E0AB.jpg` | `circuitos-secuenciales-imagen-32.jpg` |
+| `1000000000000131000000E902443FC7.jpg` | `circuitos-secuenciales-imagen-33.jpg` |
+| `10000000000001E4000000E93CD6D008.jpg` | `circuitos-secuenciales-imagen-34.jpg` |
+| `10000000000002AB000000DA6A2ECFAD.jpg` | `circuitos-secuenciales-imagen-35.jpg` |
+| `10000000000001920000009B80653AB2.jpg` | `circuitos-secuenciales-imagen-36.jpg` |
+| `10000000000001A10000009B9B3D1A64.jpg` | `circuitos-secuenciales-imagen-37.jpg` |
+| `10000000000001A00000009BFC09C751.jpg` | `circuitos-secuenciales-imagen-38.jpg` |
+| `10000000000001A10000009B5E50111F.jpg` | `circuitos-secuenciales-imagen-39.jpg` |
+| `100000000000025400000075BBFC807C.jpg` | `circuitos-secuenciales-imagen-40.jpg` |
+| `10000000000004C80000026D0C8CEE3A.jpg` | `circuitos-secuenciales-imagen-41.jpg` |
+| `100000000000039300000128C08CA73B.jpg` | `circuitos-secuenciales-imagen-42.jpg` |
+| `10000000000001BA0000010142030EE7.jpg` | `circuitos-secuenciales-imagen-43.jpg` |
+| `10000000000001BA00000101BA93C925.jpg` | `circuitos-secuenciales-imagen-44.jpg` |
+| `10000000000003770000014FC3B669B9.jpg` | `circuitos-secuenciales-imagen-45.jpg` |
+| `10000000000003770000014F12D64AF6.jpg` | `circuitos-secuenciales-imagen-46.jpg` |
+| `100000000000034B0000014F8B9145A6.jpg` | `circuitos-secuenciales-imagen-47.jpg` |
+| `100000000000033C0000021A6E240647.jpg` | `circuitos-secuenciales-imagen-48.jpg` |
+| `100000000000037700000127C715D035.jpg` | `circuitos-secuenciales-imagen-49.jpg` |
+| `10000000000003B00000016C4C53B2F5.jpg` | `circuitos-secuenciales-imagen-50.jpg` |
+| `10000000000003B10000018D2B7E2D48.jpg` | `circuitos-secuenciales-imagen-51.jpg` |
+| `1000000000000127000001318554ACB9.jpg` | `circuitos-secuenciales-imagen-52.jpg` |
+| `10000000000001270000013108183B3D.jpg` | `circuitos-secuenciales-imagen-53.jpg` |
+| `10000000000001DF0000006161B22472.jpg` | `circuitos-secuenciales-imagen-54.jpg` |
+| `100000000000018D000001316E5D5A4D.jpg` | `circuitos-secuenciales-imagen-55.jpg` |
+| `100000000000035E000003B1FF07408D.jpg` | `circuitos-secuenciales-imagen-56.jpg` |
+| `10000000000003B50000042A0C727147.jpg` | `circuitos-secuenciales-imagen-57.jpg` |
+| `10000000000003A300000551E92BF548.jpg` | `circuitos-secuenciales-imagen-58.jpg` |
+| `100000000000036F000001ABFC524812.jpg` | `circuitos-secuenciales-imagen-59.jpg` |
+| `10000000000002EA000001198D9F1123.jpg` | `circuitos-secuenciales-imagen-60.jpg` |
+| `1000000000000555000003253C3E394B.jpg` | `circuitos-secuenciales-imagen-61.jpg` |
+| `10000000000003300000013B1331B8F0.jpg` | `circuitos-secuenciales-imagen-62.jpg` |
+| `100000000000043B00000115D2505541.jpg` | `circuitos-secuenciales-imagen-63.jpg` |
+| `100000000000043B000004D3EA1E6590.jpg` | `circuitos-secuenciales-imagen-64.jpg` |
+| `10000000000002B9000001F38C182EC1.jpg` | `circuitos-secuenciales-imagen-65.jpg` |
+| `100000000000035000000223EFBFACC9.jpg` | `circuitos-secuenciales-imagen-66.jpg` |
+| `10000000000004720000051319C2930E.jpg` | `circuitos-secuenciales-imagen-67.jpg` |
+| `100000000000031B000004FF6BD83957.jpg` | `circuitos-secuenciales-imagen-68.jpg` |
+| `10000000000003150000013BBEFD7128.jpg` | `circuitos-secuenciales-imagen-69.jpg` |
+| `10000000000002FD00000137A6EEAF5D.jpg` | `circuitos-secuenciales-imagen-70.jpg` |
+| `100000000000034B0000015D21CB2C73.jpg` | `circuitos-secuenciales-imagen-71.jpg` |
+
+Recortes de dibujos vectoriales (`img/circuitos-secuenciales-dibujo-NN.png`). No
+eran imágenes del `.odt` sino formas y cuadros de texto; se recortaron de la
+página renderizada con LibreOffice a 150 dpi. La página es la del PDF de
+LibreOffice.
+
+| Archivo | Origen | Contenido |
+| -- | -- | -- |
+| `circuitos-secuenciales-dibujo-01.png` | p. 1 | Máquina de estados finitos (entradas, circuito combinacional, salidas, variables de estado, elementos de retardo y señal de sincronismo) |
+| `circuitos-secuenciales-dibujo-02.png` | p. 2 | Circuito Lógico Secuencial (entradas A y B, salida S) |
+| `circuitos-secuenciales-dibujo-03.png` | p. 3 | Circuito Secuencial (circuito combinacional y memoria con E1, E2, S, H1, H2, M1 y M2) |
+| `circuitos-secuenciales-dibujo-04.png` | p. 5 | Clasificación de los flip-flops RS, JK, D, T y M-S en asincrónicos y sincrónicos |
+| `circuitos-secuenciales-dibujo-05.png` | p. 9 | Comportamiento temporal del flip-flop RS (S, R, Q, Q’, Δt y 2 Δt) |
+| `circuitos-secuenciales-dibujo-06.png` | p. 10 | Señal de reloj: amplitud, tiempo y período |
+| `circuitos-secuenciales-dibujo-07.png` | p. 36 | Operación de lectura de memoria (MAR = 42, MBR) |
+| `circuitos-secuenciales-dibujo-08.png` | p. 36 | Operación de escritura de memoria (MAR = 42, MBR) |
+| `circuitos-secuenciales-dibujo-09.png` | p. 37 | Figura 9-4, procesador con un registro acumulador |

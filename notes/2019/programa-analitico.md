@@ -95,7 +95,8 @@ concepto, tipos.
 
 ## UNIDAD TEMATICA III: CIRCUITOS SECUENCIALES
 
-📒 **Apuntes:** [teoria/UT-3/](teoria/UT-3/)
+📒 **Apuntes:**
+[teoria/circuitos-secuenciales/circuitos-secuenciales.md](teoria/circuitos-secuenciales/circuitos-secuenciales.md)
 
 **CONTENIDOS:** Circuitos secuenciales. Elementos de memoria: Biestables,
 distintos tipos. Registros: contadores. Registros de desplazamiento, de
