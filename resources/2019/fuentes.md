@@ -27,6 +27,7 @@ cada documento.
 | `2019/Apunte_de_Arquitectura/01 - Introduccion.odt` | Teoría de UT-2 (introducción), 21 páginas (LibreOffice y metadatos); título de los metadatos «Principio de funcionamiento del computador»; creado el 2005-09-27 y modificado el 2009-12-31; 13 figuras; verificado el 2026-12-21 | `ba51bf1a47ada26f5b559cc05f92930cd9cf4a6ec41749bd8ae23c3417487301` |
 | `2019/Apunte_de_Arquitectura/02 - Sistemas numericos.odt` | Teoría de UT-2 (representación de los números y codificación), 21 páginas, sin figuras raster; creado el 2005-06-13 y modificado el 2009-12-31; verificado el 2026-12-21 | `d97cd7e36f3f2a28b627285808ed815cc487fe23c8a45b16b73a943b93f3f49f` |
 | `2019/Apunte_de_Arquitectura/03 - Circuitos Digitales (Combinacionales).odt` | Teoría de UT-1, 27 páginas en LibreOffice (28 en los metadatos); título «CIRCUITOS DIGITALES»; creado el 2005-09-28 y modificado el 2009-12-31; 29 figuras; verificado el 2026-12-21 | `3dd21864fe73e564a9bacfe095324d7992020dc560eec02c5330e1e3663c4b1d` |
+| `2019/Apunte_de_Arquitectura/03 - Circuitos Digitales (Secuenciales).odt` | Teoría de UT-3, 47 páginas en LibreOffice (48 en los metadatos); título «CIRCUITOS SECUENCIALES»; creado el 2005-10-28 y modificado el 2009-12-31; 71 figuras (72 usos) y 4 tablas; verificado el 2026-12-22 | `d3d0ee7c0a5eada2921aaedb354b6e6a3793262f1d5572aacbf502f10116c521` |
 
 ## Criterios de transcripción
 
@@ -55,8 +56,9 @@ cada documento.
   2026-12-20 a `circuitos-combinacionales` y `sistemas-numericos-y-codificacion`
   (sus `README.md`, a `indice-de-practica.md`). Las carpetas `UT-1` y `UT-2` de
   teoría pasaron el 2026-12-21 a `circuitos-combinacionales` y
-  `introduccion-a-la-arquitectura-de-computadoras`; `UT-3` y `UT-5` conservan su
-  nombre anterior hasta una revisión propia.
+  `introduccion-a-la-arquitectura-de-computadoras`, y la `UT-3` de teoría pasó
+  el 2026-12-22 a `circuitos-secuenciales`; `UT-5` conserva su nombre anterior
+  hasta una revisión propia.
 - Las 132 figuras de UT-4 y UT-6 pasaron de `Pictures/<hash>` a
   `img/<tema>-imagen-NN`; la correspondencia está en
   [mapa-de-imagenes.md](mapa-de-imagenes.md). Los textos alternativos son
@@ -168,6 +170,68 @@ conversión había perdido todo lo dibujado con formas del procesador de textos:
   F.R.R. / ARQUITECTURA DE COMPUTADORAS» y el tema) y pie («Página N»); no se
   repiten en las notas.
 
+## Verificación de la teoría de UT-3 (2026-12-22)
+
+La nota de teoría (`UT-3/README.md`, del `.odt`
+`03 - Circuitos Digitales (Secuenciales).odt`) venía de una conversión
+automática (Pandoc). Se comparó con el texto del `.odt` (párrafos, listas,
+tablas, cuadros de texto y formas, extraídos del `content.xml`) y con las 47
+páginas renderizadas con LibreOffice a 100 dpi (ocho de ellas también a 150
+dpi). La nota pasó a `circuitos-secuenciales` y sus 71 figuras de
+`Pictures/<hash>` a `img/circuitos-secuenciales-imagen-NN`; la correspondencia
+está en [mapa-de-imagenes.md](mapa-de-imagenes.md). Los bytes de las 71 figuras
+raster coinciden con los del `.odt` (SHA-256). El título original «CIRCUITOS
+SECUENCIALES» se conserva en una nota bajo el título editorial y el índice
+«Contenido» no es del original.
+
+El texto estaba casi completo (coincidencia de palabras de 0,986), pero la
+conversión había perdido todo lo dibujado con formas del procesador de textos y
+había alterado la estructura:
+
+- **Dibujos vectoriales.** Los nueve dibujos (la máquina de estados finitos, el
+  circuito lógico secuencial, el circuito secuencial con memoria, la
+  clasificación de flip-flops con llaves, el comportamiento temporal del RS, la
+  señal de reloj, las operaciones de lectura y escritura de memoria y la figura
+  9-4 del procesador con acumulador) se reprodujeron como PNG recortados de la
+  página renderizada con LibreOffice a 150 dpi; los rótulos de cada uno están en
+  su texto alternativo. Las ecuaciones de los cuadros de texto de las páginas 2
+  y 3 (`S ≠ f (A, B)`, `Q (t+1) = g (M₁, M₂)`, etc.) se transcribieron como
+  texto, y las flechas dibujadas de las transferencias (`A ← B`, `C ← A`,
+  `C ← B`, `T₁: A ← 0`, `T₂: A ← A + R1`, `T₃: A ← A + R2`), que en la
+  conversión habían quedado como «A B» o «A 0», se restituyeron como `←`.
+- **Estructura.** La clasificación con llaves había quedado como encabezados
+  falsos (`## Flip – Flop RS Flip – Flop JK`); los títulos del original, que son
+  párrafos en negrita sin estilo de título, pasaron a encabezados `##`; los
+  cuatro subrayados (`Elementos biestables elementales:`,
+  `Otras Consideraciones` —dos veces— y `Explicación de las operaciones:`)
+  estaban como cursiva y pasaron a `<ins>`, porque el original no tiene
+  cursivas; las negritas dañadas alrededor de subíndices
+  (`**Agregar B a A (p**<sub>**1**</sub>**):**`) se repararon. Las dos tablas
+  GFM tenían una fila de encabezado vacía; la fila real pasó a encabezado y la
+  fila de encabezado repetida de la tabla de circuitos integrados quedó en
+  negrita, como en el original. Las dos tablas con celdas combinadas (control de
+  modo y secuencia de cuenta) siguen en HTML.
+- **Lint.** Los 74 avisos previos de markdownlint (72 imágenes sin texto
+  alternativo y 2 negritas usadas como título) pasaron a 0.
+- Se conservan las erratas del original («Bascula», «exitado», «BDC», «te rompí
+  el agujero», el paréntesis sin cerrar de `9₍₁₀₎`) y el orden de las figuras:
+  la figura 9-17 va antes de los párrafos sobre el registro B y la tabla 9-10
+  después, como en el original.
+- La imagen del símbolo del biestable con complementación aparece dos veces en
+  el `.odt`; la segunda vez recortada para mostrar solo su pie. La nota la
+  muestra una vez, completa. Las figuras 7-9 y 9-23 están giradas 90° en el
+  original y se muestran así.
+- Los textos alternativos de las 71 figuras raster y de los 9 recortes son
+  descripciones escritas por un modelo con visión, sin revisión humana; los
+  valores de las tablas de verdad y de excitación que son imágenes se leyeron de
+  las imágenes.
+- **Pendiente.** Como en UT-1, en el `.odt` cada figura raster se muestra
+  recortada (`fo:clip`) y la nota muestra la imagen completa; no se verificó el
+  aspecto en Word. El nombre de la persona que consta como creadora en los
+  metadatos del `.odt` no se publica (solo las fechas). Cada página lleva
+  encabezado («UNIVERSIDAD TECNOLOGICA NACIONAL - F.R.R. / ARQUITECTURA DE
+  COMPUTADORAS / SECUENCIALES») y pie («Página N»); no se repiten en la nota.
+
 ## Recorrido para revisar
 
 - [Autoestudio](../../notes/2019/guia-autoestudio/guia-autoestudio.md).
@@ -177,6 +241,7 @@ conversión había perdido todo lo dibujado con formas del procesador de textos:
   [de sistemas numéricos](../../notes/2019/practica/sistemas-numericos-y-codificacion/guia-sistemas-numericos.md).
 - [UT-1: teoría de circuitos combinacionales](../../notes/2019/teoria/circuitos-combinacionales/circuitos-combinacionales.md).
 - [UT-2: introducción, sistemas numéricos y codificación](../../notes/2019/teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md).
+- [UT-3: teoría de circuitos secuenciales](../../notes/2019/teoria/circuitos-secuenciales/circuitos-secuenciales.md).
 - [UT-4: teoría con figuras recuperadas](../../notes/2019/teoria/arquitectura-de-los-procesadores/arquitectura-de-los-procesadores.md).
 - [UT-6: teoría con figuras recuperadas](../../notes/2019/teoria/unidades-de-entrada-salida/unidades-de-entrada-salida.md).
 - [Proyecto ABACUS](../../notes/2019/practica/arquitectura-de-los-procesadores/proyecto-abacus.md).

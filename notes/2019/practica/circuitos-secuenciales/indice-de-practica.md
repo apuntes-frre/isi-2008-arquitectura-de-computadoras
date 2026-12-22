@@ -1,7 +1,7 @@
 # Práctica — Unidad Temática III: Circuitos Secuenciales
 
 Guías de trabajos prácticos de la UT-3. Ver los apuntes teóricos en
-[../../teoria/UT-3/](../../teoria/UT-3/).
+[../../teoria/circuitos-secuenciales/circuitos-secuenciales.md](../../teoria/circuitos-secuenciales/circuitos-secuenciales.md).
 
 ## Guías
 
