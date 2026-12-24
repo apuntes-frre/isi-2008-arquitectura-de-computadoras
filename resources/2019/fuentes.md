@@ -28,6 +28,7 @@ cada documento.
 | `2019/Apunte_de_Arquitectura/02 - Sistemas numericos.odt` | Teoría de UT-2 (representación de los números y codificación), 21 páginas, sin figuras raster; creado el 2005-06-13 y modificado el 2009-12-31; verificado el 2026-12-21 | `d97cd7e36f3f2a28b627285808ed815cc487fe23c8a45b16b73a943b93f3f49f` |
 | `2019/Apunte_de_Arquitectura/03 - Circuitos Digitales (Combinacionales).odt` | Teoría de UT-1, 27 páginas en LibreOffice (28 en los metadatos); título «CIRCUITOS DIGITALES»; creado el 2005-09-28 y modificado el 2009-12-31; 29 figuras; verificado el 2026-12-21 | `3dd21864fe73e564a9bacfe095324d7992020dc560eec02c5330e1e3663c4b1d` |
 | `2019/Apunte_de_Arquitectura/03 - Circuitos Digitales (Secuenciales).odt` | Teoría de UT-3, 47 páginas en LibreOffice (48 en los metadatos); título «CIRCUITOS SECUENCIALES»; creado el 2005-10-28 y modificado el 2009-12-31; 71 figuras (72 usos) y 4 tablas; verificado el 2026-12-22 | `d3d0ee7c0a5eada2921aaedb354b6e6a3793262f1d5572aacbf502f10116c521` |
+| `2019/Apunte_de_Arquitectura/09 - Lenguaje maquina.odt` | Teoría de UT-5, 17 páginas (LibreOffice y metadatos); título de los metadatos «LENGUAJE DE MAQUINA» y primera línea «ELEMENTOS DEL LENGUAJE DE MAQUINA»; creado el 2005-06-06 y modificado el 2009-12-31; 2 figuras raster, 1 dibujo vectorial y 3 tablas; verificado el 2026-12-24 | `e7697d406c3cbab0439d28ed2fe9a7021b210aa9d1942781fbca4c43f1a40acd` |
 
 ## Criterios de transcripción
 
@@ -57,8 +58,8 @@ cada documento.
   (sus `README.md`, a `indice-de-practica.md`). Las carpetas `UT-1` y `UT-2` de
   teoría pasaron el 2026-12-21 a `circuitos-combinacionales` y
   `introduccion-a-la-arquitectura-de-computadoras`, y la `UT-3` de teoría pasó
-  el 2026-12-22 a `circuitos-secuenciales`; `UT-5` conserva su nombre anterior
-  hasta una revisión propia.
+  el 2026-12-22 a `circuitos-secuenciales`, y la `UT-5` de teoría pasó el
+  2026-12-24 a `lenguaje-de-maquina`.
 - Las 132 figuras de UT-4 y UT-6 pasaron de `Pictures/<hash>` a
   `img/<tema>-imagen-NN`; la correspondencia está en
   [mapa-de-imagenes.md](mapa-de-imagenes.md). Los textos alternativos son
@@ -66,7 +67,8 @@ cada documento.
 - Los caracteres de fuente privada de UT-4 se verificaron contra páginas del
   original renderizadas con LibreOffice: 17 `U+F0E0` (Wingdings) son `→` (ALU p.
   18; pipe-line pp. 7, 18 y 19) y 14 `U+F051` (Symbol) son `Θ` (UCP p. 41). Los
-  16 caracteres privados de la teoría de UT-5 siguen sin revisar.
+  17 caracteres `U+F0E0` de la teoría de UT-5 (eran 17 y no 16) son `→` y se
+  verificaron el 2026-12-24 contra las pp. 2 y 3 del `.odt` renderizado.
 - La tabla de ecuaciones lógicas de ABACUS (UCP pp. 41–42) quedó rota en la
   conversión: un bloque `math` sin cerrar absorbía unas 1100 líneas posteriores
   de la nota (microprogramación, pipe-line y Tomasulo). Se reconstruyó como
@@ -235,6 +237,70 @@ había alterado la estructura:
   F.R.R. / ARQUITECTURA DE COMPUTADORAS / SECUENCIALES») y pie («Página N»); no
   se repiten en la nota.
 
+## Verificación de la teoría de UT-5 (2026-12-24)
+
+La nota de teoría (`UT-5/README.md`, del `.odt` `09 - Lenguaje maquina.odt`)
+venía de una conversión automática (Pandoc). Se comparó con el texto del `.odt`
+(párrafos, listas, tablas, cuadros de texto y formas, extraídos del
+`content.xml`) y con las 17 páginas renderizadas con LibreOffice a 100 dpi, que
+se miraron una por una. La nota pasó a `lenguaje-de-maquina` y sus 2 figuras de
+`Pictures/<hash>` a `img/lenguaje-de-maquina-imagen-NN`; la correspondencia está
+en [mapa-de-imagenes.md](mapa-de-imagenes.md). Los bytes de las 2 figuras raster
+coinciden con los del `.odt` (SHA-256). El título original «ELEMENTOS DEL
+LENGUAJE DE MAQUINA» (los metadatos dicen «LENGUAJE DE MAQUINA») se conserva en
+una nota bajo el título editorial y el índice «Contenido» no es del original.
+
+El texto estaba casi completo (coincidencia de palabras de 0,978 antes y 0,988
+después; lo que resta son espacios alrededor de subíndices y los rótulos `a)`,
+`b)` y `a.` de las listas del original), pero la conversión había perdido todo
+lo dibujado con formas del procesador de textos y había alterado la estructura:
+
+- **Cajas de formato.** No estaban la caja `CO | Dirección`, las cajas de las
+  máquinas de 4, 3 y 2 direcciones, el registro de instrucción de Superabacus
+  (`CO`, `I`, `CD`, `X`, `R`, `D`) ni las siete cajas con el código de operación
+  de las instrucciones (0101, 1001, 1100, 0001, 1101, 1101 y 0010, con «CO» y
+  «ZONA DE DIRECCION (D)» debajo). Pasaron a tablas GFM: en las cajas de código,
+  la caja es la fila de encabezado y los rótulos van en la fila siguiente.
+- **Dibujo vectorial.** El diagrama de la máquina genérica de Meinadier (p. 14)
+  se reprodujo como PNG recortado de la página renderizada con LibreOffice a 150
+  dpi; sus rótulos (SAC, AC, ENP, INCP, P, SRP, ESC, LEC, ICM, EAC, SUM, SUS,
+  Etc., BUS S, ENS, S, MEMORIA, SRD, CO, D, M, ENA, SRM, ENI, ENM y BUS M) se
+  comprobaron contra el `content.xml` y están en su texto alternativo.
+- **Flechas.** Los 17 caracteres `U+F0E0` (el símbolo de la p. 2 y las flechas
+  de las instrucciones de la p. 3) habían quedado como caracteres de fuente
+  privada y pasaron a `→`.
+- **Estructura.** El programa en ensamblador (`Cód. Op.`, `Direcc.Simbólica`,
+  `Direcc. Simbólica`, `Pseudo Instrucción`) había quedado como falsos
+  encabezados (`## CAR E B RES1`, `## SUM C C RES1`, …) y como entradas del
+  índice; pasó a una tabla de cuatro columnas, con la celda vacía de la fila
+  `MUL` marcada `<!-- vacío -->`. Los títulos del original, que son párrafos en
+  negrita sin estilo de título, pasaron a encabezados; los subrayados
+  (`Definición`, `Codificación`, `Programa`, `Compilador`, `Intérprete`, los
+  tipos de direccionamiento, etc.) estaban como cursiva y pasaron a `<ins>`; los
+  ejemplos de instrucciones alineados con tabulaciones pasaron a bloques de
+  código; se retiraron los asteriscos sueltos que la conversión dejó en
+  «Instrucciones de Desplazamiento» (`\**\*\*` y `R*n\*`); los números de lista
+  `(1)` a `(4)` y `1)` a `12)` pasaron a listas ordenadas y las letras `a)`,
+  `b)`, `a.`, que Markdown no numera, se conservaron como texto. La tabla del
+  programa en octal tiene celdas combinadas y sigue en HTML. Los encabezados
+  «Clasificación:» y «Como Elegir un Lenguaje:» pierden los dos puntos finales
+  por markdownlint (MD026).
+- Se conservan las erratas del original, listadas en «Notas sobre el original»
+  de la nota («40, 41, 42, 42», el código 1101 repetido, «pnemotécnico», etc.).
+- Los textos alternativos de las 2 figuras raster y del recorte son
+  descripciones escritas por un modelo con visión, sin revisión humana; el del
+  diagrama de la máquina genérica se leyó del render y de las coordenadas del
+  `content.xml`.
+- **Pendiente.** En el `.odt` las figuras raster tienen tamaño propio (11,631 ×
+  4,96 cm y 11,839 × 6,163 cm); la nota las muestra a su tamaño natural. No se
+  verificó el aspecto en Word: las páginas son las de LibreOffice. El nombre de
+  la persona que consta como creadora en los metadatos del `.odt` no se publica
+  (solo las fechas). Cada página lleva encabezado («UNIVERSIDAD TECNOLOGICA
+  NACIONAL - F.R.R. / ARQUITECTURA DE COMPUTADORAS / LENGUAJE DE MÁQUINA») y pie
+  («Página N»); no se repiten en la nota. El documento termina con el título
+  «RELACION DEL LENGUAJE DE MÁQUINA CON EL PROCESADOR Y LA MEMORIA» y ningún
+  texto debajo.
+
 ## Recorrido para revisar
 
 - [Autoestudio](../../notes/2019/guia-autoestudio/guia-autoestudio.md).
@@ -246,6 +312,7 @@ había alterado la estructura:
 - [UT-2: introducción, sistemas numéricos y codificación](../../notes/2019/teoria/introduccion-a-la-arquitectura-de-computadoras/introduccion-a-la-arquitectura-de-computadoras.md).
 - [UT-3: teoría de circuitos secuenciales](../../notes/2019/teoria/circuitos-secuenciales/circuitos-secuenciales.md).
 - [UT-4: teoría con figuras recuperadas](../../notes/2019/teoria/arquitectura-de-los-procesadores/arquitectura-de-los-procesadores.md).
+- [UT-5: teoría de lenguaje de máquina](../../notes/2019/teoria/lenguaje-de-maquina/lenguaje-de-maquina.md).
 - [UT-6: teoría con figuras recuperadas](../../notes/2019/teoria/unidades-de-entrada-salida/unidades-de-entrada-salida.md).
 - [Proyecto ABACUS](../../notes/2019/practica/arquitectura-de-los-procesadores/proyecto-abacus.md).
 - [Condiciones iniciales](../../notes/2019/practica/arquitectura-de-los-procesadores/abacus-condiciones-iniciales.md).

@@ -1,7 +1,7 @@
 # Práctica — Unidad Temática V: Lenguaje de Máquina
 
 Guías de trabajos prácticos de la UT-5. Ver los apuntes teóricos en
-[../../teoria/UT-5/](../../teoria/UT-5/).
+[../../teoria/lenguaje-de-maquina/lenguaje-de-maquina.md](../../teoria/lenguaje-de-maquina/lenguaje-de-maquina.md).
 
 ## Guías
 
