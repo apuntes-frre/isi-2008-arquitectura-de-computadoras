@@ -355,3 +355,23 @@ LibreOffice.
 | `circuitos-secuenciales-dibujo-07.png` | p. 36 | Operación de lectura de memoria (MAR = 42, MBR) |
 | `circuitos-secuenciales-dibujo-08.png` | p. 36 | Operación de escritura de memoria (MAR = 42, MBR) |
 | `circuitos-secuenciales-dibujo-09.png` | p. 37 | Figura 9-4, procesador con un registro acumulador |
+
+## UT-5 teoría
+
+Nota:
+[lenguaje-de-maquina.md](../../notes/2019/teoria/lenguaje-de-maquina/lenguaje-de-maquina.md).
+Origen: `09 - Lenguaje maquina.odt`. El `.odt` trae 2 imágenes raster, ambas
+usadas una vez.
+
+| Nombre anterior (`Pictures/`) | Nombre actual (`img/`) |
+| -- | -- |
+| `10000000000005570000023A0EE6DABA.jpg` | `lenguaje-de-maquina-imagen-01.jpg` |
+| `100000000000055F000002C25A78AF06.jpg` | `lenguaje-de-maquina-imagen-02.jpg` |
+
+Recorte de un dibujo vectorial (`img/lenguaje-de-maquina-dibujo-01.png`). No era
+una imagen del `.odt` sino formas y cuadros de texto; se recortó de la página
+renderizada con LibreOffice a 150 dpi. La página es la del PDF de LibreOffice.
+
+| Archivo | Origen | Contenido |
+| -- | -- | -- |
+| `lenguaje-de-maquina-dibujo-01.png` | p. 14 | Estructura de una máquina genérica descripta por Jean Pierre Meinadier (AC, A.L.U., P, CO, D, S, memoria, M, BUS S, BUS M y señales de control) |

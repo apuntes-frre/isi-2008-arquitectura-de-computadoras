@@ -132,7 +132,8 @@ Buses. Relojes. Concepto de microcodigo. Plataformas RISC y CISC.
 
 ## UNIDAD TEMATICA V: LENGUAJE DE MAQUINA
 
-📒 **Apuntes:** [teoria/UT-5/](teoria/UT-5/)
+📒 **Apuntes:**
+[teoria/lenguaje-de-maquina/lenguaje-de-maquina.md](teoria/lenguaje-de-maquina/lenguaje-de-maquina.md)
 
 **CONTENIDOS:** Lenguaje de maquina o absoluto: concepto, relacion con el
 procesador y la memoria. Assembler y lenguajes de alto nivel. Conjunto de
