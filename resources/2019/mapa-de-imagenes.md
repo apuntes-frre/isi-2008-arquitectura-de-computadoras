@@ -16,7 +16,7 @@ Nota:
 | `100000000000040D0000035047BC0D67.jpg` | `memoria-imagen-01.jpg` |
 | `100000000000049D0000016B8C1837F2.jpg` | `memoria-imagen-02.jpg` |
 | `1000000000000280000001F02EBC9338.jpg` | `memoria-imagen-03.jpg` |
-| `100000000000038D000001CB6C8A5845.jpg` | `memoria-imagen-04.jpg` |
+| `100000000000038D000001CB6C8A5845.jpg` | `memoria-imagen-04-a.jpg` y `memoria-imagen-04-b.jpg` (dos recortes de la misma imagen) |
 | `10000000000003AF000001D943847532.jpg` | `memoria-imagen-05.jpg` |
 | `100000000000036D000001EE6606C82E.jpg` | `memoria-imagen-06.jpg` |
 | `10000000000004F5000006E98F414D5A.jpg` | `memoria-imagen-07.jpg` |
@@ -83,6 +83,48 @@ Nota:
 | `100000000000040D000001812F07357A.jpg` | `pipeline-imagen-09.jpg` |
 | `100000000000052A000003D4142E3A69.jpg` | `pipeline-imagen-10.jpg` |
 | `1000000000000428000007AEF521FBBB.jpg` | `pipeline-imagen-11.jpg` |
+
+Recortes de dibujos vectoriales de `04 - Memoria.odt`
+(`img/memoria-dibujo-NN.png`). No eran imágenes del `.odt` sino formas y cuadros
+de texto, que la conversión automática había descartado; cada uno se renderizó
+aislado con LibreOffice a 150 dpi y se recortó al borde del dibujo. La página es
+la del PDF de LibreOffice (39 páginas).
+
+| Archivo | Origen | Contenido |
+| -- | -- | -- |
+| `memoria-dibujo-01.png` | p. 1 | Figura 1: memoria de lectura y escritura (2^n palabras de m bits, registro de dirección de memoria, registro intermedio de memoria, «Leer» y «Escribir») |
+| `memoria-dibujo-02.png` | p. 2 | Figura 2: lectura y escritura en la memoria (registro de selección, dispositivo de selección, célula de memoria y registro palabra) |
+| `memoria-dibujo-03.png` | p. 9 | Pirámide de la jerarquía de memoria, de «Registros de la CPU» a «Cintas Magnéticas». En el `.odt` está anclada a la página, no a un párrafo; se ubicó al final del párrafo que presenta los niveles de memoria |
+| `memoria-dibujo-04.png` | p. 10 | Memoria principal como N palabras de m bits con las direcciones 0 a N-1 |
+| `memoria-dibujo-05.png` | p. 11 | CPU y memoria central de 65536 posiciones de 8 bits (registros, buses, decodificador y direcciones hexadecimales) |
+| `memoria-dibujo-06.png` | p. 12 | Celda básica de memoria (biestable S-R, selección, entrada y escribir) |
+| `memoria-dibujo-07.png` | p. 12 | Símbolo de la celda básica (S, I, W y O) |
+| `memoria-dibujo-08.png` | p. 13 | Memoria 2D de 4 palabras de 3 bits con decodificador, RDM1 y RDM2 |
+| `memoria-dibujo-09.png` | p. 15 | Celda básica de la memoria 3D (Selección 1 y Selección 2) |
+| `memoria-dibujo-10.png` | p. 15 | Símbolo de la celda 3D (S1, S2, I, W y O) |
+| `memoria-dibujo-11.png` | p. 16 | Memoria 3D de 16 palabras de 1 bit con decodificadores de fila y de columna |
+| `memoria-dibujo-12.png` | p. 18 | Memoria 3D con decodificadores de fila y de columna y compuertas AND de columna (ESCRIBIR, D0, D1 y LEER) |
+| `memoria-dibujo-13.png` | p. 33 | Figura 7.12: bus para un sistema de computador (líneas de dirección, de entrada de datos, de salida de datos y de control) |
+| `memoria-dibujo-14.png` | p. 34 | Dos pastillas de 8 × 4 bits en paralelo (palabra de 8 bits) |
+| `memoria-dibujo-15.png` | p. 35 | Dos pastillas de 8 × 4 bits con A4 y bus común |
+| `memoria-dibujo-16.png` | p. 35 | Cuatro pastillas de 8 × 4 bits con decodificador y compuertas AND |
+| `memoria-dibujo-17.png` | p. 36 | Símbolo de una ROM de 2^n × m |
+
+Recortes de imágenes raster de `04 - Memoria.odt`. En el `.odt` estas imágenes
+tienen un recorte (`fo:clip`) que muestra solo una parte de la imagen guardada;
+la nota las mostraba completas y deformadas. Se guardaron los recortes que ve el
+lector del `.odt` (en píxeles de la imagen original). En los casos 07 y 08 la
+imagen guardada es una página completa de un libro de texto de terceros; no se
+publica la página, solo el cuadro que el `.odt` muestra.
+
+| Archivo | SHA-256 de la imagen original | Recorte (izq., arr., der., abajo) |
+| -- | -- | -- |
+| `memoria-imagen-04-a.jpg` (Fig. 11) | `81093258348dbbf76b8dcd8ddd2f1b728f4c82c5a78cae3ac05c1c12bb287b09` | 31, 55, 342, 341 de 909 × 459 |
+| `memoria-imagen-04-b.jpg` (Fig. 12) | `81093258348dbbf76b8dcd8ddd2f1b728f4c82c5a78cae3ac05c1c12bb287b09` | 339, 87, 885, 341 de 909 × 459 |
+| `memoria-imagen-07.jpg` (Tabla 9.11) | `d0f4a2c35801630873e34eaf4e55d5f338f0dcd78767aceb1a66a8b409745267` | 71, 1472, 1206, 1730 de 1269 × 1769 |
+| `memoria-imagen-08.jpg` (Figura 9.14 a) | `4746c631c8ddbe761097631d9a5855dcd25ee44edb34d98810d97359acde06ff` | 118, 866, 696, 1718 de 1279 × 1812 |
+| `memoria-imagen-12.jpg` (Figura 5-9) | `7c256db35afe0bf88c447d7fa25450c227a07ff4c5542bd253464fbc1a3fdcf2` | 173, 63, 915, 495 de 1041 × 605 |
+| `memoria-imagen-13.jpg` (Figura 5-10) | `f87488131130e6d95d171d23b811834cf362aa837a38895715c7683976f99764` | 94, 31, 950, 791 de 1013 × 1216 |
 
 ## UT-6 teoría
 

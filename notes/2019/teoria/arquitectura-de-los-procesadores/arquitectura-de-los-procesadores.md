@@ -84,6 +84,8 @@
 
 ## Memoria
 
+> Título del documento original: «MEMORIA CENTRAL» (`04 - Memoria.odt`).
+
 Los dispositivos de almacenamiento están dispersos por toda la máquina. Por
 ejemplo, los registros de operación son registros con flip – flops usado en las
 unidades aritmética y de control del computador.
@@ -114,6 +116,8 @@ almacenados en la memoria.
 
 **Figura 1** Memoria de lectura y escritura
 
+<img src="img/memoria-dibujo-01.png" alt="Figura 1. Memoria de lectura y escritura: un bloque «Memoria de lectura y escritura» de 2^n palabras de m bits cada una, con las entradas «Leer» y «Escribir» a la derecha, conectado por abajo al «Registro de dirección de memoria» (n bits) y al «Registro intermedio de memoria» (m bits, con conexión en ambos sentidos)." />
+
 El dispositivo de selección de memoria analiza el contenido del registro de
 dirección y sensibiliza la célula implicada, bien para una lectura o para una
 escritura. Si se tratase de una lectura, primero se limpia registro de palabra,
@@ -132,6 +136,8 @@ La operación de lectura no destruye la información almacenada en la célula
 almacenada, sustituyéndola por una nueva información.
 
 **Figura 2** lectura y escritura en la memoria
+
+<img src="img/memoria-dibujo-02.png" alt="Figura 2. Lectura y escritura en la memoria: las órdenes R/W desde la unidad de control llegan al dispositivo de selección, que a partir del registro de selección direcciona una célula de memoria entre las posiciones 0, 1 y 2; la lectura lleva el contenido de la célula al registro palabra y la escritura lo lleva del registro palabra a la célula." />
 
 ### DEFINICION
 
@@ -343,6 +349,8 @@ Como solución se ofrecen memorias centrales de capacidad, velocidad y precio
 intermedio, memorias tampón o caché de baja capacidad y alta velocidad y
 memorias auxiliares de gran capacidad, baja velocidad y bajo precio.
 
+<img src="img/memoria-dibujo-03.png" alt="Jerarquía de memoria en forma de pirámide, de arriba hacia abajo: Registros de la CPU, Primer nivel de caché SRAM, Segundo nivel de caché SRAM, Memoria Principal DRAM, Caché de disco DRAM, Disco Rígido Magnético, Disco Magnético Óptico Reescribible, Discos Ópticos CD, Disquetes y Cintas Magnéticas." />
+
 - **Memoria Caché:** Las memorias caché o antememoria, es un buffer inteligente,
   corresponden a una jerarquía de memoria situada entre la CPU y la memoria
   principal. Su función es mejorar el rendimiento del Procesador Central sin
@@ -390,7 +398,7 @@ información en los niveles de caché y MC. De lo anterior también resulta, que
 caché de segundo nivel permite una menor utilización directa de la MC por parte
 de la CPU, descongestionando el bus que une a ambos.
 
-<img src="img/memoria-imagen-01.jpg" alt="Memoria — imagen 1 del original" style="width:14.919cm;height:11.998cm" />
+<img src="img/memoria-imagen-01.jpg" alt="Figura 1.78. Jerarquía de memoria en forma de pirámide, de arriba hacia abajo: Registros (2 ns, 1K), Caché L1, Caché L2 (10 ns, 512K), Memoria principal DRAM (50 ns, 128M), Caché de disco rígido, Disco Rígido (10 ms, 10G), CD-DVD (100 ms) y Cintas Magnéticas (100 seg). Los primeros niveles se agrupan como RAM y los últimos como «Memorias que almacenan bits en serie»." />
 
 Esto permite que la MC sea accedida por otros dispositivos, mientras la CPU
 accede a los niveles de caché para leer y escribir información.
@@ -438,7 +446,7 @@ Las cintas magnéticas fueron el primer tipo de memorias secundarias. Se usan
 todavía ampliamente como los miembros de la jerarquía de memoria de menor coste
 y de menor velocidad.
 
-<img src="img/memoria-imagen-02.jpg" alt="Memoria — imagen 2 del original" style="width:14.923cm;height:5.412cm" />
+<img src="img/memoria-imagen-02.jpg" alt="Figura 5.10. Formato de una cinta magnética de nueve pistas: pistas 1 a 8 más una pista de bit de paridad, con registros físicos separados por zonas inter-registro." />
 
 ### PALABRA DE MEMORIA
 
@@ -475,11 +483,13 @@ pierden los datos y sólo pueden utilizarse como almacenamiento temporal. Existe
 dos tipos de RAM: las estáticas y dinámicas, ver clasificación tecnológica.
 Tanto las RAMs estáticas como las dinámicas son volátiles.
 
-La figura \***\*muestra una memoria principal organizada en palabra de longitud
-fija. Como indica la figura una memoria esta dividida en **N** palabras, donde
-**N** es generalmente una potencia de 2, y a cada palabra se asigna una
-dirección, o posición en la memoria. Cada palabra tiene el mismo número de bits,
-llamados**longitud de la palabra\*\*.
+<img src="img/memoria-dibujo-04.png" alt="Memoria principal organizada en N palabras de longitud fija: una columna de N palabras con las direcciones 0, 1, 2, …, N-2 y N-1 señaladas por flechas, cada palabra de m bits (longitud de palabra) con sus bits 1, 2, … señalados; una llave marca las N palabras. Debajo de «Dirección 2» aparece un «2» suelto, tal como figura en el original." />
+
+La figura muestra una memoria principal organizada en palabra de longitud fija.
+Como indica la figura una memoria esta dividida en **N** palabras, donde **N**
+es generalmente una potencia de 2, y a cada palabra se asigna una dirección, o
+posición en la memoria. Cada palabra tiene el mismo número de bits, llamados
+**longitud de la palabra**.
 
 Las direcciones o números de dirección en la memoria, van consecutivamente,
 partiendo de la dirección 0 llegando hasta la dirección mas grande.
@@ -499,11 +509,11 @@ cada una con una dirección diferente y con cada posición que almacena 16 bits,
 se llama memoria de 4096 palabras de 16 bits, o memoria de 4k de 16 bits.
 
 (Dado que las memorias vienen generalmente con un número de palabras igual a
-**2** <sup>**n**</sup> para cualquier **n**, si una memoria tiene 2<sup>
-\*\*\*\*14</sup> = 16.384 palabras, se hará referencia a ella como una memoria
-de 16k y dado que siempre se entiende que la memoria tiene la capacidad de 2
-<sup>n</sup> completa. Por lo tanto, una memoria de 2 <sup>15</sup> palabras de
-16 bits se denomina memoria de 32k de 16 bits).
+**2** <sup>**n**</sup> para cualquier **n**, si una memoria tiene 2<sup>14</sup>
+= 16.384 palabras, se hará referencia a ella como una memoria de 16k y dado que
+siempre se entiende que la memoria tiene la capacidad de 2 <sup>n</sup>
+completa. Por lo tanto, una memoria de 2 <sup>15</sup> palabras de 16 bits se
+denomina memoria de 32k de 16 bits).
 
 La unidad de memoria se especifica por el número de palabras que contiene y el
 número de bits que hay en cada palabra. Las líneas de direcciones seleccionan
@@ -511,6 +521,8 @@ una palabra en particular. Cada palabra almacenada en la memoria es identificada
 por su dirección.
 
 En la memoria habrá tantas direcciones como posiciones pueda tener una memoria.
+
+<img src="img/memoria-dibujo-05.png" alt="Memoria de 65536 posiciones de palabras de 8 bits. La CPU contiene los registros CP, RD, R0 … Rn, RI y MDR. El bus de direcciones une RD con el RDM de la memoria central (MC), que alimenta al decodificador de direcciones; la memoria muestra las direcciones hexadecimales 0000, 0001, 0002, 0003, …, FFFE y FFFF con los contenidos 01001011, 01100101 y 11001000, y el registro RPM (1 palabra) se une al MDR por el bus de datos de 16 bits. Una línea de lectura/escritura (1/0) llega desde la CPU." />
 
 En la figura tenemos representada una memoria de palabras de 8 bits, de 65536
 posiciones. Los registros de uso general R0 a Rn y RI son de 8 bits, mientras
@@ -538,6 +550,10 @@ que esta celda sea útil, deberá poder ser seleccionada mediante el registro de
 dirección de memoria y se debe tener un método para controlar cuando las celdas
 seleccionadas deban ser leídas o escritas.
 
+<img src="img/memoria-dibujo-06.png" alt="Celda básica de memoria: un biestable S-R (salidas X y X negada) cuyas entradas S y R provienen de dos compuertas AND; las entradas son «Selección», «Entrada» (directa a la primera AND y negada a la segunda) y «Escriba»; una tercera AND combina «Selección» con la salida X para producir la «Salida»." />
+
+<img src="img/memoria-dibujo-07.png" alt="Símbolo de la celda básica de memoria: un bloque con tres entradas S, I y W a la izquierda y la salida O a la derecha." />
+
 El esquema de organización tiene 4 palabras de 3 bits por palabra (por lo tanto
 tendremos 3 celdas de almacenamiento o puntos de memorias por cada palabra
 almacenada). Por lo tanto podemos decir que cada fila tiene 3 celdas que
@@ -561,6 +577,8 @@ Razonamientos similares mostrarán que habrá una línea de salida en 1, para ca
 uno de los posibles estados de entrada, mientras que las restantes permanecen en
 0\.
 
+<img src="img/memoria-dibujo-08.png" alt="Memoria 2D de 4 palabras de 3 bits: dos biestables del registro RDM (RDM1 y RDM2) alimentan un decodificador de salidas 00, 01, 10 y 11, cada una de las cuales selecciona una fila de tres celdas; los datos de entrada I1, I2 e I3 recorren las columnas, las líneas «Escribir» y «Leer» controlan la escritura y las compuertas AND de lectura, y las salidas son O1, O2 y O3." />
+
 **Lectura:** cuando la dirección de la palabra a ser leída se encuentre en el
 RSM, el DSM (decodificador), mediante las líneas correspondientes sensibilizará
 a la palabra seleccionada y colocando un 1 en la línea de habilitación de
@@ -568,7 +586,7 @@ lectura, el contenido de las 3 celdas de la palabra se transferirán, por las
 líneas O<sub>1</sub>, O<sub>2</sub>, O<sub>3</sub> al RPM, donde podrán ser
 leídas.
 
-<img src="img/memoria-imagen-03.jpg" alt="Memoria — imagen 3 del original" style="width:14.609cm;height:10.054cm" />
+<img src="img/memoria-imagen-03.jpg" alt="Fig. 7.5 (a). Decodificador de cuatro salidas: los biestables S-R A y B (salidas Q) alimentan cuatro compuertas AND dentro del recuadro «Decodificador»; las salidas 00, 01, 10 y 11 corresponden a A negada y B negada, A negada y B, A y B negada, y A y B («Salida del decodificador»)." />
 
 **Escritura:** la palabra que se va a escribir es cargada en el registro de
 palabra de memoria, mientras que en el RDM se carga con la dirección donde se va
@@ -645,6 +663,12 @@ memoria, que tiene 16 palabras de 1 bit por palabra. El RDM tiene 4 bits y, por
 lo tanto, 16 estados. Dos de las entradas del RDM van a un decodificador y dos
 al otro.
 
+<img src="img/memoria-dibujo-09.png" alt="Celda básica de memoria 3D: igual que la celda 2D pero con dos entradas de selección, «Selección 1» y «Selección 2», más «Entrada» y «Escribir»; un biestable S-R con salidas X y X negada y compuertas AND dan la «Salida»." />
+
+<img src="img/memoria-dibujo-10.png" alt="Símbolo de la celda básica de memoria 3D: un bloque con las entradas S1 y S2 (selección), I (entrada) y W (escribir), y la salida O." />
+
+<img src="img/memoria-dibujo-11.png" alt="Memoria 3D de 16 palabras de 1 bit: el RDM (RDM1 y RDM2 para un decodificador de fila, o decodificador X, con salidas 11, 10, 01 y 00; RDM3 y RDM4 para un decodificador de columna, o decodificador Y, con salidas 00, 01, 10 y 11) selecciona una celda entre una matriz de 4 × 4 celdas con entradas S1, S2, I, W y salida O; las 16 salidas se reúnen en una compuerta OR y luego en una AND con la señal LEER." />
+
 Por ejemplo, si el RDM contiene 0111, el valor 01 va al decodificador de la
 izquierda y 11 irá al decodificador superior. Esto seleccionará la segunda fila
 con el decodificador de la izquierda y la columna del extremo derecho con el
@@ -701,6 +725,8 @@ integrado, excepto los flip-flops del RDM, los cuales con mucha frecuencia no se
 disponen dentro del circuito integrado, sino que las entradas van directamente
 al decodificador.
 
+<img src="img/memoria-dibujo-12.png" alt="Memoria de 16 palabras de 1 bit con selección por decodificadores: un decodificador de fila (RDM1 y RDM2, salidas 11, 10, 01 y 00) y un decodificador de columna (RDM3 y RDM4, salidas 00, 01, 10 y 11, con las compuertas AND de selección de columna) seleccionan una celda de la matriz de 4 × 4 celdas S, I, W, O; las salidas pasan por una OR y una AND con LEER para dar D0, y la entrada ESCRIBIR D1 se conecta a todas las líneas de entrada I." />
+
 ### PRO Y CONTRA DE LAS ORGANIZACIONES DE MEMORIA
 
 El sistema básico de selección lineal 2D es la organización más sencilla, sin
@@ -743,7 +769,7 @@ En lo que concierne a las instrucciones éste es, evidentemente, el papel del
 contador ordinal. Un conjunto de informaciones almacenadas en secuencia se
 denomina **vector**.
 
-<img src="img/memoria-imagen-04.jpg" alt="Memoria — imagen 4 del original" style="width:6.673cm;height:6.172cm" />
+<img src="img/memoria-imagen-04-a.jpg" alt="Fig. 11. Estructura de vector: una columna de posiciones con las informaciones i-1, i e i+1 y un puntero («punt.») que señala la posición i." />
 
 Este método no encaja bien en el caso de las manipulaciones de listas de datos,
 tales como la extracción o la inserción de datos, la combinación de listas de
@@ -753,7 +779,7 @@ de un puntero, que contiene la dirección del próximo dato. Las operaciones de
 inserción, extracción, combinación, se llevan a cabo por simple manejo de
 punteros.
 
-<img src="img/memoria-imagen-04.jpg" alt="Memoria — imagen 4 del original" style="width:11.751cm;height:5.398cm" />
+<img src="img/memoria-imagen-04-b.jpg" alt="Fig. 12. Estructura de lista: celdas con información y puntero («inform. i-1 punt.», «inform. i punt.», «inform. i+1 punt.») encadenadas por flechas." />
 
 Concepto de Tabla
 
@@ -798,7 +824,7 @@ emplazamiento de la cima de la pila.
 Las pilas y colas de espera pueden constituirse en memoria central por
 programación.
 
-<img src="img/memoria-imagen-05.jpg" alt="Memoria — imagen 5 del original" style="width:14.6cm;height:8.181cm" />
+<img src="img/memoria-imagen-05.jpg" alt="Figs. 13 y 14. Fig. 13, mecanismo de la cola de espera: primero en entrar, primero en salir (introducción por arriba, extracción por abajo). Fig. 14, mecanismo de la pila: último en entrar, primero en salir (introducción y extracción por arriba, con puntero de cima de pila y base de pila)." />
 
 ### PILAS
 
@@ -807,7 +833,7 @@ las cuales se pueden colocar los operandos. El nombre de pila se deriva del
 hecho de que la memoria está organizada como una pila de platos (puede
 considerarse cada operando como si fuese un plato).
 
-<img src="img/memoria-imagen-06.jpg" alt="Memoria — imagen 6 del original" style="width:14.566cm;height:8.149cm" />
+<img src="img/memoria-imagen-06.jpg" alt="Fig. 10.2. Operaciones de la pila: una pila con los elementos C, H, A, R (cumbre arriba) y B en el fondo; salida de un elemento, que saca C; y colocación de un elemento, que empuja una «P». Un indicador señala la cumbre de la pila en cada caso." />
 
 Las dos operaciones de la pila son la inserción y el desecho. La operación de
 inserción de un operando se llama **empujar** (push), es decir, añade un nuevo
@@ -833,7 +859,7 @@ los dos operandos superiores de la pila serán sacados y sumados, y luego el
 resultado de la suma se colocará en la cumbre de la pila. Análogamente, para una
 instrucción de MULTIPLICAR ocurre exactamente lo mismo.
 
-<img src="img/memoria-imagen-07.jpg" alt="Memoria — imagen 7 del original" style="width:14.923cm;height:3.796cm" />
+<img src="img/memoria-imagen-07.jpg" alt="Tabla 9.11. Operaciones orientadas al uso de la pila: PUSH añade un nuevo elemento en la cabecera de la pila; POP elimina el elemento de la cabecera de la pila; Operación Unaria realiza una operación con el elemento de la cabecera de la pila y lo sustituye con el resultado; Operación Binaria realiza una operación con dos elementos de la cabecera de la pila, elimina dichos elementos y pone el resultado en la cabecera." />
 
 La implementación de una pila requiere que exista un cierto conjunto de
 posiciones utilizadas para almacenar los operandos de la pila, por lo tanto, en
@@ -850,7 +876,7 @@ registros de la CPU:
   reservados. Si se intenta un PUSH cuando los bloques están utilizados en su
   totalidad, se informa de un error.
 
-<img src="img/memoria-imagen-08.jpg" alt="Memoria — imagen 8 del original" style="width:9.405cm;height:13.898cm" />
+<img src="img/memoria-imagen-08.jpg" alt="Figura 9.14 (a). Toda la pila en memoria: los registros de la CPU Límite de pila, Puntero de pila y Base de pila apuntan a posiciones de la memoria principal; el bloque reservado para la pila se divide en una zona «Libre» y una zona «En Uso»." />
 
 Su uso en el microprocesador está dirigido en su mayoría para el manejo de
 subrutinas (llamadas y retornos de estas) e interrupciones. La ventaja de una
@@ -890,7 +916,7 @@ para cada uno de los 8 estados que pueden tomar las tres entradas (flip-flop),
 dicho esto este decodificador opera de la misma forma que el de 2 entradas,
 explicado en memoria 2D.
 
-<img src="img/memoria-imagen-09.jpg" alt="Memoria — imagen 9 del original" style="width:13.33cm;height:13.339cm" />
+<img src="img/memoria-imagen-09.jpg" alt="Fig. 7.5 (b). Decodificador paralelo: las entradas X1, X2 y X3 y sus negadas alimentan ocho compuertas AND (AG); las salidas, de arriba hacia abajo, van de la combinación 000 (X1 negada, X2 negada, X3 negada) a la 111 (X1, X2, X3), pasando por 001 y 010." />
 
 Este tipo de decodificador se construye usando diodos (o transistores) para las
 compuertas AND. La regla es: el número de diodos (o transistores) usados en cada
@@ -911,14 +937,14 @@ salidas. Si a los operadores AND los materializamos con diodos, necesitamos 1
 por cada entrada. Los operadores AND tendrán tantas entradas como biestables
 tenga el registro de selección.
 
-<img src="img/memoria-imagen-10.jpg" alt="Memoria — imagen 10 del original" style="width:14.601cm;height:19.013cm" />
+<img src="img/memoria-imagen-10.jpg" alt="Fig. 7.6. Decodificador en árbol: las entradas X1 a X4 y sus negadas pasan por etapas sucesivas de compuertas AND (AG), de dos, tres y cuatro variables, hasta producir 16 salidas, desde X1 negada, X2 negada, X3 negada y X4 negada hasta X1, X2, X3 y X4." />
 
 Existe un decodificador **tipo árbol**, que decodifica cuatro flip-flops, y por
 lo tanto tiene 2<sup>4</sup> = 16 líneas de salida. Para construir este circuito
 en particular se necesitan 56 diodos, mientras que se necesitan 4 x
 2<sup>4</sup> = 64 diodos para construir el decodificador tipo paralelo.
 
-<img src="img/memoria-imagen-11.jpg" alt="Memoria — imagen 11 del original" style="width:14.923cm;height:21.59cm" />
+<img src="img/memoria-imagen-11.jpg" alt="Fig. 7.7. Decodificador equilibrado. La imagen del original está girada 90°." />
 
 El circuito llamado **decodificador equilibrado multiplicativo**, requiere de
 solo 48 diodos, vemos que este decodificador necesita de un número mínimo de
@@ -949,7 +975,9 @@ necesitaremos:
 
 Cada compuerta AND tendrá **n** entradas
 
-Para calcular la cantidad de diodos aplicaremos \*\*\*\*
+Para calcular la cantidad de diodos aplicaremos
+
+**d = n . 2**<sup>**n**</sup>
 
 _Decodificador BDC a Decimal:_ los elementos de información en este caso son los
 diez dígitos decimales representados por el código BDC. El código tiene cuatro
@@ -957,7 +985,7 @@ bits, por lo tanto, el decodificador deberá tener 4 entradas para aceptar el
 dígito codificado y diez salidas para cada uno de los dígitos decimales. Esto
 dará un decodificador de 4 a 10 líneas de BDC a Decimal.
 
-<img src="img/memoria-imagen-12.jpg" alt="Memoria — imagen 12 del original" style="width:15.057cm;height:8.604cm" />
+<img src="img/memoria-imagen-12.jpg" alt="Figura 5-9. Mapa para el decodificador BDC a decimal, con las celdas D0 D1 D3 D2, D4 D5 D7 D6, X X X X y D8 D9 X X." />
 
 En vez de dibujar 10 mapas, se dibujara solamente un mapa y se escribirán cada
 una de las variables de salida D<sub>0</sub> hasta D<sub>9</sub>, dentro de su
@@ -968,7 +996,7 @@ literales. Esta es sólo una de las tantas maneras de tratar las condiciones de
 no importa, lo que también podríamos hacer cuando una combinación de entrada no
 sea válida es que todas las salidas sean igual a 0.
 
-<img src="img/memoria-imagen-13.jpg" alt="Memoria — imagen 13 del original" style="width:14.924cm;height:13.342cm" />
+<img src="img/memoria-imagen-13.jpg" alt="Figura 5-10. Decodificador BDC a decimal: las salidas D0 a D9 se obtienen de las variables w, x, y y z (por ejemplo D0 = w'x'y'z' y D9 = wz)." />
 
 ### CODIFICADORES
 
@@ -1127,7 +1155,7 @@ ambos D<sub>2</sub> y D<sub>5</sub> son lógica 1 simultáneamente, la salida se
 aclarar que la tabla de verdad para un codificador de prioridad es diferente a
 la que se acaba de presentar.
 
-<img src="img/memoria-imagen-14.jpg" alt="Memoria — imagen 14 del original" style="width:14.605cm;height:8.08cm" />
+<img src="img/memoria-imagen-14.jpg" alt="Figura 5-15. Codificador octal a binario: las entradas D0 a D7 se combinan en tres compuertas OR con las salidas x = D4 + D5 + D6 + D7, y = D2 + D3 + D6 + D7 y z = D1 + D3 + D5 + D7 (D0 no se conecta)." />
 
 ### LOS BUSES
 
@@ -1141,7 +1169,7 @@ consta de un hilo por bit o de dos hilos por bit, en uno de los cuales está la
 magnitud cierta, en el otro la complementada. El bus puede alimentar
 independientemente o simultáneamente a varios registros destinatarios.
 
-<img src="img/memoria-imagen-15.jpg" alt="Memoria — imagen 15 del original" style="width:14.917cm;height:9.315cm" />
+<img src="img/memoria-imagen-15.jpg" alt="Fig. 71. Transferencia por medio de un bus: los biestables F3, F2, F1 y F0 envían su salida Q al bus a través de compuertas AND controladas por la señal SRF; los registros A3 a A0 (con ENA) y B3 a B0 (con ENB) toman el dato del bus por sus entradas R y S mediante compuertas AND y un inversor." />
 
 Observamos en la figura que una señal de nivel abre las puertas de salida del
 registro fuente F. En el bus se establecen los niveles de tensión
@@ -1171,7 +1199,7 @@ salidas del decodificador cuando se habilita, por lo tanto, si el decodificador
 no se habilita no se transferirá ninguna información, aunque los multiplexores
 coloquen el contenido de un registro fuente en el bus.
 
-<img src="img/memoria-imagen-16.jpg" alt="Memoria — imagen 16 del original" style="width:15.071cm;height:19.188cm" />
+<img src="img/memoria-imagen-16.jpg" alt="Figura 8-6. Sistema de bus para cuatro registros." />
 
 ### CONEXIÓN DE LOS CIRCUITOS DE MEMORIA A UN BUS
 
@@ -1186,6 +1214,8 @@ se utilizan. El Bus que conecta la memoria al microprocesador consiste en:
   datos de ella.
 - Un conjunto de **líneas de control**, para controlar las operaciones de
   lectura o escritura.
+
+<img src="img/memoria-dibujo-13.png" alt="Figura 7.12. Bus para un sistema de computador. Líneas del bus: once líneas, de arriba hacia abajo A0, A1, A2 (líneas de dirección), I0, I1, I2 (líneas de entrada de datos), O0, O1, O2 (líneas de salida de datos) y L/E y HM (líneas de control); el conjunto va «A la CPU»." />
 
 La figura anterior ilustra un Bus para un microprocesador con tres líneas de
 dirección, tres líneas de entrada de datos, tres de salida de datos y 2 señales
@@ -1212,6 +1242,8 @@ y habilitan simultáneamente las pastillas. La pastilla 1 acepta y almacena 4
 bits (0, 1, 2, 3) y la pastilla 2, 4 bits más (4, 5, 6, 7). Por supuesto se
 pueden conectar en paralelo más pastillas adicionales para incrementar aún más
 el número de bits por palabra.
+
+<img src="img/memoria-dibujo-14.png" alt="Dos pastillas de memoria de 8 × 4 bits (Pastilla 1 y Pastilla 2) conectadas en paralelo: las tres líneas de dirección A0, A1 y A2 y las señales CS y W/E van a ambas pastillas; la Pastilla 1 tiene entradas I0 a I3 y salidas O0 a O3, y la Pastilla 2 tiene entradas I4 a I7 y salidas O4 a O7, de modo que la palabra pasa a tener 8 bits." />
 
 CS: Selección de pastilla.
 
@@ -1240,6 +1272,10 @@ necesitaríamos agregar un multiplexor para seleccionar la salida de una o de la
 otra pastilla, mientras que en la otra figura no es necesario un multiplexor ya
 que la longitud de la palabra es de 8 bits. (Más información en el tema
 multiplexores para el caso del bus común).
+
+<img src="img/memoria-dibujo-15.png" alt="Dos pastillas de memoria de 8 × 4 bits conectadas para duplicar el número de palabras: las entradas I0 a I3 y las líneas de dirección A0 a A2 van a ambas pastillas, la señal A4 selecciona la pastilla (negada hacia una de ellas) y W/E es común; las salidas O0 a O3 de las dos pastillas se unen a un bus común." />
+
+<img src="img/memoria-dibujo-16.png" alt="Cuatro pastillas de memoria de 8 × 4 bits (Pastilla 1 a Pastilla 4) conectadas a un bus formado por las líneas A0 a A4, I0 a I3, O0 a O3, L/E y CS; un decodificador de 2 entradas (A3 y A4) con salidas 00, 01, 10 y 11 habilita cada pastilla mediante una compuerta AND con CS." />
 
 CS: Selección de pastilla.
 
@@ -1284,6 +1320,8 @@ almacenadas. En algunas ocasiones una ROM se especifica por el número total de
 bits que contiene, el cual será 2<sup>n </sup>x m, por ejemplo una ROM de 2048
 bits puede organizarse como 512 palabras de 4 bits cada una (2<sup>9 </sup>x 4 =
 2048 bits)
+
+<img src="img/memoria-dibujo-17.png" alt="Símbolo de una ROM de 2^n × m: un bloque «ROM» con n entradas a la izquierda y m salidas a la derecha (las líneas punteadas indican varias líneas)." />
 
 n entradas m salidas
 
@@ -1365,7 +1403,7 @@ consiste en una pequeña pieza toroidal (en forma de anillo), llamada **núcleo
 magnético**. El núcleo magnético, almacena información binaria, es generalmente
 una pieza sólida de material cerámico ferromagnético.
 
-<img src="img/memoria-imagen-17.jpg" alt="Memoria — imagen 17 del original" style="width:14.601cm;height:6.489cm" />
+<img src="img/memoria-imagen-17.jpg" alt="Figura 7-31. Almacenamiento de un bit en un núcleo magnético: (a) almacenar 0, con corriente negativa y flujo negativo; (b) almacenar 1, con corriente positiva y flujo positivo; (c) figura de histéresis, con la corriente en el eje horizontal y el flujo (0 y 1) en el eje vertical." />
 
 El gráfico muestra un núcleo magnético, en un tamaño mucho mayor a su tamaño
 normal. El arrollamiento de entrada (hilo conductor), se muestra enhebrado a

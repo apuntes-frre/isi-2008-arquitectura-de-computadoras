@@ -9,6 +9,7 @@ cada documento.
 
 | Archivo en OneDrive | Contenido incorporado | SHA-256 del original |
 | -- | -- | -- |
+| `2019/Apunte_de_Arquitectura/04 - Memoria.odt` | Teoría de UT-4 (memoria), 39 páginas en LibreOffice; título «MEMORIA CENTRAL»; 17 figuras raster y 17 dibujos vectoriales; verificado el 2026-12-25 | `a1c6c8bacbaa51ee492158172b82dba967d685fa522564cd60f14de9afaf86dc` |
 | `2019/Apunte_de_Arquitectura/06 - UCP.odt` | 33 figuras recuperadas en UT-4 | `55bc2dc43600724c15bd2d552d88cb301e9293c4b5e7ff57cf5a8e277e3439af` |
 | `2019/Apunte_de_Arquitectura/05 - ALU.odt` | Diagrama del multiplicador celular en UT-4 | `e6c148390fcba757f282a8eda93b3ccc98f20aefd063953293370c3e047af4e2` |
 | `2019/Apunte_de_Arquitectura/08 - Arquitectura Pipe-Line.odt` | Consultado solo para verificar las flechas (`→`) de la sección de pipe-line en UT-4 (páginas 7, 18 y 19) | `f82c33d42bc51b61df9f439bbb4513cc4954566301f33b3beef531f0bdeddab6` |
@@ -300,6 +301,66 @@ lo dibujado con formas del procesador de textos y había alterado la estructura:
   («Página N»); no se repiten en la nota. El documento termina con el título
   «RELACION DEL LENGUAJE DE MÁQUINA CON EL PROCESADOR Y LA MEMORIA» y ningún
   texto debajo.
+
+## Verificación de la teoría de UT-4: Memoria (2026-12-25)
+
+Se verificó la sección «Memoria» de la nota de UT-4 contra `04 - Memoria.odt`
+(39 páginas en LibreOffice). Las demás secciones de la nota (ALU, UCP, CISC y
+RISC, Pipeline) no se verificaron en esta pasada. Se compararon el texto (todos
+los párrafos, listas, tablas y cuadros de texto extraídos del `content.xml`) y
+las figuras; se miraron las páginas renderizadas con LibreOffice donde había
+dibujos (1, 2, 9 a 13, 15, 16, 18 y 33 a 36) y cada dibujo y cada imagen
+recortada, uno por uno. No se revisaron a ojo las 39 páginas completas.
+
+- **Texto.** Coincide con el del `.odt` (coincidencia de palabras de 0,996
+  después de normalizar subíndices y superíndices). La única diferencia es el
+  título: el original dice «MEMORIA CENTRAL» y la nota usa el encabezado
+  editorial «Memoria»; el título original quedó en una nota bajo el encabezado.
+  La única tabla (10 filas, con celdas combinadas) coincide.
+- **Figuras raster.** Las 17 imágenes de la nota son idénticas byte a byte
+  (SHA-256) a las de `Pictures/` del `.odt`. La correspondencia con los nombres
+  originales está en [mapa-de-imagenes.md](mapa-de-imagenes.md).
+- **Dibujos vectoriales.** Los 17 dibujos hechos con formas del procesador de
+  textos (figuras 1 y 2, la pirámide de la jerarquía de memoria, la memoria
+  principal, las celdas y memorias 2D y 3D, los decodificadores, el bus, las
+  pastillas y la ROM) no estaban en la nota: la conversión automática descarta
+  el texto de las formas. Se restauraron como `img/memoria-dibujo-NN.png`,
+  renderizados uno por uno con LibreOffice a 150 dpi y recortados al borde del
+  dibujo; se comprobaron sus rótulos y flechas contra el `content.xml`. La
+  pirámide está anclada a la página 9 y no a un párrafo; su lugar en la nota es
+  una decisión editorial. En la figura de la memoria principal, el «2» suelto
+  bajo «Dirección 2» es del original y se conserva. La figura 7.12 (bus) lleva
+  su rótulo dentro del dibujo. Quedaron fuera tres objetos que no eran dibujos
+  completos: dos llaves con los rótulos «Memoria Central» y «Memoria Auxiliar»,
+  cuyo texto ya estaba en la nota, y el cuadro «d = n . 2ⁿ», que pasó a texto en
+  negrita.
+- **Recortes.** En 6 usos de 5 imágenes raster (04 por duplicado, 07, 08, 12 y
+  13\) el `.odt` recorta la imagen guardada (`fo:clip`) y la nota la mostraba
+  completa y deformada. Se reemplazaron por los recortes que muestra el `.odt`
+  (cajas y SHA-256 de los originales en
+  [mapa-de-imagenes.md](mapa-de-imagenes.md)). La imagen 04 se usa dos veces con
+  recortes distintos (figuras 11 y 12) y pasó a `memoria-imagen-04-a.jpg` y
+  `memoria-imagen-04-b.jpg`. Las imágenes 07 y 08 son páginas completas de un
+  libro de texto de terceros (la Tabla 9.11 y la Figura 9.14); por la política
+  de publicación del repositorio solo se publica el cuadro que el `.odt`
+  muestra. La imagen 11 (Fig. 7.7) está girada 90° en el original y se conserva
+  así.
+- **Artefactos de Markdown.** Se repararon cuatro: `La figura \***\*muestra`
+  (ahora «La figura muestra»), `llamados**longitud de la palabra\*\*.` (ahora
+  con negrita bien cerrada), `2<sup>\n\*\*\*\*14</sup>` (ahora `2<sup>14</sup>`)
+  y `aplicaremos \*\*\*\*` (ahora, como en el `.odt`, la expresión `d = n . 2^n`
+  en negrita, que en el original está en un cuadro de texto junto a ese
+  párrafo).
+- **Textos alternativos.** Se escribieron para las 17 imágenes raster y los 17
+  dibujos de esta sección, y se retiró el atributo `style` (ancho y alto del
+  marco del `.odt`, que deformaba las imágenes) de las imágenes de «Memoria»;
+  las de las demás secciones de UT-4 conservan su `style`. Son descripciones
+  escritas por un modelo con visión, sin revisión humana; las de los dibujos se
+  leyeron del render y de los rótulos del `content.xml`.
+- **Pendiente.** Las imágenes raster de la sección de ALU también tienen
+  recortes grandes en el `.odt` (la imagen 03, usada dos veces) y no se
+  corrigieron aquí. No se verificó el aspecto en Word: las páginas son las de
+  LibreOffice.
 
 ## Recorrido para revisar
 
