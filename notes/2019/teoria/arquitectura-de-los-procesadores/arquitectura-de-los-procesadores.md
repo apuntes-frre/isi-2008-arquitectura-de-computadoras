@@ -1738,7 +1738,7 @@ valores absolutos, dejando aparte el tratamiento de los signos. Consideremos el
 siguiente ejemplo numérico:
 
 ```math
-\begin{array}{rl} 1011\hspace{0.5em} & \text{Multiplicando}\\ \underline{1101}\hspace{0.5em} & \text{Multiplicando}\\ \underline{\begin{array}{r} 1011\\ 0000\hspace{0.5em}\\ 1011\hspace{1em}\\ 1011\hspace{1.5em} \end{array}} & \Bigg\}\ \text{Productos parciales}\\ 10001111\hspace{0.5em} & \text{Producto} \end{array}
+\begin{array}{ll} \hspace{2em}1011 & \text{Multiplicando}\\ \hspace{2em}\underline{1101} & \text{Multiplicando}\\ \underline{\begin{array}{l} \hspace{1.5em}1011\\ \hspace{1em}0000\\ \hspace{0.5em}1011\\ 1011 \end{array}} & \Bigg\}\ \text{Productos parciales}\\ 10001111 & \text{Producto} \end{array}
 ```
 
 Los productos parciales son iguales al multiplicando si el bit correspondiente
