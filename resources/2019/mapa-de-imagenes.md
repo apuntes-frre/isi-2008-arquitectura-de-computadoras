@@ -4,14 +4,14 @@ Las figuras extraídas de los originales tenían como nombre el hash que asignó
 conversor. Al renombrar las carpetas de teoría por tema, se renombraron también
 sus medios (de `Pictures/<hash>` a `img/<tema>-imagen-NN`). La numeración sigue
 el orden de primera aparición en cada sección; una figura referida varias veces
-conserva un solo nombre. Los bytes de los archivos no cambiaron.
+conserva un solo nombre. Los recortes posteriores se detallan en cada sección.
 
 ## UT-4 teoría
 
 Nota:
 [arquitectura-de-los-procesadores.md](../../notes/2019/teoria/arquitectura-de-los-procesadores/arquitectura-de-los-procesadores.md).
 
-| Nombre anterior (`Pictures/`) | Nombre actual (`img/`) |
+| Nombre anterior (`Pictures/`) | Nombre actual (`img/` salvo indicación) |
 | -- | -- |
 | `100000000000040D0000035047BC0D67.jpg` | `memoria-imagen-01.jpg` |
 | `100000000000049D0000016B8C1837F2.jpg` | `memoria-imagen-02.jpg` |
@@ -30,17 +30,17 @@ Nota:
 | `1000000000000395000002029AEE4BAE.jpg` | `memoria-imagen-15.jpg` |
 | `10000000000004D80000053FE3FE236F.jpg` | `memoria-imagen-16.jpg` |
 | `10000000000003BB000001BE2EDDDB05.jpg` | `memoria-imagen-17.jpg` |
-| `10000000000003350000013658F64287.jpg` | `alu-imagen-01.jpg` |
-| `100000000000028F00000164F6D7DE16.jpg` | `alu-imagen-02.jpg` |
-| `10000000000003500000014A6E0A8DC0.jpg` | `alu-imagen-03.jpg` |
-| `100000000000037B000002D7B40E5C8C.jpg` | `alu-imagen-04.jpg` |
-| `10000000000002F7000000996A864772.jpg` | `alu-imagen-05.jpg` |
-| `100000000000035D0000012B2856365E.jpg` | `alu-imagen-06.jpg` |
-| `100000000000025D000001B300777E1E.jpg` | `alu-imagen-07.jpg` |
-| `100000000000011C000001263E2537AF.jpg` | `alu-imagen-08.jpg` |
-| `100000000000031000000137D4A88AD8.jpg` | `alu-imagen-09.jpg` |
-| `10000000000002F900000209A8B3AAD4.jpg` | `alu-imagen-10.jpg` |
-| `10000000000002F400000261DA7A1522.jpg` | `alu-imagen-11.jpg` |
+| `10000000000003350000013658F64287.jpg` | `alu-imagen-01.png` |
+| `100000000000028F00000164F6D7DE16.jpg` | `alu-imagen-02.png` |
+| `10000000000003500000014A6E0A8DC0.jpg` | `alu-imagen-03-a.png` y `alu-imagen-03-b.png` |
+| `100000000000037B000002D7B40E5C8C.jpg` | `alu-imagen-04.png` |
+| `10000000000002F7000000996A864772.jpg` | `alu-imagen-05.png` |
+| `100000000000035D0000012B2856365E.jpg` | `alu-imagen-06.png` |
+| `100000000000025D000001B300777E1E.jpg` | `alu-imagen-07.png` |
+| `100000000000011C000001263E2537AF.jpg` | `alu-imagen-08.png` |
+| `100000000000031000000137D4A88AD8.jpg` | `alu-imagen-09.png` |
+| `10000000000002F900000209A8B3AAD4.jpg` | `alu-imagen-10.png` |
+| `10000000000002F400000261DA7A1522.jpg` | `alu-imagen-11.png` |
 | `10000000000000A9000000EB032521B2.jpg` | `ucp-imagen-01.jpg` |
 | `1000000000000173000000D2149AC834.png` | `ucp-imagen-02.png` |
 | `10000000000001500000009F48CC0F74.png` | `ucp-imagen-03.png` |
@@ -125,6 +125,40 @@ publica la página, solo el cuadro que el `.odt` muestra.
 | `memoria-imagen-08.jpg` (Figura 9.14 a) | `4746c631c8ddbe761097631d9a5855dcd25ee44edb34d98810d97359acde06ff` | 118, 866, 696, 1718 de 1279 × 1812 |
 | `memoria-imagen-12.jpg` (Figura 5-9) | `7c256db35afe0bf88c447d7fa25450c227a07ff4c5542bd253464fbc1a3fdcf2` | 173, 63, 915, 495 de 1041 × 605 |
 | `memoria-imagen-13.jpg` (Figura 5-10) | `f87488131130e6d95d171d23b811834cf362aa837a38895715c7683976f99764` | 94, 31, 950, 791 de 1013 × 1216 |
+
+Los archivos de ALU y CISC/RISC están en [teoria/ut-4/](teoria/ut-4/). Cada
+recorte de `05 - ALU.odt` se extrajo del JPEG original según `fo:clip` y su
+resolución, sin cambiar la escala. Las coordenadas en píxeles se miden desde la
+esquina superior izquierda y excluyen el borde derecho e inferior. Los dos usos
+de la imagen 03 corresponden a las operaciones lógicas y a la etapa de operador
+lógico de la página 3.
+
+| Imagen | Caja (izquierda, arriba, derecha, abajo) | SHA-256 del JPEG original |
+| -- | -- | -- |
+| 01 | (31, 13, 731, 310) | `40ec4aacfa58d89ba12fe8fee90c77a333a842de14df281c148bd00375f2e50f` |
+| 02 | (0, 0, 544, 356) | `c64b2e925e5b58ba68caf5b91c10a2e9697240a92061886c7d2a9c782ada9190` |
+| 03-a | (173, 16, 478, 283) | `820167ab5c3ff5c32d51fdd99839d33edceb773ccd7aed8754247843ade0cada` |
+| 03-b | (543, 24, 722, 251) | `820167ab5c3ff5c32d51fdd99839d33edceb773ccd7aed8754247843ade0cada` |
+| 04 | (57, 15, 834, 697) | `21a1bf8a140ca9069c3cdcc0ae88406cc39a1daf7a7c277456f77143ae0bc960` |
+| 05 | (31, 0, 728, 129) | `3899dc2db99a96a67d63aa9cd7514002bbd4430a1123aaf13459530bc8d129cb` |
+| 06 | (0, 0, 855, 299) | `c57027fa00ee02c62ce38822f7d3f7d90257077a8933335caa86d9607f1fa194` |
+| 07 | (21, 0, 595, 407) | `d29f0f2a0506f0ef9ac808dfb8e92734d4a975fb68f9649991d9b948f1789737` |
+| 08 | (0, 10, 262, 283) | `fd67b4acae204f2edaca279aa679ea302783c4a8733d26eace3b69a06ad99947` |
+| 09 | (9, 0, 776, 311) | `cbbee4e5b454beac794cda4539ea8ed64b86f1c503685978db4bc7fd9e178827` |
+| 10 | (14, 19, 761, 516) | `1f2aee644baf4b92e75f20594feb2df85f782d0919b3456b3f98528345024281` |
+| 11 | (32, 12, 740, 590) | `531a42ffa26e8cb845bcd54664e0786315ee2bc3a1e576185f8b24e0dd6ed44f` |
+
+El JPEG del multiplicador celular (`1000000000000323000003A374940B52.jpg`, p.
+11\) está en `alu-multiplicador-paralelo.jpg`. La imagen
+`100000000000026A000001F18984ACE6.jpg` forma parte de la puerta OR exclusivo del
+segundo dibujo y se conserva dentro de él.
+
+| Dibujos de los originales | Páginas en LibreOffice | Contenido en orden |
+| -- | -- | -- |
+| `alu-dibujo-01.png` a `04` | 1, 7, 12, 16 | Entradas y salidas de la ALU, desbordamiento, algoritmo de Booth, división sin restauración |
+| `alu-dibujo-05.png` a `08` | 16, 17, 17, 17 | Operandos, alineamiento, sustracción, dos ejemplos de normalización |
+| `alu-dibujo-09.png` a `11` | 18, 18, 20 | Campos del operando, operador de suma flotante, diagrama de flujo |
+| `cisc-risc-dibujo-01.png` a `03` | 2, 2, 4 | Distribuidor de cuatro fases, cronograma y modelo de Wilkes de `07 - Tecnologias CISC Y RISC.odt` |
 
 ## UT-6 teoría
 

@@ -1455,6 +1455,8 @@ información almacenada en este.
 
 ## ALU — Unidad Aritmético-Lógica
 
+> Título del documento original: «UNIDAD ARITMETICO LOGICA» (`05 - ALU.odt`).
+
 La unidad aritmético-lógica (U.A.L.) se compone de una unidad capaz de ejecutar
 todo el surtido de instrucciones del calculador o de _varias unidades
 funcionales_ u _operadores_, cada uno especializado en la ejecución de una o
@@ -1478,6 +1480,8 @@ e indicadores del estado del acumulador: positivo o negativo, igual a cero, etc.
 Estos indicadores constituyen lo que se ha dada en llamar código de condición,
 porque representan informaciones a verificar con ocasión de las instrucciones de
 salto condicional.
+
+![La ALU recibe señales de la unidad de control y datos de los registros. Sus salidas van a banderas y registros.](../../../../resources/2019/teoria/ut-4/alu-dibujo-01.png)
 
 Todos los otros elementos del sistema computacional – UC, registros de memoria,
 E-S – principalmente llevan datos a la ALU para que esta los procese y luego
@@ -1504,7 +1508,9 @@ montajes posibles de los operadores.
    esquema, el resultado solo es válido en tanto los operandos fuentes
    permanezcan posicionados).
 
-<img src="img/alu-imagen-01.jpg" alt="ALU — imagen 1 del original" style="width:15.097cm;height:6.772cm" />
+   ![Operador combinacional con entradas F₁ y F₂, registro R y dos etapas elementales](../../../../resources/2019/teoria/ut-4/alu-imagen-01.png)
+
+   Operador Combinacional
 
 1. _Operadores con Acumulador_: no exigen más que un registro fuente para
    almacenar uno de los operandos, ya que el otro es memorizado por el
@@ -1512,7 +1518,7 @@ montajes posibles de los operadores.
    operadores elementales quedan establecidos los niveles lógicos, un impulso
    EAC introduce el resultado en el acumulador.
 
-<img src="img/alu-imagen-02.jpg" alt="ALU — imagen 2 del original" style="width:12.044cm;height:7.879cm" />
+   ![Fig. 2. Operador con acumulador AC, registro F y señal de muestreo EAC](../../../../resources/2019/teoria/ut-4/alu-imagen-02.png)
 
 Operaciones Lógicas
 
@@ -1534,7 +1540,13 @@ inalterado el bit del acumulador o forzarle a un valor no dependiente más que d
 F*i*. Por ejemplo: para el AND, el bit acumulador continua inalterado si Fi = 1,
 pero debe ponerse a cero si Fi = 0
 
-<img src="img/alu-imagen-03.jpg" alt="ALU — imagen 3 del original" style="width:9.349cm;height:9.052cm" /><img src="img/alu-imagen-03.jpg" alt="ALU — imagen 3 del original" style="width:5.577cm;height:7.819cm" />
+![Circuitos y tablas de verdad de OR, AND y OR exclusivo entre Fᵢ y ACᵢ](../../../../resources/2019/teoria/ut-4/alu-imagen-03-a.png)
+
+Operaciones Lógicas
+
+![Etapa de operador lógico con las señales EAC, AND, ORX y OR y las entradas R, C y S del acumulador](../../../../resources/2019/teoria/ut-4/alu-imagen-03-b.png)
+
+Etapa de Operador Lógico
 
 ### UNIDAD ARITMÉTICO-LOGICA PARA ABACUS
 
@@ -1563,11 +1575,11 @@ bus M.
 **CARC** _Carga con complementación:_ el mismo proceso, pero después de
 complementar cada dígito.
 
-**SUM** \*\*\*\*\*Adición:\* suma al contenido del acumulador, la información
-presente sobre el bus M. Esta adición es operada por el sumador en paralelo y la
-duración de la misma es el tiempo de propagación de los arrastres.
+**SUM** _Adición:_ suma al contenido del acumulador, la información presente
+sobre el bus M. Esta adición es operada por el sumador en paralelo y la duración
+de la misma es el tiempo de propagación de los arrastres.
 
-<img src="img/alu-imagen-04.jpg" alt="ALU — imagen 4 del original" style="width:14.607cm;height:12.823cm" />
+![Elemento de la unidad lógica-aritmética de Abacus entre el bus M, el sumador y tres posiciones del acumulador](../../../../resources/2019/teoria/ut-4/alu-imagen-04.png)
 
 **SUS** _Sustracción:_ se resta la información en el bus M del contenido del
 acumulador. Se realiza complementando la información del bus M y después
@@ -1647,7 +1659,9 @@ fase de la operación posee al menos un dígito 0).
 En dicho tipo de sumador, la duración de la suma es igual al doble del tiempo
 máximo de propagación del arrastre en una sección.
 
-<img src="img/alu-imagen-05.jpg" alt="ALU — imagen 5 del original" style="width:14.912cm;height:3.637cm" />
+![Puente de arrastre entre los subsumadores i − 1, i e i + 1](../../../../resources/2019/teoria/ut-4/alu-imagen-05.png)
+
+Suma Acelerada
 
 Adición y Sustracción
 
@@ -1663,6 +1677,8 @@ Supondremos que nuestra unidad aritmética procesa números representados por _n
 bits, con el bit de signo situado en la primera posición a la izquierda.
 Asociaremos al acumulador un (n+1)-simo bit, que actuará de indicador de
 desbordamiento.
+
+![Cuatro etapas SUM y una puerta OR exclusivo sobre los arrastres de entrada y salida del bit de signo para detectar desbordamiento](../../../../resources/2019/teoria/ut-4/alu-dibujo-02.png)
 
 Para estudiar la operación de suma algebraica elaboramos un cuadro a tres
 entradas correspondientes a las tres configuraciones posibles de signo de los
@@ -1721,19 +1737,20 @@ Hay que mencionar que aquí nos limitaremos a las operaciones con los números e
 valores absolutos, dejando aparte el tratamiento de los signos. Consideremos el
 siguiente ejemplo numérico:
 
-1011 Multiplicando
-
-_1101_ Multiplicando
-
-1011
-
-0000
-
-1011
-
-\_1011 \_\_
-
-10001111 Producto
+```math
+\begin{array}{rl}
+1011\hspace{0.5em} & \text{Multiplicando}\\
+\underline{1101}\hspace{0.5em} & \text{Multiplicando}\\
+\begin{array}{r}
+1011\\
+0000\phantom{0}\\
+1011\phantom{00}\\
+1011\phantom{000}
+\end{array} & \Bigg\}\ \text{Productos parciales}\\
+\hline
+10001111\hspace{0.5em} & \text{Producto}
+\end{array}
+```
 
 Los productos parciales son iguales al multiplicando si el bit correspondiente
 del multiplicador es 1, nulos en caso contrario. Una primera operación consiste,
@@ -1747,7 +1764,7 @@ acumulador, generalmente llamado “Multiplicador-Cociente”, abreviadamente MC
 porque contiene el multiplicador en el caso de la multiplicación, el cociente en
 el caso de la división.
 
-<img src="img/alu-imagen-06.jpg" alt="ALU — imagen 6 del original" style="width:16.074cm;height:5.602cm" />
+![Fig. 11. Multiplicación por suma-desplazamiento con sumador paralelo y prueba del último bit de MC](../../../../resources/2019/teoria/ut-4/alu-imagen-06.png)
 
 La operación se inicializa de la siguiente manera:
 
@@ -1761,7 +1778,7 @@ La operación se inicializa de la siguiente manera:
 A continuación se ejecuta la operación siguiendo las líneas marcadas por el
 siguiente organigrama de principio.
 
-<img src="img/alu-imagen-07.jpg" alt="ALU — imagen 7 del original" style="width:12.067cm;height:8.535cm" />
+![Fig. 12. Si MC₀ no es cero se suma B al acumulador antes de desplazar el conjunto acumulador y MC](../../../../resources/2019/teoria/ut-4/alu-imagen-07.png)
 
 Al final de la operación, el resultado de la multiplicación ocupa en doble
 longitud el conjunto acumulador + MC.
@@ -1776,7 +1793,7 @@ multiplicación.
 
 1. Realizando un operador celular para una multiplicación casi paralela.
 
-**\*1. Mejora de la técnica de Suma-Desplazamiento**:\* pueden aportarse
+**_1. Mejora de la técnica de Suma-Desplazamiento_:** pueden aportarse
 modificaciones a la técnica anterior. Entre las diversas soluciones propuestas,
 escogemos una que se refiere a la condensación de operaciones por realizar
 cuando se tiene una sucesión de ceros o una sucesión de unos. Por consiguiente
@@ -1808,7 +1825,7 @@ series de 1, ello conduce normalmente a una suma para tomar en cuenta al 0 y a
 una sustracción para el siguiente 1. De hecho, es posible agrupar estas dos
 operaciones en una sola sustracción al nivel del 0.
 
-**\*2**. **Multiplicación celular en paralelo:\*** En el método de
+**_2. Multiplicación celular en paralelo:_** En el método de
 Suma-Desplazamiento, eventualmente mejorado, la multiplicación consiste en hacer
 un determinado número de operaciones sucesivas, cada una de las cuales debe
 concluirse antes de pasar a la siguiente. Pero es factible un circuito
@@ -1816,9 +1833,8 @@ combinacional con dos entradas (el multiplicando y el multiplicador) que de el
 resultado a la salida en una sola operación. La red celular de la figura
 siguiente realiza la multiplicación:
 
-| <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | **Y**<sub>**4**</sub> | **Y**<sub>**3**</sub> | **Y**<sub>**2**</sub> | **Y**<sub>**1**</sub> | **Y**<sub>**0**</sub> |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | <!-- vacío --> | x | **X**<sub>**4**</sub> | **X**<sub>**3**</sub> | **X**<sub>**2**</sub> | **X**<sub>**1**</sub> | **X**<sub>**0**</sub> |
 | **A**<sub>**9**</sub> | **A**<sub>**8**</sub> | **A**<sub>**7**</sub> | **A**<sub>**6**</sub> | **A**<sub>**5**</sub> | **A**<sub>**4**</sub> | **A**<sub>**3**</sub> | **A**<sub>**2**</sub> | **A**<sub>**1**</sub> | **A**<sub>**0**</sub> |
 
@@ -1841,7 +1857,9 @@ el número de etapas de sumador, ofrece la ventaja de ser muy rápida:
 aproximadamente el doble del tiempo de una suma de n dígitos, ya que un arrastre
 atraviesa como máximo _2n+1_ etapas de sumador.
 
-![Operador celular de multiplicación casi paralela](../../../../resources/2019/teoria/ut-4/alu-multiplicador-paralelo.jpg)
+![Red de puertas y sumadores que multiplica X₄…X₀ por Y₄…Y₀ y entrega A₉…A₀ bajo la señal EAC](../../../../resources/2019/teoria/ut-4/alu-multiplicador-paralelo.jpg)
+
+Multiplicación celular en paralelo
 
 Multiplicación en Complemento a 2 ( STALLING )
 
@@ -1875,9 +1893,11 @@ también permanece en An<sub>-1</sub>. Esto se requiere para preservar el signo
 del número en A y Q. Esto se conoce como un _corrimiento aritmético_, puesto que
 preserva el bit del signo.
 
+![Algoritmo de Booth. Según Q₀ y Q₋₁ se resta M, se suma M o se pasa directamente al corrimiento aritmético. El ciclo termina con la cuenta en cero.](../../../../resources/2019/teoria/ut-4/alu-dibujo-03.png)
+
 Divisor por Sustracción y Desplazamiento
 
-<img src="img/alu-imagen-08.jpg" alt="ALU — imagen 8 del original" style="width:6.75cm;height:6.983cm" />
+![División binaria de 1001010 por 101 con cociente 01110, restas parciales y resto 100](../../../../resources/2019/teoria/ut-4/alu-imagen-08.png)
 
 En la multiplicación, los productos parciales eran iguales al multiplicando o
 nulos, según que el correspondiente bit del multiplicador valiera 1 ó 0. Se iban
@@ -1898,7 +1918,7 @@ la multiplicación (casi siempre es común la unidad para ambas operaciones); pe
 transformaremos el sumador en sustractor, invertiremos el sentido del
 desplazamiento y añadiremos el dispositivo de comparación.
 
-<img src="img/alu-imagen-09.jpg" alt="ALU — imagen 9 del original" style="width:15.238cm;height:6.172cm" />
+![Fig. 14. Operador de división binaria con sustractor paralelo, comparador y registros A, B y MC](../../../../resources/2019/teoria/ut-4/alu-imagen-09.png)
 
 Generalmente la operación se inicializa de la manera siguiente:
 
@@ -1930,7 +1950,7 @@ También puede convenirse en no dividir más que por números enmarcados a
 izquierda, de manera que siempre el bit de mayor peso del divisor sea 1. (Este
 será el caso en la división de números flotantes).
 
-<img src="img/alu-imagen-10.jpg" alt="ALU — imagen 10 del original" style="width:14.767cm;height:9.846cm" />
+![Fig. 15. La comparación de AC con B determina el valor de MC₀ y si se resta B](../../../../resources/2019/teoria/ut-4/alu-imagen-10.png)
 
 División con Restauración
 
@@ -1946,7 +1966,7 @@ dividendo cuando el intento no surte efecto. En tal caso, es necesario
 restaurarlo, añadiendo el divisor al dividendo antes de hacer un nuevo intento,
 de ahí el algoritmo de la división con restauración.
 
-<img src="img/alu-imagen-11.jpg" alt="ALU — imagen 11 del original" style="width:13.966cm;height:11.393cm" />
+![Fig. 16. División con restauración mediante la suma del divisor cuando falla la prueba del resultado](../../../../resources/2019/teoria/ut-4/alu-imagen-11.png)
 
 División sin Restauración
 
@@ -1960,6 +1980,8 @@ en una sola operación: la suma del divisor desplazado. En otros términos, un
 intento dando resto positivo ira seguido, al paso siguiente, de la sustracción
 del divisor desplazado, mientras que un intento resultando en resto negativo
 deberá seguirse de la suma del divisor desplazado.
+
+![División sin restauración. El signo del resultado decide si tras el desplazamiento se suma o se resta el divisor.](../../../../resources/2019/teoria/ut-4/alu-dibujo-04.png)
 
 ### ARITMETICA EN COMA FLOTANTE
 
@@ -1978,6 +2000,8 @@ La primera fase consiste en _alinear las mantisas_ con el objeto de enfrentar
 los bits del mismo peso. Supongamos a sumar los números A = 12000 x
 10<sup>-1</sup> y B = 80000 x 10<sup>2</sup>
 
+![Operandos iniciales. A tiene signo +, exponente 0 y mantisa 0120’0. B tiene signo +, exponente 2 y mantisa 8000’0.](../../../../resources/2019/teoria/ut-4/alu-dibujo-05.png)
+
 No puede operarse directamente la suma de las mantisas, se comparan los
 exponentes y se detecta que el primero de los números es más pequeño, sobre este
 número se ejecuta una doble operación: incremento del exponente en una unidad y
@@ -1985,11 +2009,15 @@ desplazamiento de la mantisa una posición a la derecha. De nuevo se comparan y
 se recomienza hasta obtener identidad de exponentes. En ese momento puede
 efectuarse la suma de las mantisas:
 
+![Con exponente común 2, las mantisas de A y B son 0001’2 y 8000’0.](../../../../resources/2019/teoria/ut-4/alu-dibujo-06.png)
+
 La segunda fase consiste en _ajustar los signos_. Consideremos la sustracción de
 A –B. En la representación en valor absoluto y signo, se deben primeramente
 comparar las mantisas A y B, comprobar que la de B es superior a la de A y
 deducir de ello que la operación pertinente es sustraer la mantisa de A de la de
 B y al resultado darle el signo menos.
+
+![Sustracción de A y B. Se resta 0001’2 de 8000’0. El resultado R tiene signo negativo, exponente 2 y mantisa 7998’8.](../../../../resources/2019/teoria/ut-4/alu-dibujo-07.png)
 
 Debe tomarse así en cuenta en esta fase la clase de operación (suma o
 sustracción), el signo de los operandos y el resultado de la comparación de
@@ -2009,9 +2037,13 @@ razones:
   resultado, en cuyo caso se deberá desplazar la mantisa n posiciones a la
   izquierda, restando simultáneamente n del exponente.
 
+![Normalización de 16000’0 a 1600’0 con exponente 3 y de 0000’1 a 1000’0 con exponente −2.](../../../../resources/2019/teoria/ut-4/alu-dibujo-08.png)
+
 Funcionamiento de un Operador de Suma Flotante
 
 Operando
+
+![Campos del operando en orden de izquierda a derecha, S, E y M](../../../../resources/2019/teoria/ut-4/alu-dibujo-09.png)
 
 S → 1 bit signo del operando S = 0 (signo más); S = 1 (signo menos)
 
@@ -2023,6 +2055,8 @@ representado por E = 0 y el exponente 2<sup>e-1</sup>-1 está representado por E
 M → m bits mantisa; la mantisa de un operando negativo está representada en
 complemento a 2. Un operando normalizado se caracteriza por el hecho de que el
 bit de signo y el bit de mayor peso de la mantisa tienen valores diferentes.
+
+![Operador de suma flotante. Los registros A y B alimentan el sumador con las señales SUMA y COMPLEMENTO y salidas a RD y CD.](../../../../resources/2019/teoria/ut-4/alu-dibujo-10.png)
 
 Este operador utilizado comprende dos registros A y B para los operandos y un
 sumador m + 1 bits que ejecuta las sustracciones por complementación previa del
@@ -2046,26 +2080,26 @@ La operación se divide en varias fases:
    alinear las mantisas.
 
 1. **Alineamiento de mantisas**: Esta operación se realiza sobre el operando
-   cuyo exponente es menor. Si E<sub>A</sub> \<sub E<sub>B </sub>el resultado de
-   la sustracción de los exponentes es negativo y se caracteriza por el valor 1
-   del bit de desbordamiento. El complemento del contenido de CD indica el
-   número de desplazamientos por efectuar. CD se usará entonces en funciones de
-   contador, y los desplazamientos se sucederán hasta un nuevo desbordamiento.
+   cuyo exponente es menor. Si $`E_A \lt E_B`$ el resultado de la sustracción de
+   los exponentes es negativo y se caracteriza por el valor 1 del bit de
+   desbordamiento. El complemento del contenido de CD indica el número de
+   desplazamientos por efectuar. CD se usará entonces en funciones de contador,
+   y los desplazamientos se sucederán hasta un nuevo desbordamiento.
 
-El desplazamiento de la mantisa se efectúa en RD, entonces se envían los
-contenidos de S<sub>A</sub> de M<sub>A</sub> yuxtapuestos a RD y se opera por
-desplazamiento aritmético hacia la derecha (lo que permite reproducir el signo
-en los bits no significativos y por lo tanto conservar la representación
-complementada).
+   El desplazamiento de la mantisa se efectúa en RD, entonces se envían los
+   contenidos de S<sub>A</sub> de M<sub>A</sub> yuxtapuestos a RD y se opera por
+   desplazamiento aritmético hacia la derecha (lo que permite reproducir el
+   signo en los bits no significativos y por lo tanto conservar la
+   representación complementada).
 
-En el caso E<sub>A</sub> > E<sub>B</sub>, el desplazamiento aritmético a la
-derecha afecta a S<sub>B</sub> y M<sub>B</sub>, pero en esta ocasión el registro
-CD se emplea como descontador, deteniéndose los desplazamientos cuando CD=0
-(nótese que después de todo, pueden detenerse al cabo del m-ésimo desplazamiento
-ya que a partir de entonces la mantisa pierde todo su significado).
+   En el caso $`E_A \gt E_B`$, el desplazamiento aritmético a la derecha afecta
+   a S<sub>B</sub> y M<sub>B</sub>, pero en esta ocasión el registro CD se
+   emplea como descontador, deteniéndose los desplazamientos cuando CD=0 (nótese
+   que después de todo, pueden detenerse al cabo del m-ésimo desplazamiento ya
+   que a partir de entonces la mantisa pierde todo su significado).
 
-Esta fase finaliza preservando el mayor exponente en CD y devolviendo la mantisa
-contenida en RD al registro A o B que corresponda.
+   Esta fase finaliza preservando el mayor exponente en CD y devolviendo la
+   mantisa contenida en RD al registro A o B que corresponda.
 
 1. **Suma-sustracción de las mantisas**: Estas operaciones se ejecutan sobre el
    conjunto formado por el signo y mantisa, yuxtapuestos. La sustracción se
@@ -2073,9 +2107,9 @@ contenida en RD al registro A o B que corresponda.
    S<sub>B</sub> M<sub>B</sub>. El resultado a RD, tomando en cuenta el signo y
    un eventual desbordamiento.
 
-Las operaciones de normalización se realizan mediante desplazamientos sobre el
-registro RD, que contiene el signo y la mantisa del resultado, y sobre el
-registro CD, que contiene el exponente.
+   Las operaciones de normalización se realizan mediante desplazamientos sobre
+   el registro RD, que contiene el signo y la mantisa del resultado, y sobre el
+   registro CD, que contiene el exponente.
 
 1. **Normalización en el caso de desbordamiento**: Consiste en desplazar la
    mantisa del resultado en una posición a la derecha, siendo sustituido el bit
@@ -2089,6 +2123,8 @@ registro CD, que contiene el exponente.
    desplazamientos aritméticos de la mantisa hacia la izquierda hasta que sean
    diferentes. A cada desplazamiento se resta una unidad del contenido de CD. El
    proceso se detiene incondicionalmente al cabo de **m** desplazamientos.
+
+![Diagrama de la suma flotante con comparación de exponentes, alineamiento, suma o resta de mantisas y normalización según desbordamiento y primeros dígitos de RD.](../../../../resources/2019/teoria/ut-4/alu-dibujo-11.png)
 
 Multiplicación y División en Coma Flotante
 
@@ -4743,6 +4779,9 @@ estructura acaba de ser definida, comprende esencialmente:
 
 ## Tecnologías CISC y RISC
 
+> Título del documento original: «TECNOLOGIAS CISC Y RISC»
+> (`07 - Tecnologias CISC Y RISC.odt`).
+
 Introducción
 
 Este trabajo trata acerca de las estrategias utilizadas para secuenciar las
@@ -4805,11 +4844,15 @@ instrucción se encuentra; esta es la función del distribuidor de fases, que
 partiendo de los impulsos periódicos del reloj, produce señales de impulso o
 nivel acordes a las diferentes fases del ciclo de memoria o de la instrucción.
 
+![Distribuidor de cuatro fases con los biestables B₀ a B₃, sus entradas R y S y las salidas Θ₀ a Θ₃](../../../../resources/2019/teoria/ut-4/cisc-risc-dibujo-01.png)
+
 En un instante determinado solamente uno de los biestables B<sub>0</sub>,
 B<sub>1</sub>, B<sub>2</sub>, B<sub>3</sub> estará puesto a 1. El próximo
 impulso de reloj lo pondrá a 0 y poniendo a 1 el siguiente biestable. Suponiendo
 que el tiempo de basculamiento del biestable sea igual al ancho de un pulso de
 reloj, se puede esquematizar el siguiente cronograma.
+
+![Cronograma de la señal de reloj, los impulsos θ₀ a θ₃ y los niveles Θ₀ a Θ₃](../../../../resources/2019/teoria/ut-4/cisc-risc-dibujo-02.png)
 
 ### Decodificación de la Instrucción
 
@@ -4855,6 +4898,8 @@ Modelo de WILKES
 
 El modelo de WILKES contiene la base del funcionamiento de la lógica
 microprogramada. La representación esquemática es la siguiente:
+
+![Modelo de Wilkes. El código de operación o la dirección DC alimentan el selector SMC. La matriz produce las microórdenes y la siguiente dirección según E.](../../../../resources/2019/teoria/ut-4/cisc-risc-dibujo-03.png)
 
 A la entrada del dispositivo de control tenemos el código de operación de la
 instrucción a ejecutar, la que se considera como la dirección de la primera
@@ -5000,10 +5045,10 @@ Recordar al respecto, que una sentencia como Z = P + P – Q se debe traducir a
 una secuencia de instrucciones de máquina como I<sub>1</sub>, I<sub>2</sub>,
 I<sub>3</sub>, I<sub>4</sub>. Suponiendo que en un cierto lenguaje de alto nivel
 dicha sentencia (u otra más común) se usara frecuentemente, se podría tener un
-CISC que hiciera corresponder a esa sentencia una sola instrucción I<sub>x
-</sub>, de máquina, que reemplazara a las 4 instrucciones citadas. Esto se
-conseguiría escribiendo en la memoria de control una extensa secuencia de
-microcódigos para poder ejecutar I<sub>x</sub> .
+CISC que hiciera corresponder a esa sentencia una sola instrucción
+I<sub>x</sub>, de máquina, que reemplazara a las 4 instrucciones citadas. Esto
+se conseguiría escribiendo en la memoria de control una extensa secuencia de
+microcódigos para poder ejecutar I<sub>x</sub>.
 
 De existir muchas equivalencias entre sentencias en alto nivel e instrucciones
 de máquina, el programa traductor entre ambos niveles (compilador) sería más
@@ -5115,9 +5160,8 @@ Dado que los RISC posee un número elevado de registro estos pueden usarse para
 el manejo de llamados en lugar de perder tiempo para escribir y leer la pila
 ubicada en memoria.
 
-| <!-- vacío --> | <!-- vacío --> | <!-- vacío --> |
-| -- | -- | -- |
 | Característica | CISC | RISC |
+| -- | -- | -- |
 | Memoria de control | Sí | No |
 | Set de instrucciones | Grande | Reducido |
 | Ciclos de reloj por instrucción | No existe un número definido | Uno o dos |

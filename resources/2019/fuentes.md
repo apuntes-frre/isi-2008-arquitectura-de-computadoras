@@ -11,7 +11,8 @@ cada documento.
 | -- | -- | -- |
 | `2019/Apunte_de_Arquitectura/04 - Memoria.odt` | Teoría de UT-4 (memoria), 39 páginas en LibreOffice; título «MEMORIA CENTRAL»; 17 figuras raster y 17 dibujos vectoriales; verificado el 2026-12-25 | `a1c6c8bacbaa51ee492158172b82dba967d685fa522564cd60f14de9afaf86dc` |
 | `2019/Apunte_de_Arquitectura/06 - UCP.odt` | 33 figuras recuperadas en UT-4 | `55bc2dc43600724c15bd2d552d88cb301e9293c4b5e7ff57cf5a8e277e3439af` |
-| `2019/Apunte_de_Arquitectura/05 - ALU.odt` | Diagrama del multiplicador celular en UT-4 | `e6c148390fcba757f282a8eda93b3ccc98f20aefd063953293370c3e047af4e2` |
+| `2019/Apunte_de_Arquitectura/05 - ALU.odt` | UT-4, «UNIDAD ARITMETICO LOGICA», 20 páginas y 2 tablas. Fabian Vizcaino (creador inicial, 2005), Sara Garber (dc:creator), última modificación en 2010 | `e6c148390fcba757f282a8eda93b3ccc98f20aefd063953293370c3e047af4e2` |
+| `2019/Apunte_de_Arquitectura/07 - Tecnologias CISC Y RISC.odt` | UT-4, «TECNOLOGIAS CISC Y RISC», 10 páginas y 1 tabla. Fabian Vizcaino (creador inicial, 2005), última modificación en 2009 | `47664985ec1da3b95067fcf6eb3330aa7c66d7906a0f731d53e5d9443a505082` |
 | `2019/Apunte_de_Arquitectura/08 - Arquitectura Pipe-Line.odt` | Consultado solo para verificar las flechas (`→`) de la sección de pipe-line en UT-4 (páginas 7, 18 y 19) | `f82c33d42bc51b61df9f439bbb4513cc4954566301f33b3beef531f0bdeddab6` |
 | `2019/Apunte_de_Arquitectura/perifericos2.odt` | 4 figuras recuperadas en UT-6 | `b4fa6c94c105d163be228d8b4789fbfe39e79102e78aea235011c9c50357a4b6` |
 | `2019/Practica/00-GuiaAutoestudio.pdf` | Guía de autoestudio, 35 páginas; portada 2018 y pies históricos 2015 | `703f6607d6f18deddd02c4d18d79588320abf9763ac143125e5322f09fb9b7e9` |
@@ -357,10 +358,41 @@ recortada, uno por uno. No se revisaron a ojo las 39 páginas completas.
   las de las demás secciones de UT-4 conservan su `style`. Son descripciones
   escritas por un modelo con visión, sin revisión humana; las de los dibujos se
   leyeron del render y de los rótulos del `content.xml`.
-- **Pendiente.** Las imágenes raster de la sección de ALU también tienen
-  recortes grandes en el `.odt` (la imagen 03, usada dos veces) y no se
-  corrigieron aquí. No se verificó el aspecto en Word: las páginas son las de
-  LibreOffice.
+
+## Verificación de UT-4, ALU y tecnologías CISC y RISC (2026-12-25)
+
+Se cotejaron las dos secciones con el texto de `content.xml`, la conversión de
+Pandoc a GFM y las 30 páginas exportadas con LibreOffice, tanto con
+`pdftotext -layout` como con las vistas de `pdftoppm`. Los nombres y fechas de
+la tabla proceden de los metadatos de los ODT. Los documentos están archivados
+en 2019 y no indican año de cursado. No incluyen anexos ni guías de ejercicios.
+
+- **Texto de ALU.** En la versión anterior (`4f9dc10`), la comparación por
+  palabras con `SequenceMatcher` sin `autojunk` daba 4900 coincidencias en
+  secuencia sobre 4995 palabras del cuerpo y 5067 de la nota (97,40 %). Incluía
+  los guiones bajos de las cursivas en las palabras y separaba los índices de
+  sus letras. Al excluir esos guiones y retirar las marcas de énfasis, subíndice
+  y superíndice sin agregar espacios, coinciden 4992 de 4994 palabras con las
+  5011 de la nota (99,79 % de similitud). Quedaban las tildes y la sigla del
+  encabezado, la numeración de listas y un «sub» espurio donde la página 19 dice
+  que el exponente de A es menor que el de B. Se restituyó la comparación y se
+  conservó la numeración de las cinco fases. La medida no incluye las palabras
+  de las formas ni prueba que se hayan conservado los signos.
+- **Figuras.** Se restituyeron 11 dibujos de ALU y 3 de CISC y RISC que Pandoc
+  omitía. Se exportaron los grupos del ODT por separado con LibreOffice y se
+  recortaron con PyMuPDF a 180 ppp. Se cotejaron los rótulos y las conexiones
+  con las páginas y el XML. Los 12 recortes de las 11 imágenes de ALU respetan
+  los marcos del original. El multiplicador celular de la página 11 conserva su
+  JPEG original. Véase el [mapa de imágenes](mapa-de-imagenes.md). Las
+  descripciones y los recortes se verificaron sin revisión humana.
+- **Ejemplos y tablas.** Se verificaron las cuatro filas del cuadro de
+  desbordamiento y las tres del producto binario, y las 12 filas de la
+  comparación CISC/RISC, incluida la cabecera. En la multiplicación de la página
+  8 ambos factores dicen «Multiplicando». En las páginas 16 y 17 se conservan
+  los exponentes y mantisas tal como figuran en los dibujos, incluso el
+  exponente 0 de A frente al −1 del texto. En la página 20 algunas líneas del
+  diagrama se superponen a los rótulos en LibreOffice. Los dos bucles de
+  alineamiento dicen «Desp der RD» en el XML.
 
 ## Recorrido para revisar
 
