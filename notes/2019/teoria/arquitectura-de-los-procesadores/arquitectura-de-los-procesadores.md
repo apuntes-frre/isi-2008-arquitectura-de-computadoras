@@ -1743,9 +1743,9 @@ siguiente ejemplo numérico:
 \underline{1101}\hspace{0.5em} & \text{Multiplicando}\\
 \begin{array}{r}
 1011\\
-0000\phantom{0}\\
-1011\phantom{00}\\
-1011\phantom{000}
+0000\hspace{0.5em}\\
+1011\hspace{1em}\\
+1011\hspace{1.5em}
 \end{array} & \Bigg\}\ \text{Productos parciales}\\
 \hline
 10001111\hspace{0.5em} & \text{Producto}
