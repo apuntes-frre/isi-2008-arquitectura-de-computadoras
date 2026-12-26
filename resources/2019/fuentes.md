@@ -10,7 +10,7 @@ cada documento.
 | Archivo en OneDrive | Contenido incorporado | SHA-256 del original |
 | -- | -- | -- |
 | `2019/Apunte_de_Arquitectura/04 - Memoria.odt` | Teoría de UT-4 (memoria), 39 páginas en LibreOffice; título «MEMORIA CENTRAL»; 17 figuras raster y 17 dibujos vectoriales; verificado el 2026-12-25 | `a1c6c8bacbaa51ee492158172b82dba967d685fa522564cd60f14de9afaf86dc` |
-| `2019/Apunte_de_Arquitectura/06 - UCP.odt` | 33 figuras recuperadas en UT-4 | `55bc2dc43600724c15bd2d552d88cb301e9293c4b5e7ff57cf5a8e277e3439af` |
+| `2019/Apunte_de_Arquitectura/06 - UCP.odt` | UT-4, «UNIDAD IV: ARQUITECTURA DE LOS PROCESADORES» (sección UCP), 63 páginas en LibreOffice y en los metadatos; creado el 2005-06-09 y modificado el 2010-01-05; 28 tablas, 33 figuras raster (31 archivos), 33 dibujos incrustados y 34 fórmulas StarMath; verificado el 2026-12-26 | `55bc2dc43600724c15bd2d552d88cb301e9293c4b5e7ff57cf5a8e277e3439af` |
 | `2019/Apunte_de_Arquitectura/05 - ALU.odt` | UT-4, «UNIDAD ARITMETICO LOGICA», 20 páginas y 2 tablas. Fabian Vizcaino (creador inicial, 2005), Sara Garber (dc:creator), última modificación en 2010 | `e6c148390fcba757f282a8eda93b3ccc98f20aefd063953293370c3e047af4e2` |
 | `2019/Apunte_de_Arquitectura/07 - Tecnologias CISC Y RISC.odt` | UT-4, «TECNOLOGIAS CISC Y RISC», 10 páginas y 1 tabla. Fabian Vizcaino (creador inicial, 2005), última modificación en 2009 | `47664985ec1da3b95067fcf6eb3330aa7c66d7906a0f731d53e5d9443a505082` |
 | `2019/Apunte_de_Arquitectura/08 - Arquitectura Pipe-Line.odt` | Consultado solo para verificar las flechas (`→`) de la sección de pipe-line en UT-4 (páginas 7, 18 y 19) | `f82c33d42bc51b61df9f439bbb4513cc4954566301f33b3beef531f0bdeddab6` |
@@ -393,6 +393,90 @@ en 2019 y no indican año de cursado. No incluyen anexos ni guías de ejercicios
   exponente 0 de A frente al −1 del texto. En la página 20 algunas líneas del
   diagrama se superponen a los rótulos en LibreOffice. Los dos bucles de
   alineamiento dicen «Desp der RD» en el XML.
+
+## Verificación de UT-4, UCP (2026-12-26)
+
+Se verificó la sección «UCP» de la nota de UT-4 contra `06 - UCP.odt` (63
+páginas en LibreOffice). Se compararon el texto (párrafos, listas, tablas y
+cuadros de texto extraídos del `content.xml`), las fórmulas, las figuras y las
+formas dibujadas (líneas y grupos). Se miraron una por una las 31 imágenes
+raster y los 33 dibujos incrustados, y la página 27 renderizada con LibreOffice.
+No se revisaron a ojo las 63 páginas completas. Los rótulos de los dibujos
+incrustados no están en el `content.xml`: se leyeron de las imágenes y no se
+compararon con otra fuente.
+
+- **Texto.** La comparación por palabras con `SequenceMatcher` sin `autojunk` da
+  0,970 de similitud (14 673 palabras del `.odt` contra 14 083 de la nota, sin
+  las fórmulas y con los subíndices y superíndices normalizados). Las
+  diferencias que quedan son la numeración de las listas, espacios dentro de
+  subíndices y los títulos de nivel 2 a 5 que la nota aplana a `###` (decisión
+  editorial, igual que en las demás secciones). No hay `�`, `(cid:...)` ni
+  caracteres de fuente privada en la sección. Los 14 `Θ` que el `.odt` guarda
+  como `U+F051` (Symbol) y los 8 que guarda como `Θ` coinciden: 22 en total. No
+  hay partes ilegibles.
+- **Tablas.** Las 28 tablas del `.odt` están en la nota y coinciden palabra por
+  palabra. La tabla de ecuaciones lógicas (25 filas) se comparó además con las
+  anotaciones StarMath de los objetos 38 a 62.
+- **Fórmulas.** Las 34 fórmulas del `.odt` (objetos StarMath 29 a 62) se
+  compararon símbolo por símbolo con las de la nota: 0 diferencias. Pandoc había
+  convertido las de la prosa (objetos 29 a 33) en bloques que partían las
+  oraciones; pasaron a fórmulas en línea. Se escribieron sin llaves vacías ni
+  agrupaciones sobrantes las ecuaciones de SI, RI, SO y RO (objetos 34 a 37): SI
+  usa `Θ` y las otras `θ`, como el original. El término «+ IND . Ī . Ō . Θ1» de
+  la ecuación de SRM había quedado como elemento de una lista; volvió al
+  párrafo.
+- **Flechas dibujadas.** El `.odt` tiene 30 líneas dibujadas: 26 son flechas que
+  unen cada microoperación con las señales que activa (25 filas de resúmenes de
+  fases, con una flecha repetida en `(D) → P`) y 4 forman las flechas con codo
+  de la Tabla 13 (página 27). Las 25 filas se transcriben con `⇒` entre la
+  microoperación y las señales (`(P) → S ⇒ SRP, ENS`); una nota bajo las dos
+  primeras lo explica. Las filas de los resúmenes de microoperaciones de la
+  sección «Microoperaciones», por ejemplo `(P) → S SRP, ENS, ICM, PACM`, no
+  tienen línea dibujada en el original y quedaron como estaban. Las dos flechas
+  de la Tabla 13 unen el bit 5 (`0`) con «Direccionamiento directo» y los bits 6
+  y 7 (`1 0`) con «Direccionamiento relativo por referencia anterior a R0»; la
+  tabla HTML no puede dibujarlas y se describen en una nota bajo ella.
+- **Leyendas y énfasis.** Dos leyendas del original están en cuadros de texto y
+  la nota no las tenía: «Fig. 10. Cronograma de búsqueda del operando» (junto al
+  dibujo de la figura 10) y «Fig. Esquema general de Abacus» (girado 90° en el
+  original, igual que su imagen). Las 57 leyendas de figuras de párrafo y las
+  cuatro frases «Instrucción de Almacenamiento en Abacus:», «Instrucción de
+  Salto incondicional en Abacus:», «Especialización de las Unidades
+  Funcionales:» y «Operaciones Simultáneas:» van en negrita (`<strong>`) como en
+  el `.odt`. Las cuatro leyendas que están dentro de las tablas de cronogramas
+  (puesta a cero del acumulador, instrucciones de procesamiento,
+  microprogramación horizontal y ritmo variable) conservan su formato. El
+  «Resumen de los registros de Abacus» (lista con tabuladores) pasó a una tabla
+  de tres columnas. Se retiró un ancla `<span id="anchor">` suelta. Bajo el
+  encabezado se agregó el título original, «UNIDAD IV: ARQUITECTURA DE LOS
+  PROCESADORES».
+- **Figuras raster.** Las 31 imágenes `ucp-imagen-NN` son idénticas byte a byte
+  (SHA-256) a las de `Pictures/`. Las imágenes 09 y 10 se usan dos veces
+  (figuras 32 a 35). Los recortes (`fo:clip`) de los 33 marcos son de 0,2 cm
+  como máximo, así que no se recortó ninguna. Las imágenes 22 a 29 parecen
+  escaneos de un libro de texto sin titular identificable en la imagen; se
+  publican completas, tal como las muestra el `.odt` (la 22 trae su leyenda
+  dentro de la imagen).
+- **Dibujos incrustados.** Son 33 objetos (`ObjectReplacements/Object N`); el
+  número de `ucp-figura-NN` es el del objeto. Los 15 objetos PNG (1, 2, 5 a 15,
+  17 y 18) se publican tal como están en `ObjectReplacements/` (idénticos byte a
+  byte); los 17 metarchivos WMF (3, 4, 19 a 28 y 63 a 67) están como SVG; el
+  objeto 16 es un mapa de bits y está como SVG que lo contiene. Las 66
+  referencias a figuras de la nota (33 raster y 33 incrustadas) siguen el orden
+  del `.odt`, sin diferencias. **Los objetos 6 y 7 son idénticos byte a byte**:
+  en el original, la figura 8 («Cronograma de la búsqueda de la instrucción»)
+  repite el dibujo de la figura 7; la nota lo conserva así (`ucp-figura-06.png`
+  y `ucp-figura-07.png` tienen el mismo SHA-256). Las fórmulas StarMath (objetos
+  29 a 62) no tienen archivo de imagen.
+- **Textos alternativos.** Se escribieron los 66 y se retiró el atributo `style`
+  (ancho y alto del marco del `.odt`) de las imágenes de «UCP», como en
+  «Memoria»: no hay recortes que lo justifiquen y deformaba 5 imágenes (entre un
+  4 y un 10 por ciento de diferencia de proporción). Las descripciones son de un
+  modelo con visión, sin revisión humana. Las de los dibujos con muchos rótulos
+  (por ejemplo, el esquema general de Abacus) los enumeran sin garantizar que
+  estén todos.
+- **Pendiente.** Quedan sin verificar contra su `.odt` la sección de pipe-line
+  de la nota de UT-4 (`08 - Arquitectura Pipe-Line.odt`) y la teoría de UT-6.
 
 ## Recorrido para revisar
 
