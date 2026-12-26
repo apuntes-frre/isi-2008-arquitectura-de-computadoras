@@ -2131,6 +2131,9 @@ absoluto.
 
 ## UCP — Unidad Central de Proceso
 
+> Título del documento original: «UNIDAD IV: ARQUITECTURA DE LOS PROCESADORES»
+> (`06 - UCP.odt`).
+
 ### PROCESADOR Y MICROPROCESADOR (UCP)
 
 ### Introducción
@@ -2187,27 +2190,27 @@ que franquean la entrada a los diferentes biestables de un registro serán
 esquematizadas por una sola puerta. Utilizaremos las dos simbolizaciones de la
 siguiente. Figura:
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-01.png" alt="UCP — figura 1 del original" style="width:8.147cm;height:4.075cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-01.png" alt="Fig. 1. Entrada de información en un registro: a la izquierda, un registro con su entrada de información a través de una puerta de nivel (AND) gobernada por una «Señal de gobierno»; a la derecha, la misma entrada con la puerta dibujada como un círculo, también con «Señal de gobierno» e «Información»." />
 
-Fig.1. Entrada de información en un registro.
+<strong>Fig.1. Entrada de información en un registro.</strong>
 
 La salida de un registro desembocará generalmente sobre un bus. Dado que varios
 registros pudieran desembocar sobre el mismo bus, tendrán puertas de salida
 gobernadas por señales de nivel. Un conjunto de registros podría estar situado
 entre dos buses como se ilustra en la siguiente figura:
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-02.png" alt="UCP — figura 2 del original" style="width:9.447cm;height:5.53cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-02.png" alt="Fig. 2. Registros situados entre dos buses: el Registro 1 y el Registro 2 están entre el bus S (arriba) y el bus E (abajo); cada uno tiene una puerta de salida hacia el bus S, gobernada por S1 o S2, y una puerta de entrada desde el bus E, gobernada por E1 o E2." />
 
-Fig. 2. Registros situados entre dos buses
+<strong>Fig. 2. Registros situados entre dos buses</strong>
 
 En el caso de una transferencia entre registros, la salida de información de un
 registro es habilitada por una señal de nivel, una vez estabilizados los niveles
 en el bus en donde desemboca esta señal, se activa una señal de impulso que
 habilita la entrada en el registro destino, como se ve en la siguiente figura:
 
-<img src="img/ucp-imagen-01.jpg" alt="UCP — imagen 1 del original" style="width:4.159cm;height:5.791cm" />
+<img src="img/ucp-imagen-01.jpg" alt="Fig. 3. Transferencia de información entre registros: el registro R1 sale por una puerta gobernada por SR1 hacia un bus; del bus, una puerta gobernada por ER2 carga el registro R2." />
 
-Fig. 3 Transferencia de información entre registros
+<strong>Fig. 3 Transferencia de información entre registros</strong>
 
 La apertura de la puerta de nivel por la señal SR1 permitirá hacer subir al bus
 intermediario los niveles de tensión dados por los biestables del registro R1.
@@ -2216,16 +2219,16 @@ autorizará la carga en R2 del contenido latente en el bus. Es preciso entonces
 mantener la señal SR1 durante un intervalo suficiente para que los niveles se
 estabilicen en el bus intermediario antes de enviar el impulso ER2.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-03.svg" alt="UCP — figura 3 del original" style="width:9.421cm;height:2.836cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-03.svg" alt="Fig. 4. Cronograma de la transferencia: la señal de nivel SR1 sube y se mantiene; los niveles del bus suben con retardo y se estabilizan; el impulso ER2 aparece al final, antes de que SR1 baje." />
 
-Fig. 4.
+<strong>Fig. 4.</strong>
 
 En una máquina, estas señales estarán sincronizadas normalmente con un reloj
 productor de impulsos periódicos.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-04.svg" alt="UCP — figura 4 del original" style="width:9.43cm;height:3.145cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-04.svg" alt="Fig. 5. Cronograma de la transferencia con reloj: dos impulsos del «impulso reloj»; SR1 sube al terminar el primero y baja al terminar el segundo; ER2 es un impulso que coincide con el segundo impulso de reloj; líneas de trazos unen los flancos." />
 
-Fig. 5.
+<strong>Fig. 5.</strong>
 
 ### Descripción de la Unidad Central de Abacus
 
@@ -2242,9 +2245,9 @@ Características Generales:
 - La longitud de la palabra es suficiente para que los m bits de la parte de
   dirección permitan direccionar toda la memoria.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-05.png" alt="UCP — figura 5 del original" style="width:14.917cm;height:6.458cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-05.png" alt="Fig. 6. Esquema simplificado de Abacus: tres bloques separados por líneas de trazos (unidad de procesamiento con el acumulador AC y la unidad aritmético-lógica; unidad de control con los registros P y CO/D; memoria con el registro S, la memoria y el registro M) unidos por el bus S y el bus M." />
 
-Fig. 6 Esquema simplificado de Abacus
+<strong>Fig. 6 Esquema simplificado de Abacus</strong>
 
 Abacus es una máquina organizada en torno a dos buses, que son el bus de memoria
 (bus M) que transfiere las palabras leídas de, o escritas en memoria y el bus de
@@ -2252,19 +2255,15 @@ selección (bus S) que transfiere las direcciones.
 
 Resumen de los registros de Abacus:
 
-S: Registro de Selección de Memoria m bits.
-
-P: Contador Ordinal o de Programa m bits.
-
-M: Registro de Intercambio o de Palabra n bits.
-
-I: Registro de instrucción con dos partes:
-
-CO: Código de Operación p bits.
-
-D: Dirección m bits.
-
-AC: Acumulador n bits.
+| <!-- vacío --> | <!-- vacío --> | <!-- vacío --> |
+| -- | -- | -- |
+| S: | Registro de Selección de Memoria | m bits. |
+| P: | Contador Ordinal o de Programa | m bits. |
+| M: | Registro de Intercambio o de Palabra | n bits. |
+| I: | Registro de instrucción con dos partes: | <!-- vacío --> |
+| CO: | Código de Operación | p bits. |
+| D: | Dirección | m bits. |
+| AC: | Acumulador | n bits. |
 
 Estudiaremos el desarrollo de algunas instrucciones a fin de profundizar el
 esquema anterior y conocer las transferencias de informaciones necesarias y el
@@ -2305,21 +2304,25 @@ lectura, manteniendo por ejemplo la señal LEC durante todo el intervalo del
 ciclo (y en cualquier caso hasta el inicio de la regeneración) y, si fuera
 preciso, poner a cero el registro M antes de la lectura de los núcleos (PACM).
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-06.png" alt="UCP — figura 6 del original" style="width:11.109cm;height:5.429cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-06.png" alt="Fig. 7. Búsqueda de la instrucción: el registro P sale por la puerta gobernada por SRP hacia el bus S; la puerta ENS carga el registro S de la memoria; ICM y LEC llegan a la memoria y PACM al registro M." />
 
-Fig. 7. Búsqueda de la instrucción
+<strong>Fig. 7. Búsqueda de la instrucción</strong>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-07.png" alt="UCP — figura 7 del original" style="width:11.109cm;height:5.429cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-07.png" alt="Fig. 8. Cronograma de la búsqueda de la instrucción: en el original este dibujo repite el de la Fig. 7 (registro P, señales SRP, ENS, ICM, LEC y PACM, registro S, memoria y registro M), sin cronograma." />
 
-Fig. 8. Cronograma de la búsqueda de la instrucción
+<strong>Fig. 8. Cronograma de la búsqueda de la instrucción</strong>
 
 Cronograma de búsqueda de la instrucción
 
 La fase de búsqueda de la instrucción puede resumirse así:
 
-(P) → S SRP, ENS
+(P) → S ⇒ SRP, ENS
 
-((S)) → M ICM, PACM, LEC
+((S)) → M ⇒ ICM, PACM, LEC
+
+> Nota de transcripción: en el original, una flecha dibujada une cada
+> microoperación con las señales de gobierno que la ejecutan; aquí se transcribe
+> como ⇒.
 
 _Fase 2:_ Búsqueda del Operando.
 
@@ -2352,19 +2355,21 @@ introducción en S y se lanzará un ciclo de memoria por medio de un impulso ICM
 indicando que se trata de una lectura gracias al mantenimiento durante todo el
 nuevo ciclo del nivel LEC.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-08.png" alt="UCP — figura 8 del original" style="width:13.328cm;height:7.758cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-08.png" alt="Fig. 9. Transferencia de la instrucción y búsqueda del operando: el registro M entra al registro de instrucción I (partes CO y D) por la puerta ENI; la parte D sale por la puerta SRD hacia las líneas S y la puerta ENS carga el registro S de la memoria; ICM, LEC, PACM y SRM completan el ciclo." />
 
-Fig. 9. Transferencia de la instrucción y búsqueda del operando
+<strong>Fig. 9. Transferencia de la instrucción y búsqueda del operando</strong>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-09.png" alt="UCP — figura 9 del original" style="width:14.605cm;height:12.353cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-09.png" alt="Fig. 10. Cronograma de búsqueda del operando: impulsos de reloj Θ0, Θ1 y Θ2; señales SRM, ENI, SRD, ENS, ICM, PACM y LEC; momentos en que la instrucción y el operando están disponibles en M; intervalo de decodificación del código de operación y fases de la memoria (lectura y regeneración)." />
+
+<strong>Fig. 10. Cronograma de búsqueda del operando</strong>
 
 La fase de búsqueda del operando puede resumirse así:
 
-(M) → I SRM, ENI
+(M) → I ⇒ SRM, ENI
 
-(D) → S SRD, ENS
+(D) → S ⇒ SRD, ENS
 
-((S)) → M ICM, PACM, LEC
+((S)) → M ⇒ ICM, PACM, LEC
 
 _Fase 3:_ Ejecución de la Suma.
 
@@ -2375,17 +2380,17 @@ tiempo de trabajo del sumador, consagrado esencialmente a la propagación del
 arrastre. Se consigue por las señales SRM, ENA, SUM. Terminada la suma, una
 señal EAC introduce el resultado en el AC.
 
-<img src="img/ucp-imagen-02.png" alt="UCP — imagen 2 del original" style="width:9.814cm;height:5.556cm" />
+<img src="img/ucp-imagen-02.png" alt="Fig. 11. Ejecución de la Suma: el acumulador AC sobre la unidad aritmético-lógica, con las señales EAC y SUM; la puerta ENA lleva el bus M a la unidad y la puerta SRM lleva el registro M al bus M; a la derecha, la memoria." />
 
-Fig. 11. Ejecución de la Suma
+<strong>Fig. 11. Ejecución de la Suma</strong>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-10.png" alt="UCP — figura 10 del original" style="width:13.005cm;height:9.273cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-10.png" alt="Fig. 12. Cronograma de la ejecución de la suma: impulsos de reloj Θ2 y Θ3; señales SRM, ENA, SUM y EAC; duración máxima de la suma (zona rayada) y ciclos de instrucción, de operando (lectura y regeneración) y de inicio de la nueva instrucción." />
 
-Fig. 12. Cronograma de la Ejecución de Suma
+<strong>Fig. 12. Cronograma de la Ejecución de Suma</strong>
 
 La fase de procesamiento del operando puede resumirse así:
 
-(M) + (AC) → AC SRM, ENA, SUM, EAC
+(M) + (AC) → AC ⇒ SRM, ENA, SUM, EAC
 
 _Fase 4:_ Preparación de la próxima instrucción.
 
@@ -2395,60 +2400,60 @@ instrucción contenga la dirección de la próxima instrucción. Esta última
 reanudará nuevamente el proceso: (P) → S, ciclo de búsqueda de la instrucción,
 etc.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-11.png" alt="UCP — figura 11 del original" style="width:10.144cm;height:6.948cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-11.png" alt="Fig. 13. Preparación de la siguiente instrucción: cronograma con los impulsos de reloj Θ2 y Θ3 y las señales INCP, SRP, ENS, ICM y PACM durante el ciclo operando." />
 
-Fig. 13. Preparación de la siguiente instrucción
+<strong>Fig. 13. Preparación de la siguiente instrucción</strong>
 
 La fase de preparación de la próxima instrucción puede resumirse así:
 
-(P) + 1 → P INCP
+(P) + 1 → P ⇒ INCP
 
-(P) → S SRP, ENS
+(P) → S ⇒ SRP, ENS
 
 Síntesis de la suma en Abacus:
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-12.png" alt="UCP — figura 12 del original" style="width:14.928cm;height:10.622cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-12.png" alt="Fig. 14. Cronograma de la suma en Abacus: impulsos de reloj Θ0 a Θ3 y las señales INCP, SRP, ENS, ICM, PACM, LEC, SRM, ENI, SRD, ENA, SUM y EAC a lo largo del ciclo instrucción (Θ0 y Θ1) y del ciclo operando (Θ2 y Θ3)." />
 
-Fig. 14. Cronograma de la suma en abacus
+<strong>Fig. 14. Cronograma de la suma en abacus</strong>
 
-(P) → S SRP, ENS
+(P) → S ⇒ SRP, ENS
 
-((S)) → M ICM, PACM, LEC
+((S)) → M ⇒ ICM, PACM, LEC
 
-(M) → I SRM, ENI
+(M) → I ⇒ SRM, ENI
 
-(D) → S SRD, ENS
+(D) → S ⇒ SRD, ENS
 
-((S)) → M ICM, PACM, LEC
+((S)) → M ⇒ ICM, PACM, LEC
 
-(M) + (AC) → AC SRM, ENA, SUM, EAC
+(M) + (AC) → AC ⇒ SRM, ENA, SUM, EAC
 
-(P) + 1 → P INCP
+(P) + 1 → P ⇒ INCP
 
-(P) → S SRP, ENS
+(P) → S ⇒ SRP, ENS
 
-Instrucción de Almacenamiento en Abacus:
+<strong>Instrucción de Almacenamiento en Abacus:</strong>
 
 El primer ciclo de la instrucción es idéntico al de la suma. El segundo ciclo
 consiste en almacenar el contenido del acumulador en memoria, en la dirección
 especificada por la instrucción. Entonces será preciso reproducir en M el
 contenido del acumulador, justo antes de la escritura en memoria.
 
-(D) → S SRD, ENS
+(D) → S ⇒ SRD, ENS
 
-(AC) → M SAC, ENM
+(AC) → M ⇒ SAC, ENM
 
-(M) → (S) ICM, ESC
+(M) → (S) ⇒ ICM, ESC
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-13.png" alt="UCP — figura 13 del original" style="width:13.644cm;height:4.972cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-13.png" alt="Fig. 15. Almacenamiento del Acumulador: el acumulador AC sale por la puerta SAC hacia el bus; la puerta ENM lleva el bus al registro M; arriba a la derecha, la memoria." />
 
-Fig. 15. Almacenamiento del Acumulador
+<strong>Fig. 15. Almacenamiento del Acumulador</strong>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-14.png" alt="UCP — figura 14 del original" style="width:11.739cm;height:8.647cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-14.png" alt="Fig. 16. Cronograma del Almacenamiento: impulsos de reloj Θ2 y Θ3; señales SRD, ENS, ICM, ESC, SAC y ENM; inicio de escritura; ciclo instrucción, ciclo operando (PAC y escritura) y siguiente instrucción." />
 
-Fig. 16. Cronograma del Almacenamiento
+<strong>Fig. 16. Cronograma del Almacenamiento</strong>
 
-Instrucción de Salto incondicional en Abacus:
+<strong>Instrucción de Salto incondicional en Abacus:</strong>
 
 La información de la parte de dirección de la instrucción debe ser transferida
 simultáneamente a S para buscar la próxima instrucción y a P para actualizar el
@@ -2457,25 +2462,25 @@ contador: (D) → S, (D) → P.
 Obsérvese que esta instrucción no dura más que un ciclo de memoria y que no hay
 que incrementar en 1 el contador como ocurre en las otras instrucciones.
 
-<img src="img/ucp-imagen-03.png" alt="UCP — imagen 3 del original" style="width:8.888cm;height:4.207cm" />
+<img src="img/ucp-imagen-03.png" alt="Fig. 17. Carga de la dirección de salto: el campo D del registro de instrucción (CO, D) sale por la puerta SRD al bus; el bus llega al registro S (puerta ENS) y al registro P (puerta ENP); P recibe también INCP." />
 
-Fig. 17. Carga de la dirección de salto
+<strong>Fig. 17. Carga de la dirección de salto</strong>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-15.png" alt="UCP — figura 15 del original" style="width:11.882cm;height:12.379cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-15.png" alt="Fig. 18. Cronograma del Salto incondicional: impulsos de reloj Θ0 y Θ1 y señales SRP, ENS, ICM, PACM, LEC, SRM, ENI, SRD, ENP e INCP; intervalo de decodificación de la instrucción; ciclo instrucción (lectura y regeneración) y siguiente instrucción." />
 
-Fig. 18. Cronograma del Salto incondicional
+<strong>Fig. 18. Cronograma del Salto incondicional</strong>
 
 Resumen del desarrollo de la operación de salto incondicional
 
-(P) → S SRP, ENS
+(P) → S ⇒ SRP, ENS
 
-((S)) → M ICM, PACM, LEC
+((S)) → M ⇒ ICM, PACM, LEC
 
-(M) → I SRM, ENI
+(M) → I ⇒ SRM, ENI
 
-(D) → P SRD, ENS
+(D) → P ⇒ SRD, ENS
 
-(D) → S SRD, ENP, ENS
+(D) → S ⇒ SRD, ENP, ENS
 
 ### Señales de Gobierno de Abacus
 
@@ -2613,9 +2618,9 @@ tres categorías:
 </tbody>
 </table>
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-16.svg" alt="UCP — figura 16 del original" style="width:16.499cm;height:8.149cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-16.svg" alt="Fig. 19. Esquema de Abacus: diagrama de bloques con el acumulador AC y la unidad aritmético-lógica (EAC, SUM, CAR, SUS, ENA, SAC), el registro P (INCP, ENP, SRP), el registro de instrucción (CO, D, ENI, SRD), el bus S y el registro S, la memoria (ICM, LEC, ESC) y el registro M (SRM, PACM, ENM) sobre el bus M." />
 
-Fig. 19. Esquema de Abacus
+<strong>Fig. 19. Esquema de Abacus</strong>
 
 A fin de presentar esta “Unidad” que reúne los elementos anteriormente
 descriptos, recurrimos a la definición de “Abacus”. Máquina hipotética descripta
@@ -2713,11 +2718,11 @@ Las interconexiones entre registros pueden ser directas o a través de buses. La
 interconexión por bus tiene, frente a las conexiones directas, la ventaja de ser
 barata, pero no permite transferencias simultáneas.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-17.png" alt="UCP — figura 17 del original" style="width:6.666cm;height:5.576cm" />
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-18.png" alt="UCP — figura 18 del original" style="width:7.932cm;height:3.552cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-17.png" alt="Fig. 20 (izquierda). Interconexión directa de 6 registros 2 a 2: seis rectángulos, tres arriba y tres abajo, unidos por flechas entre cada uno de los registros de una fila y los de la otra y entre vecinos de cada fila." />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-18.png" alt="Fig. 20 (derecha). Interconexión por bus de 6 registros: seis rectángulos, tres arriba y tres abajo, unidos mediante flechas bidireccionales a un único bus horizontal." />
 
-Fig. 20 Interconexión Directa de 6 registros 2 a 2 Interconexión por bus de 6
-registros
+<strong>Fig. 20 Interconexión Directa de 6 registros 2 a 2 Interconexión por bus
+de 6 registros</strong>
 
 ### Encaminamiento de los Operandos y utilización de las Unidades Funcionales
 
@@ -2741,9 +2746,10 @@ resultado sustituye el operando de la ML.
 La ML está cableada de manera que la palabra seleccionada pueda ser utilizada en
 lectura hasta que se introduzca allí una nueva información.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-19.svg" alt="UCP — figura 19 del original" style="width:12.562cm;height:6.117cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-19.svg" alt="Fig. 21. Ruta de datos con registros aritméticos organizados como memoria local: memoria local con su registro de dirección de registro, acumulador AC, unidad aritmético-lógica (U.A.L.), registro M y memoria, conectados por buses con puertas de entrada y salida." />
 
-Fig. 21. Ruta de datos con registros aritméticos organizados como memoria local.
+<strong>Fig. 21. Ruta de datos con registros aritméticos organizados como
+memoria local.</strong>
 
 ### Unidades Funcionales con Registros Aritméticos Independientes
 
@@ -2755,9 +2761,9 @@ ejecución de la operación, bastará con enviar un impulso para muestrear el
 resultado en el registro escogido, en consecuencia no es imprescindible un
 registro tampón en la unidad funcional.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-20.svg" alt="UCP — figura 20 del original" style="width:14.995cm;height:4.498cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-20.svg" alt="Fig. 22. Ruta de datos con registros aritméticos independientes: una U.A.L., cuatro registros y el registro M con la memoria, conectados por buses con puertas de entrada y salida." />
 
-Fig. 22. Ruta de datos con registros aritméticos independientes
+<strong>Fig. 22. Ruta de datos con registros aritméticos independientes</strong>
 
 ### Combinación de Registros Independientes y de una Memoria Local
 
@@ -2769,9 +2775,10 @@ como sucede en la multiplicación o división, por ejemplo. Un conjunto de n
 células de ML con un operando en longitud múltiple se denomina, a menudo,
 seudo-registro, porque simula un registro aritmético de longitud múltiple.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-21.svg" alt="UCP — figura 21 del original" style="width:13.721cm;height:7.816cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-21.svg" alt="Fig. 23. Ruta de datos con memoria local y registros independientes: memoria local con registro S, cuatro registros independientes, acumulador AC, U.A.L. y registro M, conectados por buses con puertas." />
 
-Fig. 23. Ruta de datos con memoria local y registros independientes
+<strong>Fig. 23. Ruta de datos con memoria local y registros
+independientes</strong>
 
 ### Adaptación de las unidades funcionales al formato de los operandos
 
@@ -2786,7 +2793,7 @@ repetitivamente para procesar cada operando largo.
 
 ### Esquemas Con Varias Unidades Funcionales
 
-Especialización de las Unidades Funcionales:
+<strong>Especialización de las Unidades Funcionales:</strong>
 
 Acabamos de ver que es posible realizar con una sola unidad funcional
 operaciones con operandos de formatos diferentes. Una solución más costosa, pero
@@ -2796,7 +2803,7 @@ haber una unidad funcional de procesamiento de caracteres y de aritmética
 decimal; una unidad para la aritmética fija, una unidad para la aritmética
 flotante, etc.
 
-Operaciones Simultáneas:
+<strong>Operaciones Simultáneas:</strong>
 
 Pudiera ser necesario emplear varias unidades funcionales simultáneamente, bien
 para la ejecución de una instrucción, bien para permitir un cierto grado de
@@ -2805,9 +2812,9 @@ figura autoriza operaciones simultáneas puesto que cada registro se conecta en
 forma independiente a todos los buses de entrada y de salida de las diferentes
 unidades funcionales.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-22.svg" alt="UCP — figura 22 del original" style="width:16.129cm;height:4.904cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-22.svg" alt="Fig. 24. Ruta de datos con varias unidades funcionales: dos sumadores (SUM1 y SUM2), un bloque «desplazamiento» y cuatro registros conectados por varias líneas de bus." />
 
-Fig. 24. Ruta de datos con varias unidades funcionales
+<strong>Fig. 24. Ruta de datos con varias unidades funcionales</strong>
 
 ### MODOS DE DIRECCIONAMIENTO
 
@@ -2850,9 +2857,9 @@ No es propiamente un direccionamiento, puesto que la parte de dirección de la
 instrucción contiene ya el operando que se quiere procesar. Este tipo de
 direccionamiento no consume ciclo de memoria.
 
-<img src="img/ucp-imagen-04.jpg" alt="UCP — imagen 4 del original" style="width:13.263cm;height:2.926cm" />
+<img src="img/ucp-imagen-04.jpg" alt="Fig. 25. Direccionamiento inmediato: el campo D del registro de instrucción (CO, CD y D) pasa por una puerta directamente a la unidad aritmética." />
 
-Fig. 25. Direccionamiento inmediato
+<strong>Fig. 25. Direccionamiento inmediato</strong>
 
 ### Direccionamiento Normal (directo y absoluto)
 
@@ -2860,9 +2867,9 @@ La zona de dirección de la instrucción contiene la dirección efectiva del
 operando. El direccionamiento normal exige un ciclo de memoria para obtener el
 operando. Su limitación es que proporciona un espacio de direcciones reducido.
 
-<img src="img/ucp-imagen-05.jpg" alt="UCP — imagen 5 del original" style="width:8.186cm;height:4.736cm" />
+<img src="img/ucp-imagen-05.jpg" alt="Fig. 26. Direccionamiento normal: el campo D del registro de instrucción (CO, CD y D) pasa por una puerta, controlada por CD, al registro S de la memoria." />
 
-Fig. 26. Direccionamiento normal
+<strong>Fig. 26. Direccionamiento normal</strong>
 
 ### Direccionamiento Indirecto
 
@@ -2874,9 +2881,9 @@ ciclo para buscar la dirección efectiva, otro ciclo para buscar el contenido de
 operando. Su ventaja es que permite ampliar el espacio de direcciones con
 respecto al direccionamiento directo.
 
-<img src="img/ucp-imagen-06.jpg" alt="UCP — imagen 6 del original" style="width:14.568cm;height:6.348cm" />
+<img src="img/ucp-imagen-06.jpg" alt="Fig. 27. Direccionamiento indirecto: el campo D (con CO y CD) se envía al registro S en el ciclo 1 y, en el ciclo 2, el contenido de M; a la derecha, la instrucción (CO, D), la «dirección operando» y el «operando» en memoria." />
 
-Fig. 27. Direccionamiento indirecto
+<strong>Fig. 27. Direccionamiento indirecto</strong>
 
 ### Direccionamiento Relativo
 
@@ -2897,9 +2904,9 @@ desplazamiento. La dirección es la suma de la base y del desplazamiento. Alguno
 calculadores admiten varios registros de base. La instrucción debe especificar
 entonces la dirección de registro de base escogido.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-23.svg" alt="UCP — figura 23 del original" style="width:9.312cm;height:4.419cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-23.svg" alt="Fig. 28. Direccionamiento por base y desplazamiento: el registro «base» y el campo D = desplazamiento del registro de instrucción (CO, CD, D) entran en un sumador cuyo resultado va al registro S." />
 
-Fig. 28. Direccionamiento por base y desplazamiento
+<strong>Fig. 28. Direccionamiento por base y desplazamiento</strong>
 
 ### Direccionamiento por Referencia al Programa
 
@@ -2908,9 +2915,9 @@ sistema es posible generalmente direccionar dos zonas de memoria a un lado y a
 otro de la instrucción en curso, según que la parte de dirección se sume o se
 reste con el contenido del contador.
 
-<img src="img/ucp-imagen-07.jpg" alt="UCP — imagen 7 del original" style="width:11.012cm;height:7.161cm" />
+<img src="img/ucp-imagen-07.jpg" alt="Fig. 29. Direccionamiento por referencia al programa: el registro P y el campo D entran en un sumador-sustractor (señales SUM y SUS) cuyo resultado va al registro S; CD gobierna las puertas." />
 
-Fig. 29. Direccionamiento por referencia al programa
+<strong>Fig. 29. Direccionamiento por referencia al programa</strong>
 
 ### Direccionamiento por Página (o por Yuxtaposición)
 
@@ -2930,9 +2937,10 @@ dirección dentro de la página. En este caso, el direccionamiento por
 yuxtaposición puede ser considerado como un direccionamiento por referencia al
 principio de la página en curso.
 
-<span id="anchor"></span><img src="../../../../resources/2019/teoria/ut-4/ucp-figura-24.svg" alt="UCP — figura 24 del original" style="width:14.81cm;height:5.927cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-24.svg" alt="Fig. 30. Dirección en la página cero o en la página de la instrucción: el registro P aporta p bits de número de página y D aporta n bits; el registro S queda dividido en p bits de número de página y n bits de dirección dentro de la página; la memoria tiene 2^p páginas de 2^n palabras." />
 
-Fig. 30. Dirección en la página cero o en la página de la instrucción
+<strong>Fig. 30. Dirección en la página cero o en la página de la
+instrucción</strong>
 
 ### Direccionamiento Indexado
 
@@ -2949,9 +2957,9 @@ cero e incrementado en 1 cada vez que se ejecute la instrucción de fin de bucle
 Esta última compara el índice con el número de elementos del vector y origina un
 salto al principio del bucle mientras quede algún elemento por procesar.
 
-<img src="img/ucp-imagen-08.jpg" alt="UCP — imagen 8 del original" style="width:11.389cm;height:5.856cm" />
+<img src="img/ucp-imagen-08.jpg" alt="Fig. 31. Indexación: cuatro registros índice x1 a x4 con puertas seleccionadas por un decodificador de CD, el campo D y un sumador cuyo resultado va al registro S." />
 
-Fig. 31. Indexación
+<strong>Fig. 31. Indexación</strong>
 
 En algunos calculadores el índice se inicializa en (n-1), donde n representa el
 número de elementos del vector, la dirección especificada en la instrucción es
@@ -2967,13 +2975,13 @@ Combinación de los diferentes tipos de direccionamiento.
 Es posible combinar, dentro de los límites impuestos por la concepción de la
 máquina o por el simple sentido común, los diversos tipos de direccionamiento.
 
-<img src="img/ucp-imagen-09.jpg" alt="UCP — imagen 9 del original" style="width:15.21cm;height:6.031cm" />
+<img src="img/ucp-imagen-09.jpg" alt="Fig. 32. Lógica de direccionamiento relativo con indexación: registro base, campo desplazamiento (CO y CD) y registro índice, con dos sumadores y las entradas de pre-indexación y post-indexación; a la derecha, la memoria con el principio de la zona de vectores y el principio del vector buscado." />
 
-Fig. 32. Lógica de direccionamiento relativo con indexación
+<strong>Fig. 32. Lógica de direccionamiento relativo con indexación</strong>
 
-<img src="img/ucp-imagen-10.jpg" alt="UCP — imagen 10 del original" style="width:9.813cm;height:5.819cm" />
+<img src="img/ucp-imagen-10.jpg" alt="Fig. 33. Sumador de direcciones con 3 entradas: registro base, registros índice seleccionados por CD y campo desplazamiento entran en un sumador de tres entradas cuyo resultado va al registro S." />
 
-Fig. 33. Sumador de direcciones con 3 entradas
+<strong>Fig. 33. Sumador de direcciones con 3 entradas</strong>
 
 ### Relación entre los tipos de direccionamiento
 
@@ -2988,16 +2996,16 @@ Es posible combinar, dentro de los límites impuestos por la concepción de la
 máquina y por el sentido común, los diversos tipos de direccionamiento. Véase la
 siguiente figura:
 
-<img src="img/ucp-imagen-09.jpg" alt="UCP — imagen 9 del original" style="width:15.21cm;height:6.031cm" />
+<img src="img/ucp-imagen-09.jpg" alt="Fig. 34. Lógica del direccionamiento relativo con indexación: repite el dibujo de la Fig. 32 (registro base, desplazamiento, índice, pre-indexación, post-indexación y memoria)." />
 
-Fig. 34. Lógica del direccionamiento relativo con indexación
+<strong>Fig. 34. Lógica del direccionamiento relativo con indexación</strong>
 
 Las máquinas potentes con pre- y post-indexación, efectúan el cálculo de
 direcciones en un sumador de direcciones con tres entradas.
 
-<img src="img/ucp-imagen-10.jpg" alt="UCP — imagen 10 del original" style="width:11.077cm;height:6.549cm" />
+<img src="img/ucp-imagen-10.jpg" alt="Fig. 35. Sumador de direcciones con tres entradas: repite el dibujo de la Fig. 33 (base, índices seleccionados por CD, desplazamiento y registro S)." />
 
-Fig. 35. Sumador de direcciones con tres entradas
+<strong>Fig. 35. Sumador de direcciones con tres entradas</strong>
 
 Si se combinan pre-indexación, post-indexación y direccionamiento indirecto es
 preciso establecer una norma de prioridad entre los tres tipos de
@@ -3299,7 +3307,7 @@ operando tomado de la memoria, y el resultado ocupa el lugar del operando del
 registro. Por ejemplo, SUM R4 M suma los contenidos de la célula de memoria
 direccionada por M y del registro R4 y envía el resultado a R4.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-25.svg" alt="UCP — figura 25 del original" style="width:16.489cm;height:12.49cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-25.svg" alt="Esquema de una máquina con registros R0 a Rn, acumulador AC, unidad aritmética y lógica (INCR, SUM, SUS, MUL, CPM, etc.), memoria con registros S y M y registro de instrucción (CO y D), con las señales de gobierno SRR0 a SRRn, ENR0 a ENRn, SRNS, ENS, SAD, SRD, ENA1, ENA2, ERNM, EAD, ENI, ICM, LEC, ESC, SRM y ENM." />
 
 Ejemplo de instrucción de suma con direccionamiento relativo e indexación:
 
@@ -3361,6 +3369,11 @@ Ejemplo de instrucción de suma con direccionamiento relativo e indexación:
 </tr>
 </tbody>
 </table>
+
+> Nota de transcripción: en el original, dos flechas con codo unen el bit 5
+> (`0`) con «Direccionamiento directo» y los bits 6 y 7 (`1 0`) con
+> «Direccionamiento relativo por referencia anterior a R0»; la tabla de arriba
+> no las reproduce.
 
 ### Segundo ejemplo de instrucción y direccionamiento
 
@@ -3441,9 +3454,9 @@ otra parte, por el estado de la máquina, que agrupa un cierto número de
 informaciones (indicadores de error, demandas de interrupción, indicadores del
 estado de la memoria y de las unidades funcionales, etc.).
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-26.svg" alt="UCP — figura 26 del original" style="width:9.063cm;height:5.775cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-26.svg" alt="Fig. Entorno de un secuenciador: el «Secuenciador» recibe los campos CO, CD y D del registro de instrucción, tras un decodificador, y las entradas del «Estado de máquina», y emite las microórdenes." />
 
-Fig. Entorno de un secuenciador
+<strong>Fig. Entorno de un secuenciador</strong>
 
 ### Calculadores Síncronos a Asíncronos
 
@@ -3481,9 +3494,9 @@ suponiendo que la dirección de la instrucción se encuentre sobre el bus S ser�
 efectuado por la cadena de retardos, muy esquemáticamente indicada a
 continuación:
 
-<img src="img/ucp-imagen-11.jpg" alt="UCP — imagen 11 del original" style="width:14.861cm;height:5.221cm" />
+<img src="img/ucp-imagen-11.jpg" alt="Fig. Búsqueda en memoria (solución síncrona): una línea emite ENS, ICM, LEC, PACM y SRM; tras «retardos θ1» (semiciclo de acceso memoria) emite SRM negada, ENI y SRD; tras «retardos θ2» (semiciclo de regeneración) emite SRD negada, LEC negada, ENS, ICM y ESC." />
 
-Fig. Búsqueda en memoria (solución síncrona)
+<strong>Fig. Búsqueda en memoria (solución síncrona)</strong>
 
 ### El Distribuidor de Fases
 
@@ -3498,9 +3511,9 @@ distribuidor de fases, que partiendo de los impulsos periódicos del reloj,
 produce señales de impulso o de nivel acordes a las diferentes fases del ciclo
 de memoria o de la instrucción.
 
-<img src="img/ucp-imagen-12.jpg" alt="UCP — imagen 12 del original" style="width:14.58cm;height:6.809cm" />
+<img src="img/ucp-imagen-12.jpg" alt="Fig. Distribuidor de fases: cuatro biestables B0 a B3 (con entradas R y S) producen los niveles Θ0 a Θ3 y, con cuatro compuertas AND con el impulso reloj, los impulsos θ0 a θ3." />
 
-Fig. Distribuidor de fases
+<strong>Fig. Distribuidor de fases</strong>
 
 En un instante determinado, solamente uno de los biestables B<sub>0</sub>,
 B<sub>1</sub>, B<sub>2</sub>, B<sub>3</sub> está posicionado a 1. El próximo
@@ -3512,9 +3525,9 @@ momento dado. Los impulsos θ<sub>0</sub>, θ<sub>1</sub>, θ<sub>2</sub>,
 batidos. Suponiendo que el tiempo de basculamiento de los biestables sea igual a
 la anchura del impulso de reloj, se obtiene el cronograma de base siguiente:
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-27.svg" alt="UCP — figura 27 del original" style="width:11.231cm;height:8.948cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-27.svg" alt="Fig. Cronograma de un distribuidor de fases: señal de reloj y, debajo, los impulsos θ0 a θ3 y los niveles Θ0 a Θ3 que se derivan de ella." />
 
-Fig. Cronograma de un distribuidor de fases
+<strong>Fig. Cronograma de un distribuidor de fases</strong>
 
 En el caso de Abacus, en el que el ciclo de memoria equivale a dos batidas de
 reloj, resultará cómodo emplear un distribuidor de dos fases (respectivamente
@@ -3550,9 +3563,9 @@ SAI 110 Salto incondicional
 
 SAP 111 Salto si (AC)>=0
 
-<img src="img/ucp-imagen-13.jpg" alt="UCP — imagen 13 del original" style="width:10.453cm;height:9.915cm" />
+<img src="img/ucp-imagen-13.jpg" alt="Fig. Decodificador del código de operación de Abacus: tres biestables (0 y 1) del código de operación y el bit de indirección IND con la dirección; una matriz de líneas con cruces genera las señales pac, sum, sus, and, or, alm, sai, sap e IND." />
 
-Fig. Decodificador del código de operación de Abacus
+<strong>Fig. Decodificador del código de operación de Abacus</strong>
 
 Se observa en este esquema que la decodificación puede ser considerada
 prácticamente instantánea y las señales salidas de la matriz permanecen
@@ -3577,11 +3590,13 @@ podrían incluirse dentro de esta categoría.
 
 Abacus consta de los cuatro biestables representados en la siguiente figura:
 
-<img src="img/ucp-imagen-14.jpg" alt="UCP — imagen 14 del original" style="width:11.218cm;height:5.394cm" />
+<img src="img/ucp-imagen-14.jpg" alt="Fig. Biestables de estado de Abacus: D/M (detención/marcha, salida M), I (ciclo instrucción, entradas RI y SI, salida I), O (ciclo operando, entradas RO y SO, salida O) y S (dígito de signo, salidas AP y AN)." />
 
-Fig. Biestables de estado de Abacus
+<strong>Fig. Biestables de estado de Abacus</strong>
 
-<img src="img/ucp-imagen-15.jpg" alt="UCP — imagen 15 del original" style="width:9.095cm;height:25.083cm" />
+<img src="img/ucp-imagen-15.jpg" alt="Fig. Esquema general de Abacus (girado 90° en el original): memoria con su registro S, registro M, registro P, registro de instrucción (CO, I, D) con el decodificador, distribuidor de fases con el reloj, secuenciador, biestables RI/SI y RO/SO, acumulador AC y unidad aritmético-lógica, con todas sus señales de gobierno sobre el bus M y el bus S." />
+
+<strong>Fig. Esquema general de Abacus</strong>
 
 ### Funcionamiento De La Unidad De Control
 
@@ -3681,7 +3696,7 @@ t<sub>4</sub>: ((S)) → M
 Consiste en sumar el operando contenido en M con el contenido del registro
 Acumulador (AC):
 
-(M) + (AC) → AC SRM, ENA, SUM, EAC
+(M) + (AC) → AC ⇒ SRM, ENA, SUM, EAC
 
 Siguiendo la línea temporal, estas microoperaciones se ejecutarían en el
 siguiente orden:
@@ -3752,9 +3767,9 @@ señales de control o microórdenes para gobernar el funcionamiento del
 computador. En la siguiente figura se observa un esquema general de lo descrito
 anteriormente.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-28.svg" alt="UCP — figura 28 del original" style="width:14.93cm;height:8.438cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-28.svg" alt="Fig. Modelo de la Unidad de Control: el bloque «Unidad de Control» recibe el «Registro de Instrucción», los «Indicadores» y el «Reloj» y emite señales de control internas a la CPU y señales de control hacia y desde el bus del sistema, conectado al «Bus de Control»." />
 
-Fig. Modelo de la Unidad de Control
+<strong>Fig. Modelo de la Unidad de Control</strong>
 
 ### Generación de las Señales de Control
 
@@ -3788,11 +3803,11 @@ Abacus está provisto:
 Se observa a continuación los cronogramas de las diferentes instrucciones de
 abacus, partiendo del cronograma del secuenciador.
 
-<img src="img/ucp-imagen-16.jpg" alt="UCP — imagen 16 del original" style="width:12.524cm;height:5.565cm" />
+<img src="img/ucp-imagen-16.jpg" alt="Fig. Cronograma del distribuidor de fases: señales Rel (reloj), θ0, Θ0, θ1 y Θ1 durante varios ciclos del distribuidor de dos fases." />
 
-Fig. Cronograma del distribuidor de fases
+<strong>Fig. Cronograma del distribuidor de fases</strong>
 
-<img src="img/ucp-imagen-17.jpg" alt="UCP — imagen 17 del original" style="width:6.449cm;height:11.695cm" /><img src="img/ucp-imagen-18.jpg" alt="UCP — imagen 18 del original" style="width:8.326cm;height:11.725cm" />
+<img src="img/ucp-imagen-17.jpg" alt="Fig. Cronograma de puesta a cero del acumulador: REL con Θ0, θ1, Θ1 y θ0, la señal I y las señales ENS, ICM, PACM, LEC, SRM, ENI, pac, PAC, INCP y SRP en dos fases." /><img src="img/ucp-imagen-18.jpg" alt="Fig. Cronograma de las instrucciones de procesamiento: REL con Θ0 y Θ1 en dos ciclos, las señales I y O, y ENS, ICM, PACM, LEC, SRM, ENI, sum/sus/and/or, SRD, ENA, SUM/SUS/AND/OR, EAC, INCP y SRP." />
 
 <table>
 <tbody>
@@ -3803,13 +3818,13 @@ Fig. Cronograma del distribuidor de fases
 </tbody>
 </table>
 
-<img src="img/ucp-imagen-19.jpg" alt="UCP — imagen 19 del original" style="width:11.322cm;height:16.484cm" />
+<img src="img/ucp-imagen-19.jpg" alt="Fig. Cronograma del almacenamiento en memoria: dos ciclos (instrucción y operando) con REL, I, O, ENS, ICM, PACM, LEC, ESC, SRM, ENI, alm, SRD, SAC, ENM, INCP y SRP." />
 
-Fig. Cronograma del almacenamiento en memoria
+<strong>Fig. Cronograma del almacenamiento en memoria</strong>
 
-<img src="img/ucp-imagen-20.jpg" alt="UCP — imagen 20 del original" style="width:14.319cm;height:16.164cm" />
+<img src="img/ucp-imagen-20.jpg" alt="Fig. Cronograma de las instrucciones de salto: a la izquierda, «SAI o SAP si la condición es satisfecha» con REL, I, ENS, ICM, PACM, LEC, SRM, ENI, sap, SRD, ENP, INCP y SRP; a la derecha, «SAP, si la condición no es satisfecha» con SRD, ENP, INCP y SRP." />
 
-Fig. Cronograma de las instrucciones de salto
+<strong>Fig. Cronograma de las instrucciones de salto</strong>
 
 En cada uno de esto cronogramas hemos anotado la evolución de diversas
 informaciones de entrada en el secuenciador, de una cierta importancia para la
@@ -3834,36 +3849,17 @@ escribe I . Θ<sub>0 </sub> ;
 Cuando se trata de un ciclo del operando para las instrucciones SUM, SUS, OR,
 AND, durante todo el tiempo que se efectúe la operación en la ALU, esto
 corresponde a Θ<sub>0</sub> + Θ<sub>1</sub> , O = 1. Se escribe O .
-(Θ<sub>0</sub> + Θ<sub>1</sub>) . (
-
-```math
-{{{\text{sum} + \text{sus}} + \text{or}} + \text{and}}{}
-```
-
-)
+(Θ<sub>0</sub> + Θ<sub>1</sub>) .
+($`\text{sum} + \text{sus} + \text{or} + \text{and}`$)
 
 Como (Θ<sub>0</sub> + Θ<sub>1</sub>) valdría siempre 1, no es necesario
-incluirlo en la ecuación, quedando esta de la siguiente manera: O . (
-
-```math
-{{{\text{sum} + \text{sus}} + \text{or}} + \text{and}}{}
-```
-
-)
+incluirlo en la ecuación, quedando esta de la siguiente manera: O .
+($`\text{sum} + \text{sus} + \text{or} + \text{and}`$)
 
 Hilando un poco más fino se observa que las instrucciones implicadas son todas
-aquellas que necesitan un ciclo de operando excepto
-
-```math
-\text{alm}{}
-```
-
-, teniendo en cuenta esto, se puede rescribir la ecuación de la siguiente
-manera: O .
-
-```math
-\overline{\text{alm}}{}
-```
+aquellas que necesitan un ciclo de operando excepto $`\text{alm}`$, teniendo en
+cuenta esto, se puede rescribir la ecuación de la siguiente manera: O .
+$`\overline{\text{alm}}`$
 
 De esta manera logramos reducir a una expresión más simple.
 
@@ -3877,13 +3873,8 @@ Analizado esto y considerando que son lo únicos casos en que se activará la
 señal SRM, es decir cuando se produzcan las microoperaciones (M) → I, (M) → ALU,
 (M) → S, la ecuación completa para esta señal será:
 
-SRM = I . Θ<sub>0 </sub> + O .
-
-```math
-\overline{\text{alm}}{}
-```
-
-- IND . Ī . Ō . Θ<sub>1</sub>
+SRM = I . Θ<sub>0 </sub> + O . $`\overline{\text{alm}}`$ + IND . Ī . Ō .
+Θ<sub>1</sub>
 
 De esta manera, microórden por microórden, podemos deducir las expresiones
 lógicas del ordenador. Además de las ecuaciones de las microórdenes, también
@@ -3895,14 +3886,14 @@ Por ejemplo:
 I debe ser posicionado a 1 al final del ciclo del operando:
 
 ```math
-{\text{SI} = {\Theta_{0} \cdot O}}{}
+\text{SI} = \Theta_0 \cdot O
 ```
 
 I de ser puesto a cero al final del ciclo de búsqueda de la instrucción de
 aquellas instrucciones que necesitan ciclo de operando:
 
 ```math
-\left. {\text{RI} = {{\theta_{0} \cdot I} \cdot (}}{{{{\text{sum} + \text{sus}} + \text{or}} + \text{and}} + \text{alm}} \right){}
+\text{RI} = \theta_0 \cdot I \cdot (\text{sum} + \text{sus} + \text{or} + \text{and} + \text{alm})
 ```
 
 O debe ser puesto a 1 al final de un ciclo de instrucción cuando la instrucción
@@ -3911,13 +3902,13 @@ búsqueda de la dirección del operando en una instrucción con direccionamiento
 indirecto:
 
 ```math
-{{\text{SO} = {{{\overline{\text{IND}} \cdot \theta_{0}} \cdot I} \cdot (}}{{{{\text{sum} + \text{sus}} + \text{or}} + \text{and}} + \text{alm}}{) + {{{\text{IND} \cdot \theta_{0}} \cdot \overline{I}} \cdot \overline{O}}}}{}
+\text{SO} = \overline{\text{IND}} \cdot \theta_0 \cdot I \cdot (\text{sum} + \text{sus} + \text{or} + \text{and} + \text{alm}) + \text{IND} \cdot \theta_0 \cdot \overline{I} \cdot \overline{O}
 ```
 
 O debe ser puesto a cero al final del ciclo de operando:
 
 ```math
-{\text{RO} = {\theta_{0} \cdot O}}{}
+\text{RO} = \theta_0 \cdot O
 ```
 
 A continuación se observan todas las ecuaciones para formar el secuenciador de
@@ -3989,9 +3980,9 @@ operador una orden de SUM de posicionamiento del sumador, la validación de la
 suma EAC y la orden de desplazamiento a derecha DESD. Del último biestable del
 multiplicador-cociente recibe una señal indicativa de su estado.
 
-<img src="img/ucp-imagen-21.jpg" alt="UCP — imagen 21 del original" style="width:15.879cm;height:4.787cm" />
+<img src="img/ucp-imagen-21.jpg" alt="Fig. Entorno del secuenciador de multiplicación: acumulador, M.C. (con MC0), sumador y registro B, y el secuenciador de multiplicación, que recibe REL (reloj), MUL (multiplicación) y FIN (fin de operación) del secuenciamiento general y emite DESD (desplazamiento a la derecha), EAC y SUM (suma) con la señal de validación." />
 
-Fig. Entorno del secuenciador de multiplicación.
+<strong>Fig. Entorno del secuenciador de multiplicación.</strong>
 
 En la figura siguiente se representa al secuenciador. Este diseño se hace bajo
 las siguientes hipótesis:
@@ -4004,7 +3995,7 @@ las siguientes hipótesis:
 - En ausencia de suma (MC0 = 0), se produce un desplazamiento a cada batido de
   reloj
 
-<img src="img/ucp-imagen-22.jpg" alt="UCP — imagen 22 del original" style="width:6.879cm;height:20.95cm" />
+<img src="img/ucp-imagen-22.jpg" alt="Esquema girado 90° de un secuenciador de multiplicación («Fig. 22 Ejemplo de secuenciador de multiplicación», rótulo de la propia imagen): biestables MC0 a MC4, descontador de desplazamientos con carga, señales REL, MUL, FIN, DESD, EAC y SUM, y las celdas A0 a A5, B0 a B5 y R con sus sumadores." />
 
 El funcionamiento es el siguiente:
 
@@ -4091,7 +4082,7 @@ microinstrucción se interpreta como sigue:
 1. Si la condición indicada por los bits de condición es cierta, la siguiente
    microinstrucción a ejecutar se indica en el campo de dirección.
 
-<img src="img/ucp-imagen-23.jpg" alt="UCP — imagen 23 del original" style="width:15.879cm;height:9.349cm" />
+<img src="img/ucp-imagen-23.jpg" alt="(a) Microinstrucción horizontal: campos de señales de control internas a la CPU, señales de control de bus del sistema, condición de salto (incondicional, cero, desbordamiento, bit de direccionamiento indirecto) y dirección de microinstrucción. (b) Microinstrucción vertical: códigos de función, condición de salto y dirección de microinstrucción." />
 
 La figura siguiente muestra como se pueden organizar estas palabras de control o
 microinstrucciones en una memoria de control. Las microinstrucciones de cada
@@ -4117,9 +4108,9 @@ el funcionamiento de la unidad de control. Resulta que podríamos implementar la
 unidad de control sencillamente suministrando los mecanismos necesarios para la
 ejecución de ese programa.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-63.svg" alt="UCP — figura 63 del original" style="width:11.957cm;height:15.222cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-63.svg" alt="Fig. Organización de la memoria de control: rutinas apiladas con puntos suspensivos: rutina del ciclo de captación (termina en «Salto a indirecto o ejecución»), del ciclo indirecto («Salto a ejecución»), del ciclo de interrupción («Salto a captación»), comienzo del ciclo de ejecución («Salto a una rutina seg. cod. operación») y rutinas de las instrucciones sum y OR (terminan en «Salto a captación o interrupción»)." />
 
-Fig. Organización de la memoria de control
+<strong>Fig. Organización de la memoria de control</strong>
 
 La figura siguiente muestra los elementos clave de esta implementación. El
 conjunto de microinstrucciones se almacena en la memoria de control. El registro
@@ -4132,9 +4123,9 @@ microinstrucción. El tercer elemento que muestra la figura es una unidad de
 secuenciamiento que carga el registro de dirección de control y emite una orden
 de lectura.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-64.svg" alt="UCP — figura 64 del original" style="width:11.749cm;height:8.819cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-64.svg" alt="Fig. Microarquitectura de la Unidad de Control: la «Lógica de secuenciamiento» envía la dirección al «Registro de dirección de control», que accede a la «Memoria de Control» (señal «Lectura»); su salida va al «Registro intermedio de control»." />
 
-Fig. Microarquitectura de la Unidad de Control
+<strong>Fig. Microarquitectura de la Unidad de Control</strong>
 
 Examinando la estructura de la figura siguiente vemos la UC tiene las mismas
 entradas (reg. I, Indicadores de la ALU, reloj) que una UC cableada, y las
@@ -4160,9 +4151,9 @@ El último paso recién mencionado requiere cierta elaboración. Al final de la
 ejecución de cada microinstrucción, la unidad lógica de secuenciamiento cara una
 nueva dirección el registro de dirección de control.
 
-<img src="img/ucp-imagen-24.jpg" alt="UCP — imagen 24 del original" style="width:13.226cm;height:17.759cm" />
+<img src="img/ucp-imagen-24.jpg" alt="Fig. Funcionamiento de la unidad de control microprogramada: el «Registro de Instrucción» alimenta un decodificador; la «Lógica de secuenciamiento», con los indicadores de la ALU y el reloj, carga el «Registro de dirección de control», que accede a la «Memoria de control»; su salida pasa al «Registro intermedio de control» y a un decodificador que genera las señales de control hacia dentro de la CPU y hacia el bus del sistema, y la dirección de control siguiente." />
 
-Fig. Funcionamiento de la unidad de control microprogramada
+<strong>Fig. Funcionamiento de la unidad de control microprogramada</strong>
 
 Dependiendo del valor de los indicadores y del registro intermedio de control,
 se toma una de las tres siguientes decisiones:
@@ -4234,9 +4225,9 @@ utilización para implementar la unidad de control de una máquina sencilla. Est
 ejemplo, el primer diseño conocido de una CPU microprogramada, merece repetirse
 aquí porque ilustra muchos de los principios actuales de la microprogramación.
 
-<img src="img/ucp-imagen-25.jpg" alt="UCP — imagen 25 del original" style="width:15.24cm;height:10.303cm" />
+<img src="img/ucp-imagen-25.jpg" alt="Fig. UC microprogramada de Wilkes: el registro de instrucción carga el Registro II y, con el reloj, el Registro I; el decodificador de dirección activa las líneas horizontales de una matriz con puntos de conexión, cuyas columnas son las señales de control; una parte vuelve al Registro II, con una «señal condicional»." />
 
-Fig. UC microprogramada de Wilkes
+<strong>Fig. UC microprogramada de Wilkes</strong>
 
 ### Secuenciamiento De Microinstrucciones
 
@@ -4307,9 +4298,9 @@ Las señales de selección de dirección son suministradas por un módulo de ló
 de salto, cuyas entradas son los indicadores de la unidad de control y ciertos
 bits de la parte de control de la microinstrucción.
 
-<img src="img/ucp-imagen-26.jpg" alt="UCP — imagen 26 del original" style="width:13.614cm;height:16.067cm" />
+<img src="img/ucp-imagen-26.jpg" alt="Fig. Lógica de control de salto, dos campos dirección: CAR, decodificador de dirección, memoria de control y CBR (con «Señales de control», «Dirección 1» y «Dirección 2»); la lógica de salto, con los indicadores, y IR gobiernan un multiplexor que selecciona la dirección y realimenta CAR." />
 
-Fig. Lógica de control de salto, dos campos dirección
+<strong>Fig. Lógica de control de salto, dos campos dirección</strong>
 
 Aunque la aproximación de dos direcciones es sencilla, necesita más bits por
 microinstrucción que las otras técnicas. Con alguna lógica adicional, se puede
@@ -4325,9 +4316,9 @@ aproximación reduce el número de campos de dirección a uno. Observemos, sin
 embargo, que el campo de dirección a menudo no se usa Por tanto, hay alguna
 ineficiencia en este esquema de codificación.
 
-<img src="img/ucp-imagen-27.jpg" alt="UCP — imagen 27 del original" style="width:13.019cm;height:13.631cm" />
+<img src="img/ucp-imagen-27.jpg" alt="Fig. Lógica de control de salto, un único campo de dirección: decodificador de dirección, memoria de control, CBR (señales de control y dirección), lógica de salto con indicadores, multiplexor con IR, CAR y un incrementador +1." />
 
-Fig. Lógica de control de salto, un único campo de dirección
+<strong>Fig. Lógica de control de salto, un único campo de dirección</strong>
 
 Otra aproximación es proporcionar dos formatos de microinstrucción totalmente
 diferentes. Un bit designa que formato se utilizará. En uno de los dos formatos,
@@ -4345,9 +4336,9 @@ accesos a la memoria de control.
 Estas aproximaciones son generales. Las implementaciones específicas con
 frecuencia usarán una variación o una combinación de estas técnicas.
 
-<img src="img/ucp-imagen-28.jpg" alt="UCP — imagen 28 del original" style="width:13.335cm;height:15.75cm" />
+<img src="img/ucp-imagen-28.jpg" alt="Fig. Lógica de control de salto, formato variable: decodificador de dirección, memoria de control, CBR con campo de control de salto, campo completo y campo de dirección, lógica de puertas y funciones con habilitación, lógica de salto con indicadores, multiplexor con IR, CAR y +1." />
 
-Fig. Lógica de control de salto, formato variable
+<strong>Fig. Lógica de control de salto, formato variable</strong>
 
 ### Generación de la dirección
 
@@ -4424,9 +4415,9 @@ algunos de los bits de la microinstrucción. Debe quedar claro que el formato y
 contenido de la microinstrucción determinará la complejidad del módulo de lógica
 de control.
 
-<img src="img/ucp-imagen-29.jpg" alt="UCP — imagen 29 del original" style="width:14.582cm;height:15.558cm" />
+<img src="img/ucp-imagen-29.jpg" alt="Fig. Organización de la UC: el registro de instrucción y los indicadores de la ALU y el reloj entran a la lógica de secuenciamiento, que carga el registro de dirección de control; la memoria de control entrega el registro intermedio de control, que va a la lógica de control (señales de control internas y externas) y realimenta la lógica de secuenciamiento." />
 
-Fig. Organización de la UC
+<strong>Fig. Organización de la UC</strong>
 
 ### Una taxonomía de las microinstrucciones
 
@@ -4590,9 +4581,10 @@ escritura en memoria, correspondientemente, estarían en el mismo grupo y nunca
 serían activadas simultáneamente. Cada campo contiene un código que efectúa la
 decodificación correspondiente y activa una señal de control.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-65.svg" alt="UCP — figura 65 del original" style="width:8.502cm;height:5.142cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-65.svg" alt="Fig. Codificación por campos con una microórden activa por campo: tres campos, cada uno con su lógica de decodificación, cuyas salidas (por ejemplo 01000, 00100 y 00001) forman las señales de control o microórdenes." />
 
-Fig. Codificación por campos con una microórden activa por campo
+<strong>Fig. Codificación por campos con una microórden activa por
+campo</strong>
 
 ### Acompasamiento
 
@@ -4602,8 +4594,8 @@ Fig. Codificación por campos con una microórden activa por campo
   Distribuidor de fases que indique en qué momento emitir las microórdenes de
   cada campo.
 
-<img src="img/ucp-imagen-30.jpg" alt="UCP — imagen 30 del original" style="width:9.5cm;height:7.724cm" />
-<img src="img/ucp-imagen-31.jpg" alt="UCP — imagen 31 del original" style="width:6.877cm;height:6.11cm" />
+<img src="img/ucp-imagen-30.jpg" alt="Fig. Microprogramación horizontal y ritmo fijo: memoria de control con su registro SMC y los campos CA1 a CA4 y DC; un reloj y un distribuidor de fases (θ0 a θ3) emiten, mediante puertas, las micro-órdenes de cada campo." />
+<img src="img/ucp-imagen-31.jpg" alt="Fig. Ritmo variable definido por la microinstrucción: memoria de control con su registro SMC; cuatro retardos θ1 a θ4 y una puerta OR gobiernan la decodificación de la próxima microinstrucción." />
 
 | <!-- vacío --> | <!-- vacío --> |
 | -- | -- |
@@ -4618,9 +4610,9 @@ por 3 buses una unidad aritmético-lógica. Los buses A y B transfieren los
 operandos de los registros a la unidad aritmética-lógica, mientras que el bus C
 permite enviar el resultados a los registros.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-66.svg" alt="UCP — figura 66 del original" style="width:16.492cm;height:4.627cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-66.svg" alt="Fig. Ruta de datos de una máquina microprogramada: U.A.L. con los registros R0 a R3, el bus A, el bus B y el bus C, el registro M, el registro S y la memoria central." />
 
-Fig. Ruta de datos de una máquina microprogramada
+<strong>Fig. Ruta de datos de una máquina microprogramada</strong>
 
 Una microinstrucción que defina una operación entre registros, puede escribirse
 sobre cuatro campos: CFA, para designar el registro fuente sobre el bus A, CFB,
@@ -4764,7 +4756,7 @@ estructura acaba de ser definida, comprende esencialmente:
   (NOP significa no operación). DE es el indicador de desbordamiento y CE, que
   vale cero si el resultado de la última operación ha sido nulo.
 
-<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-67.svg" alt="UCP — figura 67 del original" style="width:16.822cm;height:4.549cm" />
+<img src="../../../../resources/2019/teoria/ut-4/ucp-figura-67.svg" alt="Ruta de datos del ejemplo: U.A.L. con los registros CE y DE; registros A, B, X y SMR; registro S; BE1 y BE2; memoria local y memoria central; unidad de control; buses A, B y C." />
 
 ## Tecnologías CISC y RISC
 

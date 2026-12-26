@@ -160,6 +160,18 @@ segundo dibujo y se conserva dentro de él.
 | `alu-dibujo-09.png` a `11` | 18, 18, 20 | Campos del operando, operador de suma flotante, diagrama de flujo |
 | `cisc-risc-dibujo-01.png` a `03` | 2, 2, 4 | Distribuidor de cuatro fases, cronograma y modelo de Wilkes de `07 - Tecnologias CISC Y RISC.odt` |
 
+Los dibujos de `06 - UCP.odt` (`teoria/ut-4/ucp-figura-NN.png` o `.svg`) son
+objetos incrustados del procesador de textos (`ObjectReplacements/Object N`); el
+número NN es el del objeto en el `.odt`. Los 15 objetos PNG (1, 2, 5 a 15, 17 y
+18\) se publican tal como están en `ObjectReplacements/` (idénticos byte a byte).
+Los 17 metarchivos WMF (objetos 3, 4, 19 a 28 y 63 a 67) están como SVG y el
+objeto 16, un mapa de bits, como SVG que lo contiene. Los objetos 6 y 7 son
+iguales byte a byte: la figura 8 repite el dibujo de la figura 7 en el original.
+Los objetos 29 a 62 son fórmulas StarMath, transcritas en LaTeX y sin archivo de
+imagen. Las 31 imágenes raster de esa sección (`ucp-imagen-NN`, tabla de arriba)
+no tienen recorte apreciable (`fo:clip` de 0,2 cm como máximo) y se publican
+completas.
+
 ## UT-6 teoría
 
 Nota:
